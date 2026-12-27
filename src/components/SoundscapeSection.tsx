@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import {
   ACT1_SOUNDSCAPE_CUES,
+  ACT2_SOUNDSCAPE_CUES,
+  ACT3_SOUNDSCAPE_CUES,
   ADAPTIVE_AUDIO_STEMS,
+  LOOP_AUDIO_DRIFT_LADDER,
   type SoundscapeZoneGroup,
 } from '../data/audioData';
 import {
@@ -26,6 +29,7 @@ const ZONE_FILTERS: { id: 'all' | SoundscapeZoneGroup; label: string }[] = [
 ];
 
 export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
+  const [selectedAct, setSelectedAct] = useState<'act1' | 'act2' | 'act3'>('act3');
   const [zoneFilter, setZoneFilter] = useState<'all' | SoundscapeZoneGroup>('all');
   const [activeMotif, setActiveMotif] = useState<MotifEra | null>(null);
   const clearTimerRef = useRef<number | null>(null);
@@ -38,10 +42,17 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
     };
   }, []);
 
+  const activeCues =
+    selectedAct === 'act3'
+      ? ACT3_SOUNDSCAPE_CUES
+      : selectedAct === 'act2'
+        ? ACT2_SOUNDSCAPE_CUES
+        : ACT1_SOUNDSCAPE_CUES;
+
   const visibleCues = useMemo(() => {
-    if (zoneFilter === 'all') return ACT1_SOUNDSCAPE_CUES;
-    return ACT1_SOUNDSCAPE_CUES.filter((cue) => cue.group === zoneFilter);
-  }, [zoneFilter]);
+    if (zoneFilter === 'all') return activeCues;
+    return activeCues.filter((cue) => cue.group === zoneFilter);
+  }, [activeCues, zoneFilter]);
 
   const handlePlayMotif = (id: MotifEra) => {
     const started = playMotifPreview(id);
@@ -50,7 +61,8 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
     if (clearTimerRef.current !== null) {
       window.clearTimeout(clearTimerRef.current);
     }
-    const durationMs = id === 'architect' ? 950 : id === 'act3' ? 2850 : id === 'harmony' ? 3000 : 2300;
+    const durationMs =
+      id === 'architect' ? 950 : id === 'countess' ? 2350 : id === 'act3' ? 2850 : id === 'harmony' ? 3000 : 2300;
     clearTimerRef.current = window.setTimeout(() => {
       setActiveMotif(null);
       clearTimerRef.current = null;
@@ -62,26 +74,64 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
       className="space-y-6 scroll-mt-20"
       aria-labelledby="soundscape-heading"
     >
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
+      <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2
             id="soundscape-heading"
             className="font-display text-xl font-bold text-slate-900"
           >
-            Act I Soundscape &amp; Adaptive Audio Plan
+            Soundscape &amp; 10-Loop Audio Progression
           </h2>
           <p className="text-xs text-slate-600 mt-0.5 max-w-2xl">
-            Key-locked 4-stem music architecture for Godot 4 (AudioStreamSynchronized)
-            plus Toby&apos;s evolving 4-note melody across Acts I–III and Loop 2+ weather drift.
+            Key-locked 5-stem music architecture for Godot 4 (AudioStreamSynchronized)
+            growing from Act I warm stone through Act II wet neon into Act III glass vacuum and Loop 10+ Countess resonance.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => onOpenDocument('act1-soundscape')}
-          className="text-xs font-medium text-slate-700 hover:text-slate-900 underline underline-offset-4 whitespace-nowrap"
-        >
-          Open soundscape plan
-        </button>
+        <div className="flex flex-wrap items-center gap-3">
+          <div
+            role="group"
+            aria-label="Select soundscape act"
+            className="inline-flex items-center rounded-md border border-slate-200 bg-slate-100 p-0.5"
+          >
+            {(['act1', 'act2', 'act3'] as const).map((actId) => (
+              <button
+                key={actId}
+                type="button"
+                onClick={() => {
+                  setSelectedAct(actId);
+                  setZoneFilter('all');
+                }}
+                aria-pressed={selectedAct === actId}
+                className={`rounded px-2.5 py-1 text-xs font-medium transition-colors whitespace-nowrap ${
+                  selectedAct === actId
+                    ? 'bg-white text-slate-900'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                {actId === 'act1'
+                  ? 'Act I · Underworld'
+                  : actId === 'act2'
+                    ? 'Act II · Overworld'
+                    : 'Act III · Moon'}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() =>
+              onOpenDocument(
+                selectedAct === 'act3'
+                  ? 'act3-soundscape'
+                  : selectedAct === 'act2'
+                    ? 'act2-soundscape'
+                    : 'act1-soundscape'
+              )
+            }
+            className="text-xs font-medium text-slate-700 hover:text-slate-900 underline underline-offset-4 whitespace-nowrap"
+          >
+            Open {selectedAct === 'act3' ? 'Act III' : selectedAct === 'act2' ? 'Act II' : 'Act I'} plan
+          </button>
+        </div>
       </div>
 
       <div className="rounded-lg border border-slate-200 bg-white p-5 space-y-3">
@@ -101,7 +151,7 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
           )}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 pt-1">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5 pt-1">
           {MOTIF_PRESETS.map((preset) => {
             const isPlaying = activeMotif === preset.id;
             return (
@@ -141,7 +191,11 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
       <div className="space-y-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <h3 className="text-sm font-semibold text-slate-900">
-            Act I Cue Sheet
+            {selectedAct === 'act3'
+              ? 'Act III Cue Sheet (Crater-01)'
+              : selectedAct === 'act2'
+                ? 'Act II Cue Sheet (New Babel)'
+                : 'Act I Cue Sheet (Geode-Hearth)'}
           </h3>
           <div
             role="group"
@@ -205,11 +259,11 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
       <div className="space-y-3">
         <div>
           <h3 className="text-sm font-semibold text-slate-900">
-            4-Stem Adaptive Architecture (Replay Freshness)
+            5-Stem Adaptive Architecture (Replay Freshness)
           </h3>
           <p className="text-xs text-slate-600 mt-0.5">
             Drop-in <code className="font-mono text-[11px] bg-slate-100 px-1 py-0.5 rounded text-slate-800">.ogg</code> +{' '}
-            <code className="font-mono text-[11px] bg-slate-100 px-1 py-0.5 rounded text-slate-800">.tres</code> tagging lets new melodies and Accent-Pack leads expand Act I across replays without rewriting scene transitions.
+            <code className="font-mono text-[11px] bg-slate-100 px-1 py-0.5 rounded text-slate-800">.tres</code> tagging (<code className="font-mono text-[11px] bg-slate-100 px-1 py-0.5 rounded text-slate-800">loop_min</code> / <code className="font-mono text-[11px] bg-slate-100 px-1 py-0.5 rounded text-slate-800">requires_flag</code>) lets new melodies and Accent-Pack leads grow across 10+ replays without rewriting scenes.
           </p>
         </div>
 
@@ -233,6 +287,48 @@ export function SoundscapeSection({ onOpenDocument }: SoundscapeSectionProps) {
                   </td>
                   <td className="px-4 py-3 text-xs font-medium text-slate-800 leading-relaxed">
                     {row.expansionRule}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div className="space-y-3">
+        <div>
+          <h3 className="text-sm font-semibold text-slate-900">
+            Loop 1 &rarr; Loop 10+ Audio Drift Progression
+          </h3>
+          <p className="text-xs text-slate-600 mt-0.5">
+            Deliberately leaves empty melody pools and dormant harmonic stems so every playthrough through Loop 10+ reveals a new sonic layer.
+          </p>
+        </div>
+
+        <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white">
+          <table className="w-full border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-600">
+                <th className="px-4 py-3 whitespace-nowrap">Loop</th>
+                <th className="px-4 py-3 whitespace-nowrap">Tone</th>
+                <th className="px-4 py-3">Active Drift &amp; Layer Shift</th>
+                <th className="px-4 py-3">Expansion Slot Unlocked</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200">
+              {LOOP_AUDIO_DRIFT_LADDER.map((stage) => (
+                <tr key={stage.loopBand} className="hover:bg-slate-50/70">
+                  <td className="px-4 py-3 font-mono text-xs font-semibold text-slate-900 whitespace-nowrap">
+                    {stage.loopBand}
+                  </td>
+                  <td className="px-4 py-3 text-xs font-medium text-slate-700 whitespace-nowrap">
+                    {stage.read}
+                  </td>
+                  <td className="px-4 py-3 text-xs text-slate-600 leading-relaxed">
+                    {stage.mixShift}
+                  </td>
+                  <td className="px-4 py-3 text-xs font-medium text-slate-800 leading-relaxed">
+                    {stage.expansionHook}
                   </td>
                 </tr>
               ))}

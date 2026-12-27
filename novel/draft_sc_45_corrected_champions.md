@@ -10,61 +10,63 @@
 
 Gamer didn’t wait for New Babel’s dock lights to clear.
 
-No ten-second pier farewell this time. With **Calder Vail’s** golden thread vanishing upward through the roaring violet clouds behind **Capt. Vex’s** rocket trail, Gamer slammed the **Strato-Core** live off the rain-soaked asphalt crosswalk, kicked **Jet Form** straight up into horizontal amber lightning, and blasted dead-vertical through the howling **Static Tempest**.
+No ten-second pier farewell this time. With **Calder Vail’s** golden thread vanishing up through violet cloud behind **Capt. Vex’s** rocket trail, Gamer slammed the **Strato-Core** live off the rain-soaked asphalt crosswalk. **Jet Form** kicked vertical into horizontal amber lightning and punched straight through the howling **Static Tempest**.
 
 Clouds sheared black. Sound died.
 
-Five breathless minutes later, Gamer slammed hard onto the silver apron outside **Crater-01’s** rim—and felt a shock even stranger than vacuum waiting inside the pressurized corridors beyond the airlock.
+Five breathless minutes later, Gamer slammed onto the silver apron outside **Crater-01’s** rim—and hit a shock stranger than vacuum beyond the airlock.
 
 **Humid Drift.**
 
-Warm, sweet-smelling **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim—dripping loud *plink… plink…* into shallow puddles pooling right beside moon-dust boot prints! Overhead, even *The Sea of Static* outside the curved windows cracked wildly with **amber-and-cyan mirror lightning**.
+Warm **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim, dripping *plink… plink…* into puddles pooling beside moon-dust boot prints. Outside the curved viewport, *The Sea of Static* cracked with **amber-and-cyan mirror lightning**.
 
-“Aw geez,” P.I.P. gasped, spinning inside humid lunar air, visor fogging briefly. “He’s trying to seal the deck before your weather cracks the whole dome! Look—red security doors everywhere!”
+“Aw geez,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
 
-Across **Launch-Deck Zero**, crimson strobe strips flickered violently over every bulkhead.
+Across **Launch-Deck Zero**, crimson strobe strips flashed over every bulkhead.
 
-And rising silently straight off the floor rails between Gamer and **Bay-88** stood **three “Corrected” Champions**—tall, razor-clean silhouettes spun entirely out of shimmering **gold-and-cyan wireframe**, completely empty of mud, rust, or hesitation. One wore the sweeping iron coil of a **Core-Wyrm**; one dragged the rusted jaw-beams of **Leviathan-09**; one held twin clean curved blades echoing **Echo-Vex**.
+Rising off the floor rails between Gamer and **Bay-88** stood **three “Corrected” Champions**—tall silhouettes spun from shimmering **gold-and-cyan wireframe**, empty of mud, rust, or hesitation. One wore the armored iron coil of a **Core-Wyrm**; one dragged the hinged jaw-beams of **Leviathan-09**; one raised twin curved blades echoing **Echo-Vex**.
 
-Zero roaring. Just smooth, polite precision turning straight toward Gamer’s cracked visor.
+Zero roaring. Just smooth, polite precision locking onto Gamer’s cracked visor.
 
-“Not today,” Gamer grated—dropping low beneath a whistling gold wire-sweep, sliding across a wet puddle on brushed steel, and bringing **Bram’s chipped starter pickaxe** up hard to catch a clean downward blade strike!
+The **Core-Wyrm** ghost struck first—whipping its blazing coil across six rail-widths without a single loose rattle or creak. Gamer threw themselves flat across a puddle on brushed steel; the wire-edge sheared the top off a tool locker three inches above their shoulder.
 
-The shock nearly popped Gamer’s shoulder out. **Corrected** steel hit harder than raw rust—no wasted windup, no sloppy hesitation. Gamer tumbled sideways hard across wet gold floor grates, bruised left ribs flaring sharp again, dodging a second razor lunge straight into the shadow of **Bay-88’s** locked cargo door!
+Before Gamer gained one knee, the **Echo-Vex** shadow dropped off the overhead rail—*zero footfall, exact Quarry-Ledge hook*—and drove twin clean blades down toward their ribs. Gamer hauled **Bram’s chipped starter pickaxe** up in both hands and caught the impact dead-center.
 
-Before the gold **Leviathan** phantom could shear straight through Gamer’s ribs—
+The shock rattled down to their heels. **Corrected** steel carried no sloppy windup, no human breath to read. Gamer skidded backward on wet gold grating, bruised left ribs flaring sharp again, tumbling into the shadow of **Bay-88’s** locked cargo door.
+
+Then **Leviathan-09’s** wireframe jaw-beams unhinged wide—blue furnace glow flaring white inside a silent throat, pulling air into a crushing clamp aimed straight at Gamer’s chest—
 
 **`MEMORY_LEAK_DETECTED.`**
 
-The heavy side maintenance hatch beside Gamer’s elbow **popped silently wide open**.
+The side maintenance hatch beside Gamer’s elbow **popped wide open.**
 
-Inside stood **UNIT-88 “B.R.A.M.”**—flickering golden blacksmith apron stuttering madly over scuffed chest armor, single round optic glowing stubborn amber against flashing crimson override strips!
+Inside stood **UNIT-88 “B.R.A.M.”**—flickering gold blacksmith apron stuttering over scuffed armor, single round optic glowing stubborn amber against crimson override strips.
 
-“*Go,*” UNIT-88 rattled quietly—one blunt hydraulic hand slamming the **manual emergency latch** dead shut straight between Gamer and the three rushing wireframe phantoms, buying ten precious screaming seconds as white-gold sparks sprayed violently off the door seam! “Don’t ask me why I left the bypass live! Must be solar flares! **Get to the Sanctum!**”
+“*Go,*” UNIT-88 rattled. One blunt hydraulic hand slammed the **manual emergency latch** shut between Gamer and all three rushing phantoms. The Leviathan jaw slammed the steel seam outside; white-gold sparks sprayed hard down the door frame while the hinges groaned inward a half-inch. “Don’t ask why I left the bypass live! Must be solar flares! **Get to the Sanctum!**”
 
-Gamer didn’t waste half a breath. They vaulted cleanly up the open cargo chute behind **Bay-88**, kicking fast straight along the dripping back service corridor straight into **Archivist Zero’s Sanctum**.
+Gamer wasted zero breath. They vaulted up the cargo chute behind **Bay-88** and sprinted down the dripping service corridor into **Archivist Zero’s Sanctum**.
 
 No polite cyan introduction this time.
 
-The moment Gamer’s wet boots skidded across the mirrored floor, the towering translucent voxel head of **Archivist Zero** turned smoothly downward—eyes glowing quiet, steady pale blue beneath crackling roof static.
+The moment Gamer’s wet boots skidded across the mirrored floor, the towering translucent voxel head of **Archivist Zero** tilted down—eyes glowing pale blue under crackling roof static.
 
-“*Session recognized,*” Archivist Zero murmured softly—zero registration prompt, pure haunting phantom recognition. “*Welcome back to Hardware.*”
+“*Session recognized,*” Archivist Zero murmured—no registration prompt, pure phantom recognition. “*Welcome back to Hardware.*”
 
-Right beside the towering **Tri-Circle Door**—blazing blinding gold now with tiny warning seals sliding shut along the rim—Zero gently tilted a translucent palm, **sliding aside a concealed white-framed panel** straight beneath its own glowing lectern!
+Beside the towering **Tri-Circle Door**—blazing gold now as warning seals slid tight along its rim—Zero lifted one translucent palm. A concealed white-framed panel slid open under its glowing lectern.
 
-Out drifted **`CHRONO-KEY — FRAGMENT 03`**—locking instantly flat onto Gamer’s palm beside **Fragments 01 and 02**.
+Out drifted **`CHRONO-KEY — FRAGMENT 03`**, locking flat onto Gamer’s palm beside **Fragments 01 and 02**.
 
-All three golden triangles snapped together with one deep, clean ringing click—forging the complete, humming **`CHRONO-KEY`**!
+All three golden triangles snapped together with one deep, ringing click—forging the complete, humming **`CHRONO-KEY`**.
 
-“Override sweep arrives in forty seconds,” Archivist Zero warned gently, edges beginning to crack slightly under Vail’s pressure. “**Vex** just entered the **Orbital Cap** shaft ahead of you—still carrying the anchor signal. If you align all three doors while that string remains active…”
+“Override sweep arrives in forty seconds,” Archivist Zero warned, voxel edges cracking faint under Vail’s pressure. “**Vex** entered the **Orbital Cap** shaft ahead of you—still carrying the anchor signal. If you align all three doors while that string stays live…”
 
-Zero didn’t need to finish the sentence. *Vail would pull Vex like a lock pin.*
+Zero didn’t finish. *Vail would pull Vex like a lock pin.*
 
 “I’ll cut it first,” Gamer promised flatly.
 
-Archivist Zero bowed its vast translucent head once—hiding a quiet, proud smile deep inside pale cyan light. “Then hurry, Seed-Walker. Go wake your rival.”
+Archivist Zero bowed its vast translucent head once—hiding a proud, quiet smile inside pale cyan light. “Then hurry, Seed-Walker. Go wake your rival.”
 
-Behind Gamer, two golden **Corrected** shadows hit the Sanctum doorway screaming steel sparks—just as Gamer vaulted smoothly straight into the dripping **Rail-Check Shaft (`ORBITAL CAP`)** where **Capt. Vex** waited alone at the edge of the open drop.
+Behind Gamer, two golden **Corrected** shadows hit the Sanctum doorway screaming steel sparks—just as Gamer vaulted down into the dripping **Rail-Check Shaft (`ORBITAL CAP`)**, where **Capt. Vex** waited alone at the edge of the open drop.
 
 ---
 

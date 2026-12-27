@@ -10,73 +10,73 @@
 
 The ceiling broke ugly this time.
 
-Gamer tore straight up through the cracked asphalt intersection in **Drill-Tank** steel—shedding mud, rainwater, and scorching chunks of wet clay straight across the crosswalk—and snapped out onto **New Babel’s** rain-lashed pavement under a sky ripped raw with **Static Tempest**.
+Gamer tore up through cracked asphalt in **Drill-Tank** steel—throwing mud, rainwater, and wet clay over the crosswalk—and stepped onto **New Babel’s** pavement under a sky ripped raw with **Static Tempest**.
 
-No warm orange haze. No peaceful neon drizzle.
+No warm orange haze. No neon drizzle.
 
-Rolling banks of heavy violet cloud boiled directly overhead, splitting every five seconds with crackling horizontal arcs of **amber-and-cyan lightning** that bounced crazily off floating medieval stone spires and buzzing billboard screens. *Robo-Crows* tumbled sideways mid-flight, wings stuttering briefly into hollow wireframe before slamming down behind wet rooftop fences.
+Violet clouds boiled overhead, splitting every five seconds with horizontal arcs of **amber-and-cyan lightning** that bounced off floating wizard spires and buzzing billboards. *Robo-Crows* tumbled sideways mid-flight, wings stuttering into hollow wireframe before crashing behind wet rooftop fences.
 
-P.I.P. popped straight off Gamer’s chest plate—ditching its soggy fairy wings for its sleek **HUD drone** shell, blinking furiously against sideways sleet.
+P.I.P. popped off Gamer’s chest plate—ditching soggy fairy wings for its sleek **HUD drone** shell, blinking hard against sideways sleet.
 
-“Oh biscuits—that sky is *shouting!*” P.I.P. yelled over a sharp crackle of overhead voltage. “Seed integrity’s rattling straight down to ninety-two percent! Keep your visor sealed, pal!”
+“Oh biscuits—that sky is *shouting!*” P.I.P. yelled over crackling voltage. “Seed integrity’s rattling down to ninety-two percent! Keep your visor sealed, pal!”
 
-Gamer sprinted hard down the flooded subway boulevard toward **Rinn’s Corkboard Loft**—skidding right past a pair of gleaming, spotless **white-framed supply chests** bolted cleanly beside the crosswalk railing where trash bins used to sit.
+Gamer sprinted down the flooded boulevard toward **Rinn’s Corkboard Loft**—and skidded dead short beside two spotless **white-framed supply chests** bolted to the crosswalk railing where trash bins used to sit.
 
-Gamer skidded dead short.
+Not rusted dock salvage. Not cracked subway loot. **Pearl-white frames trimmed in glowing gold**, both brass clasps stamped with **twin round rims of Golden Spectacles**.
 
-Not rusted dock salvage. Not cracked subway loot. **Pearl-white brushed frames trimmed in delicate glowing gold**—and stamped clean right across both brass clasp plates glinted **two crisp round rims of Golden Spectacles**.
-
-One latch lay unsealed. Gamer kicked the lid open half an inch—no weapon inside, just a folded white receipt printed cleanly in tiny black ink:
+One latch sat unsealed. Gamer popped the lid half an inch. No weapon inside—only a folded white receipt printed in crisp black ink:
 
 `LOOP 01 LOGGED — SUBWAY CLEAR: 11m 04s.`  
 `PREFERRED TOOL: OBSOLETE IRON.`  
 `GRADE: VARIANT.`
 
-Cold anger tightened straight down Gamer’s spine. *He didn’t just watch,* Gamer realized, slamming the lid hard back down under driving neon rain. *He graded every turn.*
+Cold anger ran down Gamer’s spine. Their thumb slid across the stamped spectacle bridge on the lid—dry, un-scratched, immune to rain—then touched the scarred iron bevel of **Bram’s pickaxe** at their hip. *He didn’t just watch,* Gamer thought, slamming the chest shut. *He graded every turn.*
 
-Across the flooded intersection glowed the humming awning of **The Neon Flagon**—and right as amber lightning forked low above the street, the glowing ramen sign **glitched blinding white for half a second**, bleeding an old erased ghost-tag straight across wet brick:
+Across the intersection glowed the awning of **The Neon Flagon**. Amber lightning forked low above the street, and the ramen sign **glitched blinding white for half a second**, bleeding an erased ghost-tag across wet brick:
 
 **`SEED #001`**
 
-Before snapping instantly back to *OPEN — HOT RAMEN*.
+Then it snapped back to *OPEN — HOT RAMEN*.
 
-Beneath the striped awning, **Safira Chen** slammed a steaming bowl straight down onto her damp counter—glancing up sideways as Gamer jogged past the curb—and immediately froze.
+Beneath the striped awning, **Safira Chen** slammed a steaming bowl onto her counter, looked up as Gamer jogged past—and froze.
 
-Gamer reached straight into their pocket and dropped **three exact Sun-Marks and two copper chips** neatly onto her wet mat *before* she opened her mouth to name a price.
+Gamer dropped **three exact Sun-Marks and two copper chips** onto her wet mat *before* she opened her mouth to name a price.
 
-Safira stared down at the coins, then straight up at Gamer’s greasy, scarred visor, then instinctively glanced behind her shoulder at the **greasy chalk tally** scribbled on her cart wall—where one fresh extra hash-mark stared brightly back beside twelve old ones.
+Safira stared at the coins, then at Gamer’s scarred visor, then over her shoulder at the **greasy chalk tally** scribbled on her cart wall—where one fresh extra mark sat bright beside twelve old ones.
 
-“Wait…” Safira whispered, spatula slipping flat against the grill. “Hey! How’d you know the exact—no, seriously, do you owe me a tab or did *I* forget one?”
+“Wait…” Safira whispered, spatula slipping flat on the grill. “Hey! How’d you know the exact—did *you* forget a tab, or did *I*?”
 
-“Call us even,” Gamer called softly through pounding storm rain—and cut hard right up the narrow dripping stairwell above the flooded subway mouth straight into **Rinn’s Corkboard Loft**.
+“Call us even,” Gamer called through pounding rain—and took the dripping stairwell above the flooded subway mouth up to **Rinn’s Corkboard Loft**.
 
-Blue CRT light washed warm over soaking tweed coats and drumming skylights.
+Blue CRT light washed soaking tweed coats and drumming skylights.
 
-**Professor O. Rinn** didn’t even shout when Gamer shoved the attic door wide open.
+**Professor O. Rinn** didn’t shout when Gamer shoved the door open.
 
-He stood frozen dead center beside his corkboard wall—wild white hair glowing faintly under crackling roof static, thick glasses reflecting the **second Tri-Circle Door** humming bright cyan straight behind his pulled-back tarp.
+He stood frozen beside his corkboard—wild white hair lit faint by roof static, thick glasses reflecting the **second Tri-Circle Door** humming cyan behind his pulled-back tarp.
 
-Every single red yarn string across the giant wall—hundreds of knotted threads leading from *Spore-Mire*, *Cinder-Shelf*, *Glass-Weir*, *Canopy-Roofs*, and *Crater-01*—converged dead-straight onto **one pinned rectangular plastic square**:
+“Watch this,” Rinn muttered before Gamer even spoke. One trembling finger traced a single taut red thread from the pinned charcoal rubbing of **`SUB-LEVEL B`** up past a blue schematic of **Under-Bridge Drydock**, then jumped diagonally to a wet lunar blueprint stamped **`ORBITAL CAP`**. Another thread ran from a pressed *Spore-Mire* leaf through *Canopy-Roofs* into a circled dome above the stars.
+
+Every knotted line across the giant wall converged on **one pinned plastic rectangle**:
 
 **Gamer’s *Drift-Pod Suites* room keycard.**
 
-“Kid,” Rinn breathed—voice stripped of every usual manic bark, dead flat with stunned awe. “Tell me how a keycard I’ve never printed ended up at the center of my whole map before you even walked up my stairs.”
+“Kid,” Rinn breathed—manic bark gone, voice flat with awe. “Tell me how a keycard I’ve never printed ended up at the center of my whole map before you walked up my stairs.”
 
-Gamer walked straight past the board, pulled the tarp wide open, and pressed the humming edge of **`CHRONO-KEY — FRAGMENT 01`** gently against the pulsing cyan alcove cut beneath the second **Tri-Circle Door**.
+Gamer crossed to the humming door and pressed **`CHRONO-KEY — FRAGMENT 01`** against the cyan alcove cut beneath the arch.
 
-One crisp magnetic *click* popped open the matching side seal—releasing **`CHRONO-KEY — FRAGMENT 02`** straight into Gamer’s waiting palm!
+A crisp magnetic *click* popped open the matching seal—dropping **`CHRONO-KEY — FRAGMENT 02`** into Gamer’s waiting palm.
 
-Two thirds of the key burned steady warm gold inside Gamer’s fist.
+Two thirds of the key burned steady gold inside their fist.
 
-“He’s upstairs,” Gamer told Rinn—turning back toward the dripping skylight just as a blinding horizontal fork of **amber-cyan lightning** exploded right across the rooftop glass, killing every blue CRT monitor in the loft dead black! “Stay away from the white doors till this blows over.”
+“He’s upstairs,” Gamer told Rinn. Outside, a horizontal fork of **amber-cyan lightning** cracked across the skylight glass, killing every blue CRT monitor black. “Stay away from the white doors till this blows over.”
 
-Rinn swallowed hard—clutching his trembling red yarn tight against his vest. “And if it doesn’t?”
+Rinn swallowed, clutching trembling red yarn against his vest. “And if it doesn’t?”
 
-“Then don’t let go of the string,” Gamer said quietly—and took the wooden stairwell **three steps at a time** straight back out into the howling storm toward **The Neon Flagon**.
+“Don’t let go of the string,” Gamer said—and took the wooden stairwell **three steps at a time** back out into the howling storm toward **The Neon Flagon**.
 
 Not to eat. Not to hide.
 
-Because right through the rain-blurred bay window across the street—dry and calm behind warm paper lanterns—**the back booth was occupied.**
+Through the rain-blurred bay window across the street—dry and calm behind warm paper lanterns—**the back booth was occupied.**
 
 ---
 

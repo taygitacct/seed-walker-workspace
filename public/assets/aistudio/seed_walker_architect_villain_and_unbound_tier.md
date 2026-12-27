@@ -62,6 +62,7 @@ Seeing the journey from **Vail's own perspective** sharpens the Hero/Heroine's a
 | **Loop 3** *(Entry 042 — The Uninvited Guest)* | *"They stood before the tri-circle door with the exact boots they wore two lives ago. Even **Vex** is softening—a variable I never projected. Still, mercy means finishing the frame before the world hurts them again."* | Shows **Vail** genuinely thinks freezing the world protects humanity from pain. |
 | **Loop 4–5** *(Entry 088 — Direct Observation)* | *"Why carry the chipped mug? Why repair old steel instead of accepting a clean replacement? My glasses measure every swing, every pause—yet I still cannot solve the margin between *optimal* and *alive*."* | Escalates into direct encounters inside *The Flagon* and *Static Tempest* interference. |
 | **Loop 6+** *(Entry 100 — The Open Frame)* | *"Very well. If you refuse the museum I built to keep you safe, show me the build you forged without my polish. My lenses are ready."* | Sets up the deeply personal **White Atrium** duel where Vail fights *your* perfected silhouette. |
+| **Loop 10+** *(Unnumbered — Above the Margin)* | *(Margin ripped clean — no handwriting, only a crimson wax smear over the single stamped note: `…E4`)* | Quietly reveals Vail's own ledger was never the highest shelf—priming **The Countess** post-credits trigger. |
 
 ---
 
@@ -74,6 +75,7 @@ Seeing the journey from **Vail's own perspective** sharpens the Hero/Heroine's a
 | **Loop 3** *(Silhouette & Voice)* | Brief glimpses & terminal overrides | Opening **tri-circle doors** shows a calm white-and-gold **silhouette** (spectacles gleaming clearly) before fading into light; polite override on `G-C` console. | "He owns the doors—and he's been tracking every Era." |
 | **Loop 4–5** *(Direct Interference)* | Wandering non-hostile observer | Sits calmly in *The Flagon* back booth & boss rims asking clinical questions (*"Why keep the rusty mug? +0.04% survivability."*). Flips weather to **Static Tempest** & spawns **"Corrected" Champions**. | "He's been steering every loop—and doesn't want us leaving." |
 | **Loop 6+** *(Face-to-Face & Break)* | Full dialogue + Adaptive Boss Duel | Breaching **The White Atrium** (*Layer 0*) exposes the real world outside, P.I.P.'s origin, and the adaptive fight built from your **SpectacleTelemetry**. Defying him unlocks **Unbound Tier**. | "The real game just blew wide open." |
+| **Loop 10+** *(Post-Credits Stinger)* | Secret Post-Credits Cut *(10th Completed Playthrough)* | Completing *The White Atrium* on **Loop 10+** (4 loops past `Loop 6+` *Unbound*) extends the **`…E4`** echo into the awakening cut of **The Countess**—the true sovereign behind Calder Vail. | "Wait—*he* was on a wire too?!" |
 
 ---
 
@@ -156,7 +158,7 @@ Rarity sits **above Unique (Gold)** with **Dual-Era Affixes** and **Rewrite Sock
 ---
 
 ## 7. GODOT 4 IMPLEMENTATION HOOKS
-* **`SpectacleTelemetry` (`Resource` inside `meta_save.json`):** Passively records `{ loop_count, architect_clues_found, architect_stage, weapon_usage_counts, chrono_pause_ratio, preferred_era, spool_draw_rate, mastery_composite, defied_architect }` without requiring any player-facing telemetry clutter.
+* **`SpectacleTelemetry` (`Resource` inside `meta_save.json`):** Passively records `{ loop_count, architect_clues_found, architect_stage, weapon_usage_counts, chrono_pause_ratio, preferred_era, spool_draw_rate, mastery_composite, defied_architect, countess_awakened }` without requiring any player-facing telemetry clutter. When `loop_count >= 10` upon clearing *The White Atrium*, sets `countess_awakened = true` and queues the post-credits stinger.
 * **`SpectacleGlintProp` (`Node3D` + Billboard Shader):** Lightweight reusable emissive twin-ring glint node dropped subtly into Act I/II/III backgrounds (fades gently when camera approaches inside `8 m`).
 * **`ScalingCalculator` (*Wax & Wane* Wave):** Exposes `get_enemy_threat(loop, zone_tier, player_power_tier, rank_type)` across **all** mobs, elites, mini-bosses, dungeon bosses, world bosses, and **Calder Vail** so upgrade plateaus always deliver crisp overpower satisfaction before the next crest rises.
 
@@ -169,3 +171,18 @@ Locked during completion of the companion novel (`/novel/seed_walker_complete_fi
 * **Twist B — *The Spore-Smudge Mug* (`CL-17`):** **Saffron's** chipped clay mug holds a dried ring of *Spore-Mire* cyan spore-resin—the living biological filter tying *Spore-Mire → Canopy-Roofs → Hydro-Dome* together. Dismissed by **Vail** as *"+0.04% survivability"* clutter, it becomes the decisive anomaly that cracks **Vail's left Golden Spectacle lens** in the *White Atrium* (`SC-50`).
 * **Twist C — *The Needleless Compass* (`CL-18`):** **Vex's** brass compass sits empty because **Vail** tuned Vex's unwitting tether to track *Gamer* rather than north. Once Vex breaks the tether (`SC-47`), they hand the empty housing to Gamer by choice—and carry it beside *Toby's* dry brass button into deep space (`SC-52`).
 * **Blended Finale (`CL-19` — *Open Sky*):** Breaking the museum frame disengages resets (`AUTORESET: DISENGAGED. COURSE: UNLISTED.`), **Vail** remains behind by choice beside the un-pulled emergency lever to steady the shutters, **Vex** and *Unbound* **P.I.P.** stay aboard, the 4-note motif rings out as a **departure bell**, and one faint unmapped real-space echo answers **`…E4`** back from beyond the stars.
+* **Post-Credits Stinger (`SC-53` — *The Countess*):** Resolves the **`…E4`** echo on the final page of the novel and serves as the **`Loop 10+`** secret endgame trigger (see Section 9 below).
+
+---
+
+## 9. THE COUNTESS — TRUE MASTERMIND & `LOOP 10+` POST-CREDITS TRIGGER
+
+* **Playthrough Trigger (`Loop 10+`):** Currently planned narrative escalation culminates at **`Loop 6+`** (*The Open Frame* / *Unbound Tier*). Adding four loops beyond the planned arc sets **The Countess** trigger at **10 completed playthroughs (`Loop 10+`)**—lining up cleanly with the veteran `Loop 10` economy/mastery scaling checkpoint.
+  * **Unlock Rule:** Clearing *The White Atrium* (`SC-51` / *Open Sky* ending) on **`loop_count >= 10`** (`meta_save.json`) appends an unskippable first-time post-credits cut after the final **`…E4`** starfield chime and sets `countess_awakened = true` (replayable thereafter from the *Echo Archive*).
+* **Canon Role:** The sovereign power quietly running **Calder Vail (*The Architect*)** the entire time. Vail's *Layer 0* museum hangs inside her vaulted hall as a tiny glass paperweight—a tether rising out of his own ceiling. The faint **`…E4`** signal returning to the *Seed Engine* in `SC-52` is the sound of her distant black-glass receiver clicking off.
+* **Visual Silhouette & Design Brief:**
+  * Gothic aristocratic lethality inspired by *Lady Dimitrescu* (porcelain skin, ember-calm smiling eyes, wide-brimmed black velvet hat, high-collared midnight gown laced in crimson silk and tarnished gold, dark silk gloves, gilt key ring).
+  * **Short in stature** (smaller than the hall's brass candle-stands, towering purely through presence and dread rather than height).
+  * **Exaggerated anime-stylized curves**—pronounced full bust, narrow cinched waist, wide sculpted hips, and thick poised thighs moving beneath a split velvet hem.
+* **Stinger Sequence & Final Beat:** Stepping from the shadowed arch to turn Vail's *Layer 0* sphere in her gloved palm, her overwhelming white-gold and crimson radiance ignites the hall, cracks the gallery clockface, and makes **time itself shudder** backward and freeze—closing on the exact final line: **`The Countess has woken.`**
+

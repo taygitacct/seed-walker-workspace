@@ -711,6 +711,12 @@ export const ARCHITECT_REVEAL_STAGES: ArchitectStage[] = [
     clues: 'Full confrontation inside The White Atrium (Layer 0) exposing the outside world, P.I.P., and NPC fragments.',
     playerShift: 'Seal breaks — Unbound Tier opens.',
   },
+  {
+    loop: 'Loop 10+',
+    presence: 'Post-Credits · The Countess',
+    clues: 'Completing The White Atrium on the 10th+ playthrough extends the …E4 echo into a vaulted obsidian hall where Calder Vail’s Layer 0 hangs tethered inside a glass sphere.',
+    playerShift: 'Time shudders — “The Countess has woken.”',
+  },
 ];
 
 export interface UnboundUnlockRow {

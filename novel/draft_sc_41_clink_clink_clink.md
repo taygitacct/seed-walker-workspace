@@ -10,37 +10,37 @@
 
 Absolute darkness.
 
-Not lunar vacuum black with stars hanging above a rim. Thick, close, earthy cave-black—smelling faintly of wet basalt, cold ash, and raw dirt.
+Not lunar vacuum black with stars hanging above a rim. Thick, earthy cave-black—smelling of wet basalt, cold ash, and raw dirt.
 
 Silence stretched for **three full seconds**.
 
 No klaxon. No humming cooling fans. No muffled neon traffic.
 
-Then—close enough to vibrate straight up through Gamer’s boots—sounded three rhythmic metallic strikes:
+Then—close enough to vibrate up through Gamer’s boots—sounded three rhythmic metallic strikes:
 
 *CLINK.*  
 *CLINK.*  
 *CLINK.*
 
-A single jagged block of **Sun-Ore** cracked wide open across the dark stone wall—flooding a brand-new, freshly cut tunnel with warm golden light that forgot the sky.
+A jagged block of **Sun-Ore** cracked open across the stone wall, flooding a freshly cut tunnel with warm golden light that forgot the sky.
 
-Gamer inhaled hard—dry cold grit hitting their nose—and blinked eyes open sharper than before.
+Gamer inhaled—dry cold grit hitting their nose—and blinked eyes open sharper than before.
 
-Still wearing **Moon boots** thick with fine silver crater dust inside raw mud. Still strapped tight beneath the **24-slot Subspace Harness**, cracked visor pushed up off dust-streaked eyebrows, scarred **starter pickaxe** warm inside their right fist. Still carrying the **Mk. I**, **notched Mk. II**, and **Mk. III Data-Cubes**—plus **Saffron’s chipped clay mug** tucked safe inside folded wool alongside the **folded wax-paper honey-bun wrap**, **Toby’s dry button**, and **Vex’s quiet rivet**.
+Still wearing **Moon boots** dusted with fine silver crater ash inside raw mud. Still strapped beneath the **24-slot Subspace Harness**, cracked visor pushed up off dust-streaked eyebrows, scarred **starter pickaxe** warm in their right fist. Still carrying the **Mk. I**, **notched Mk. II**, and **Mk. III Data-Cubes**—plus **Saffron’s chipped clay mug** tucked inside folded wool beside the **honey-bun wax paper**, **Toby’s dry button**, and **Vex’s quiet rivet**.
 
-The deep bruising along their left ribs had softened down to a dull ghost-ache. Their **Hearth-Spool** ticked calm and heavy on their belt—**all three Winds back full**.
+The deep bruising along their left ribs had faded to a dull ghost-ache. Their **Hearth-Spool** ticked calm on their belt—**all three Winds back full**.
 
-*Everything below is gone,* Gamer knew instantly, a cold hollow stone dropping flat behind their sternum. *Bram won’t know my face. Saffron won’t remember pouring stew. Safira’s chalk board won’t know who paid last night.*
+*Everything below is gone,* Gamer knew, a cold hollow stone dropping behind their sternum. *Bram won’t know my face. Saffron won’t remember pouring stew. Safira’s chalk board won’t know who paid last night.*
 
-Only Gamer carried the whole stack clean across the white door.
+Only Gamer carried the whole stack across the white door.
 
-A soft muffled buzz rattled right inside the top pocket of Gamer’s canvas pack.
+A muffled buzz rattled inside the top pocket of their canvas pack.
 
-Out popped **P.I.P.**—back inside its flickering **brass fairy-lantern disguise**, tiny pixel wings fluttering furiously as it stretched wide and beamed bright gold across Gamer’s collar.
+Out popped **P.I.P.**—back inside its flickering **brass fairy-lantern disguise**, pixel wings fluttering as it stretched and beamed gold across Gamer’s collar.
 
-“Oh biscuits—new Seed, same dirt!” P.I.P. chirped, cheeky and wide-eyed, brushing dust off its lantern rim. “Seed integrity’s at **ninety-eight percent**, which is still basically an A-plus! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time.”
+“Oh biscuits—new Seed, same dirt!” P.I.P. chirped, cheeky and wide-eyed, brushing dust off its lantern rim. “Seed integrity’s at **ninety-eight percent**, which is basically an A-plus! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time.”
 
-Gamer swallowed hard around a dry throat—half smiling despite the heavy chest, reaching out to tap P.I.P.’s warm brass cap gently with one knuckle.
+Gamer swallowed past a dry throat—half smiling despite the heavy chest—and tapped P.I.P.’s warm brass cap with one knuckle.
 
 “Hey, P.I.P.?” Gamer murmured.
 
@@ -48,29 +48,33 @@ Gamer swallowed hard around a dry throat—half smiling despite the heavy chest,
 
 “Still remember the Moon?”
 
-P.I.P.’s fluttering wings slowed half a beat. For one blink, the bright fairy grin softened down into something far older, far truer—gold flickering warmly inside the brass glass.
+P.I.P.’s fluttering wings slowed half a beat. For one blink, the bright fairy grin softened into something older and truer—gold pulsing warm inside the brass glass.
 
 “Every screw,” P.I.P. whispered. “Promise.”
 
-Gamer tightened their pack straps, lifted **Bram’s chipped pickaxe** onto their shoulder, and turned up the rough new stone slope pointing straight toward *Geode-Hearth’s* hidden daylight bridge—already knowing which three planks would sit loose across the center span.
+For ten quiet breaths, Gamer stood still in the unfamiliar cave and took stock by touch alone. The strap of the *24-slot harness* bit the exact ridge of bruised bone left by *Echo-Vex*. Inside the **Mk. II Cube**, something faintly heavier shifted—cold silver edges bumping the chipped clay mug. Nothing else waited behind their eyelids. No storm coats on a peg. No spare footbridge cut at the middle plank.
+
+Gamer reached down, scraped a pinch of fresh dry basalt dust between thumb and forefinger, and let it fall. *Brand-new dirt. Same old weight.*
+
+They tightened their straps, slung **Bram’s chipped pickaxe** across one shoulder, and turned up the new stone slope toward *Geode-Hearth’s* hidden bridge—already knowing which three planks would sit loose across the center span.
 
 Before they took one full step—
 
 *Plip.*
 
-Something **warm and wet** slapped straight off the rough dry cave ceiling dead onto Gamer’s exposed collarbone.
+Something **warm and wet** slapped off the dry cave ceiling onto Gamer’s collarbone.
 
-Gamer froze flat.
+Gamer froze.
 
 Not cold spring seep. Not dusty mineral drip.
 
-Gamer wiped one gloved fingertip across the wet streak along their collar and lifted it close beneath the glowing **Sun-Ore** light.
+They wiped one gloved fingertip across the wet streak and held it under the glowing **Sun-Ore**.
 
-Hot. Salty-fresh. **Smelling unmistakably of warm tropical rain.**
+Hot. Salty-fresh. **Smelling of warm tropical rain.**
 
-High overhead, across miles of solid dry bedrock with zero sky and zero ocean above it, **a low faint rumble rolled sideways through raw stone.**
+High overhead, across miles of dry bedrock with zero sky and zero ocean above it, **a low rumble rolled sideways through solid stone.**
 
-*The floor cracked,* Gamer realized—cold wonder racing straight down their spine. *Carrying it all back broke the ceiling.*
+*The floor cracked,* Gamer realized, cold wonder running down their spine. *Carrying it all back broke the ceiling.*
 
 ## **SEED-WALKER**
 *(**`SEED #002` — GENERATED**)*

@@ -37,11 +37,12 @@ function ConceptImage({
 }) {
   const [failed, setFailed] = useState(false);
   const isPortrait = item.aspect === 'portrait';
+  const isSquare = item.aspect === 'square';
 
   if (failed) {
     return (
       <div
-        className={`flex ${isPortrait ? 'aspect-[3/4] max-h-[600px] mx-auto' : 'aspect-video'} w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-slate-800 via-slate-900 to-cyan-950/60 px-6 text-center text-slate-200 ${className}`}
+        className={`flex ${isPortrait ? 'aspect-[3/4] max-h-[600px] mx-auto' : isSquare ? 'aspect-square max-h-[600px] mx-auto' : 'aspect-video'} w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-slate-800 via-slate-900 to-cyan-950/60 px-6 text-center text-slate-200 ${className}`}
       >
         <ImageIcon className="h-6 w-6 text-amber-400/80" aria-hidden="true" />
         <span className="font-display text-sm font-semibold">{item.title}</span>
@@ -59,7 +60,9 @@ function ConceptImage({
       className={
         isPortrait
           ? `${inLightbox ? 'max-h-[75vh]' : 'max-h-[620px]'} aspect-[3/4] mx-auto w-auto object-contain bg-slate-950 ${className}`
-          : `aspect-video w-full object-cover bg-slate-900 ${className}`
+          : isSquare
+            ? `${inLightbox ? 'max-h-[75vh]' : 'max-h-[560px]'} aspect-square mx-auto w-auto object-contain bg-slate-950 ${className}`
+            : `aspect-video w-full object-cover bg-slate-900 ${className}`
       }
     />
   );
@@ -100,8 +103,20 @@ const FILTER_TABS: { id: ConceptFilter; label: string }[] = [
     label: `Dungeons (${ACT1_CONCEPT_ART.filter((i) => i.category === 'dungeon').length})`,
   },
   {
+    id: 'bosses',
+    label: `World Bosses (${ACT1_CONCEPT_ART.filter((i) => i.category === 'bosses').length})`,
+  },
+  {
+    id: 'act2',
+    label: `Act II · Overworld (${ACT1_CONCEPT_ART.filter((i) => i.category === 'act2').length})`,
+  },
+  {
+    id: 'act3',
+    label: `Act III · The Moon (${ACT1_CONCEPT_ART.filter((i) => i.category === 'act3').length})`,
+  },
+  {
     id: 'villain',
-    label: `The Architect (${ACT1_CONCEPT_ART.filter((i) => i.category === 'villain').length})`,
+    label: `Villains & Finale (${ACT1_CONCEPT_ART.filter((i) => i.category === 'villain').length})`,
   },
   {
     id: 'jackets',
@@ -157,15 +172,15 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
       <header className="flex flex-col gap-4 border-b border-slate-200 pb-6">
         <div className="space-y-1.5">
           <div className="text-xs font-semibold text-amber-700">
-            Act I · Hybrid 2.5D · Godot 4 Target Look
+            Acts I, II &amp; III · Hybrid 2.5D · Godot 4 Target Look
           </div>
           <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-            Act I Concept Art
+            Concept Art &amp; Visual Plates
           </h1>
           <p className="text-sm text-slate-600 max-w-5xl">
-            Godot 4 visual reference pack across expansive maps, streets &amp; business fronts,
-            wilds, benign &amp; malevolent creatures, the 3 initial dungeon gates, instanced hubs,
-            procedural dungeons, The Architect endgame tier, and companion novel concept book jackets.
+            Godot 4 visual reference pack across Act I, Act II &amp; Act III maps, districts, wilds,
+            benign &amp; malevolent creatures, world &amp; finale bosses, dungeon gates, instanced
+            hubs, procedural dungeons, The Architect &amp; The Countess, and novel book jackets.
           </p>
         </div>
 
@@ -315,7 +330,7 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
                 <div className="w-full overflow-hidden bg-slate-950 flex items-center justify-center">
                   <ConceptImage
                     item={item}
-                    className={`${item.aspect === 'portrait' ? 'max-h-[420px]' : ''} transition-transform duration-200 group-hover:scale-[1.02]`}
+                    className={`${item.aspect === 'portrait' || item.aspect === 'square' ? 'max-h-[420px]' : ''} transition-transform duration-200 group-hover:scale-[1.02]`}
                   />
                 </div>
                 <div className="p-4 space-y-1.5">
@@ -488,10 +503,10 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="space-y-0.5">
             <h2 className="font-display text-lg font-bold text-slate-900">
-              The Architect · Multi-Loop Reveal &amp; Unbound Tier
+              The Architect &amp; The Countess · Multi-Loop Reveal
             </h2>
             <p className="text-xs text-slate-500">
-              Calder Vail escalates from silent chalk marks in Loop 1 to a face-to-face reveal that blows the world wide open
+              Calder Vail escalates from silent chalk marks (Loop 1) to The White Atrium (Loop 6+)—until Loop 10+ awakens The Countess
             </p>
           </div>
           <button

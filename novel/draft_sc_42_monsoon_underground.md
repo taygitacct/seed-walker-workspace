@@ -8,97 +8,99 @@
 
 ---
 
-By the time Gamer stepped out onto the grand bridge overlooking **Geode-Hearth**, the dry canyon was pouring like a summer dock.
+By the time Gamer reached the grand bridge overlooking **Geode-Hearth**, the dry canyon was pouring like a summer dock.
 
-**Misplaced Monsoon.** Warm, heavy tropical rain slammed straight down out of the milk-gold cloud strata—turning flat volcanic flagstones into roaring ankle-deep streams, boiling steam off forge chimneys, and drumming violently off canvas awning roofs that had never been built to shed water.
+**Misplaced Monsoon.** Warm tropical rain hammered down out of the milk-gold cloud strata. Flat volcanic flagstones turned into ankle-deep streams. Canvas awnings sagged and slapped under water they were never stitched to shed. Every forge chimney spat thick white clouds of sweet, blistering steam straight up into the cave roof.
 
-No thunder from rockslides. Fat, sweet-smelling sky thunder echoing right inside a sealed cavern ceiling forty miles underground.
+No rockslide rumble. Fat, ozone-sweet sky thunder echoed inside sealed bedrock forty miles underground.
 
-Near the bridge curb, a tiny frightened **Spore-Hopper** mushroom creature huddled crookedly under an overturned slate tile, blinking wet pale spots straight up at the storm. Gamer stopped for three quiet beats—ignoring P.I.P.’s anxious little wing-buzz—dropped half a dry ration crumb beside its cap, and smiled once as it snatched the piece straight under its brim before hopping clear into the drain.
+Near the curb, a tiny **Spore-Hopper** huddled under an overturned slate tile, blinking pale spots at the deluge. Gamer stopped for three beats—ignoring P.I.P.’s anxious wing-buzz—dropped half a dry ration crumb beside its cap, and watched it tuck the piece under its brim before hopping into the drain.
 
-Right at the third plank across the bridge—*left heel dips half an inch, always the third*—Gamer moved automatically onto the solid beam without breaking stride.
+At the third plank—*left heel dips half an inch, always the third*—Gamer shifted onto solid oak without breaking stride.
 
-Inside **Geode-Hearth**, the forge lane hummed with wet hiss.
+Down Forge Lane, iron hissed loud as rain hit hot stone.
 
-Before the awning directly overhead even began dripping, **Bram** stood calmly up on a crate stretching a square of oiled brown tarp over his glowing anvil.
+Before the awning overhead even leaked, **Bram** stood on a crate tying oiled brown tarp over his glowing anvil. Rain streaked soot down his forearms; hot water popped off the coals in fragrant bursts of wet sulfur.
 
-He paused mid-knot as Gamer stepped beneath the eaves, squinting down at the fine **silver lunar ash** still crusted faintly along the seams of Gamer’s boots—then straight up to the scarred starter pickaxe hanging ready at Gamer’s belt.
+He paused mid-knot as Gamer ducked under the eaves. His eyes dropped to the **silver lunar ash** crusted inside their boot seams—then rose to the scarred starter pickaxe at their belt.
 
-“Funny,” Bram muttered, rubbing rain off his soot-stained brow. “Hanged this tarp ten minutes before the first drop hit. Just *felt* damp coming.” His thumb paused near Gamer’s shoulder. “And stop staring at me like you buried me once, New Boot. Pickaxe bevel looks right—better’n brand-new steel, if you ask me. Cold-Iron holds.”
+“Funny,” Bram muttered, wiping rain from his brow. “Hung this tarp ten minutes before the first drop hit. Just *felt* damp coming.” His thumb paused near Gamer’s shoulder. “And quit staring like you buried me once, New Boot. Pickaxe bevel looks right—better’n brand-new steel, ask me. Cold-Iron holds.”
 
-Gamer nodded once—throat tight, saying nothing—and ducked through the heavy oak door of **The Amber Flagon**.
+Gamer nodded once, throat tight, and pushed through the oak door of **The Amber Flagon**.
 
-Noise snapped shut into steam, hearth smoke, and the gentle corner lute playing *D. A. F-sharp. E.*—except even the wooden rafters groaned faintly overhead under pounding warm rain.
+Noise snapped into steam, hearth smoke, and the corner lute playing *D. A. F-sharp. E.* Overhead, dry rafters groaned under pounding warm rain.
 
-Before Gamer even slid onto the stool, **Saffron** slid a chipped ceramic bowl of steaming spiced *Glow-Cap Stew* cleanly across the counter right under their thumb.
+Before Gamer sat down, **Saffron** slid a chipped bowl of steaming *Glow-Cap Stew* across the counter right under their thumb.
 
-“Pulled every burnt mushroom cap out of the pot,” Saffron said briskly, wiping wet strands back from her smiling forehead. Then she stopped dead—wooden ladle hovering two inches off the kettle rim. “Wait. Why’d I do that? You haven’t even told me your name yet.”
+“Pulled every burnt cap out of the pot,” Saffron said, pushing wet hair off her forehead. Then she stopped—wooden ladle hovering two inches above the kettle. “Wait. Why’d I do that? You haven’t even told me your name.”
 
-Gamer wrapped both hands warm around the bowl—never mentioning the chipped twin mug riding safely dry inside their own pack right against their heart.
+Gamer wrapped both hands around the warm clay. Never mentioning the chipped twin mug riding dry inside their pack against their heart.
 
-“Thanks, Saffron,” Gamer said quietly. “It’s right how I like it.”
+“Thanks, Saffron,” Gamer said. “It’s right how I like it.”
 
-She blinked once, shivered lightly across her shoulders like a cold draft stepped across the hearth, and forced a warm shrug. “Well—eat fast. Storm’s acting wrong tonight. Even Old Man Orin’s wall started humming.”
+She blinked, shivered as if a cold draft crossed the hearth, and forced a shrug. “Eat fast. Storm’s acting wrong tonight. Even Old Man Orin’s wall started humming.”
 
-Gamer ate half the bowl fast, left double Sun-Marks neat beneath the rim, and cut straight out through the alley rain toward **Slate Parlor**—already knowing the shortcut under the iron awning.
+Gamer ate half the bowl, left double Sun-Marks under the rim, and cut out into alley rain toward **Slate Parlor**—already knowing the dry shortcut under the iron awning.
 
-Halfway down the flooded cobbles, a grappling hook bit crisp steel right above Gamer’s ear.
+Halfway down the flooded cobbles, a grapple hook bit steel above Gamer’s ear.
 
-Down dropped **Vex**—ragged **crimson scarf** drenched darker red, **empty brass compass** clicking inside their wet palm, twin cyan daggers spinning tight off their wrists right across the **left stone trapdoor** leading down into the lower drain.
+Down dropped **Vex**—**crimson scarf** soaked dark, **empty brass compass** clicking inside one wet palm, twin cyan daggers spinning off both wrists right over the **left stone trapdoor** to the lower drain.
 
-Except Gamer didn’t even glance left.
+Gamer didn’t glance left.
 
-Gamer vaulted smoothly **straight over the right-side barrel**, kicked clear of the trapdoor lip before Vex even popped the latch, and landed lightly three yards closer to Orin’s heavy door!
+They vaulted **over the right-side barrel**, cleared the trapdoor lip before Vex popped the latch, and landed three yards closer to Orin’s door.
 
-Vex froze—rain pouring straight off their jaw—eyes widening sharp beneath wet hair.
+Vex froze—rain pouring off their jaw—eyes widening under wet white hair.
 
-“*Whoa!*” Vex snapped, blades dropping an inch. “Hold on. How’d you know the left latch was rigged?”
+“*Whoa!*” Vex snapped, blades dropping an inch. “How’d you know the left latch was rigged?”
 
-Gamer turned calmly back in the drumming tropical downpour—looking straight at the **empty needleless compass** resting tight in Vex’s scarred grip.
+Gamer turned in the drumming downpour, gaze dropping to the **empty needleless compass** in Vex’s scarred grip.
 
-*Still watching,* Gamer realized—cold ache rising clean through their ribs.
+*Still watching,* Gamer realized. Cold ache pressed against their ribs.
 
-“You used the exact same wire last time,” Gamer said quietly.
+“You used the same wire last time,” Gamer said.
 
 Vex laughed—short, clipped, spooked beneath the swagger. “*Last time?* We haven’t met, mole-rat! Who’s keeping the stopwatch on you?”
 
-“Aw geez,” P.I.P. blurted inside Gamer’s wet lantern cage, flapping soaked brass wings fast. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
+“Aw geez,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
 
-Vex didn’t smile back. Their sharp eyes swept Gamer’s battered **24-slot Subspace Strap**, the scarred visor, and the calm dead-steady certainty in Gamer’s shoulders—and for one heartbeat, **Vex looked rattled enough to drop the smirk entirely**.
+Vex didn’t smile. Their eyes swept Gamer’s battered **24-slot Subspace Strap**, the cracked visor, the calm certainty across Gamer’s shoulders. They stepped half a pace sideways onto dry cobble, testing the angle as if waiting for Gamer to flinch. Gamer didn’t.
 
-Before Vex could throw a second question, a sharp **cyan glow** bled straight out beneath the sealed stone crack of **Old Man Orin’s door** behind Gamer’s shoulder.
+“What are you carrying under that coat?” Vex asked—lower, sharper, bravado peeling thin. “You smell like high altitude and cold steel. Nobody comes down that tunnel smelling like storm glass.”
+
+Before Gamer answered, **pale cyan light** bled out beneath the sealed stone crack of **Old Man Orin’s door**.
 
 The **Tri-Circle Door**.
 
-Not dead grey rock this time. Thin shimmering lines of pale cyan pulsed alive along all **three interlocking golden rings**—vibrating softly straight into the bottom of Gamer’s teeth!
+Not dead grey rock this time. Thin shimmering lines pulsed alive along all **three interlocking golden rings**—vibrating right into the base of Gamer’s teeth.
 
-Just beside the stone plinth, dry beneath the dripping overhang, someone had written four crisp words in **pale cyan chalk**:
+Beside the plinth, dry under the dripping overhang, sat four crisp words in **pale cyan chalk**:
 
 **`NOT YET. — M.`**
 
-Gamer crouched fast—heart hammering loud over pouring monsoon rain—and wedged two fingers clean behind the loose slab directly beneath Orin’s humming lintel, where a tiny white-framed alcove had popped open half an inch.
+Gamer crouched, heart hammering over monsoon rain, and wedged two fingers behind the loose slab under Orin’s lintel where a white-framed alcove had popped open half an inch.
 
-Cold brushed Gamer’s knuckles. Out slid **`CHRONO-KEY — FRAGMENT 01`**: a sharp beveled triangle of matte brushed gold humming steady warm resonance against their wet palm.
+Cold brushed their knuckles. Out slid **`CHRONO-KEY — FRAGMENT 01`**: a beveled triangle of brushed gold humming steady warmth against their wet palm.
 
-“Hey!” Vex barked, taking two fast strides forward—cutlass gleaming blue through warm mist. “What’s inside that—”
+“Hey!” Vex barked, taking two fast strides forward—dagger gleaming blue through warm mist. “What’s inside that—”
 
 *Chime.*
 
-One crisp, polite **glass chime** sounded **directly behind Gamer’s left ear**.
+One crisp, polite **glass chime** rang **right behind Gamer’s left ear**.
 
-Closer than the cave. Closer than any canopy glass. Right inside the wet air beside their collar.
+Closer than the cave. Closer than any canopy glass. Right inside wet air beside their collar.
 
-Rain didn’t just fall—for one razor frame, **every falling drop froze solid mid-air** around Gamer, Vex, and P.I.P., catching warm gold light off two tiny unseen circles hovering cleanly inside the storm mist behind the door.
+For one razor frame, **every falling drop froze mid-air** around Gamer, Vex, and P.I.P.—catching warm gold off two unseen circles hovering inside storm mist behind the door.
 
-Then gravity slammed back on.
+Gravity slammed back on.
 
-Rain exploded downward again—and when Gamer whipped around, the narrow alley behind Orin’s wall stood **dead empty**, chalk fading thin beneath pouring warm sheets of monsoon water.
+Rain exploded downward. When Gamer whipped around, the narrow alley behind Orin’s wall stood empty, chalk bleeding thin under warm sheets of water.
 
-“Back off the door, rookie,” Vex breathed—suddenly pale beneath the scarf, knuckles white on both dagger hilts. “We’re not staying down here.”
+“Back off the door, rookie,” Vex breathed—pale beneath the scarf, knuckles white on both hilts. “We’re not staying down here.”
 
-“Not planning on it,” Gamer answered, tucking **Fragment 01** straight beside the notched *Mk. II Cube*—and unlatching the **Quantum Relay Charm**, **Toby’s dry button**, and **Vex’s brass rivet** from the *Mk. III* back into their chest pouch where a hand could find them blind. “Next fragment’s in *New Babel*.”
+“Not planning on it,” Gamer said. They tucked **Fragment 01** beside the notched *Mk. II Cube*, unlatching the **Quantum Relay Charm**, **Toby’s dry button**, and **Vex’s brass rivet** back into their chest pouch where a hand could find them blind. “Next fragment’s in *New Babel*.”
 
-Gamer sprinted straight back down the flooded forge lane toward the hidden **Drill-Tank** ramp—leaving Vex staring hard at the **empty needleless compass** trembling faint cyan right inside their palm.
+Gamer sprinted down the flooded forge lane toward the hidden **Drill-Tank** ramp—leaving Vex staring at the **empty needleless compass** pulsing faint cyan in their palm.
 
 ---
 

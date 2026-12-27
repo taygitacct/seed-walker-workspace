@@ -6,7 +6,7 @@ export interface StoryboardFrame {
   title: string;
   imagePath: string;
   alt: string;
-  visualStyle: '3D Voxel Cinematic' | '2D Pixel Illustration';
+  visualStyle: '3D Voxel Cinematic' | '2D Pixel Illustration' | 'Anime Cinema Stinger';
   summary: string;
   scriptExcerpt: string;
   gameplayNote: string;
@@ -120,6 +120,40 @@ export const STORYBOARD_FRAMES: StoryboardFrame[] = [
     reviewNote:
       'Revision flag: door glyph generated as a triangle-in-circle instead of the scripted tri-circle symbol, and rendered in 2D pixel style. Flag to align with the final chosen art style before asset production.',
     sourceDocId: 'act1-script',
+  },
+  {
+    id: 'frame-07',
+    frameNumber: '07',
+    sceneRef: 'Post-Credits · SC-53 (Loop 10+)',
+    shotType: 'Wide Cathedral Reveal',
+    title: 'The Paperweight & Receiver',
+    imagePath: '/src/assets/images/countess_paperweight_hall_1798409979990.jpg',
+    alt: 'Wide gothic obsidian cathedral where a suspended glass sphere holds three stacked worlds and tiny Calder Vail tethered upward into the ceiling beside a brass receiver plinth and glowing white-crimson drop of light',
+    visualStyle: 'Anime Cinema Stinger',
+    summary:
+      'After three full seconds of black following the …E4 radio chime in Open Sky, a distant brass receiver clicks off inside a towering obsidian hall. Calder Vail’s entire Layer 0 museum hangs tethered like a paperweight from above.',
+    scriptExcerpt:
+      '“Inside its museum frame, a lone figure in pearl-white stood tiny and tired behind a cracked spectacle lens, steadying his shutters with no idea the wire running into his collar rose straight out of his own ceiling.”',
+    gameplayNote:
+      'Unlocks strictly after 10 completed playthroughs (Loop 10+ — 4 loops past Loop 6+ Unbound) when clearing The White Atrium.',
+    sourceDocId: 'countess-prompts',
+  },
+  {
+    id: 'frame-08',
+    frameNumber: '08',
+    sceneRef: 'Post-Credits · SC-53 Final Beat',
+    shotType: 'Low-Angle Power Surge',
+    title: 'The Countess Has Woken',
+    imagePath: '/src/assets/images/countess_awakening_surge_1798409980895.jpg',
+    alt: 'Low-angle climax frame of The Countess cradling the three-world sphere while blinding white-gold and crimson energy erupts from beneath her heels, splitting a brass clockface and igniting a crown of concentric burning rings',
+    visualStyle: 'Anime Cinema Stinger',
+    summary:
+      'Her gloved hand turns the sphere half an inch and floods the hall with white-gold and arterial crimson power. Dust freezes into glowing halos, the gallery clock splits backward in time, and the frame hard-cuts on her awakening line.',
+    scriptExcerpt:
+      '“Oh, Calder,” she murmured—velvet-soft, amused, almost fond. “Four hundred neat drafts, and you still let them steal the compass.” … The Countess has woken.',
+    gameplayNote:
+      'Sets countess_awakened = true inside SpectacleTelemetry (meta_save.json) and unlocks replay inside the Echo Archive.',
+    sourceDocId: 'countess-prompts',
   },
 ];
 

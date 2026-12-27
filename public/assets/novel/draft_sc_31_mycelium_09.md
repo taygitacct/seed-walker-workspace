@@ -1,4 +1,4 @@
-# Project: Seed-Walker — Stage 6 Draft: `SC-31` — *`G3-A`: Mycelium-09*
+# Project: Seed-Walker — Stage 6 Draft: `SC-31` — *Mycelium-09*
 
 **Act / Loop:** Loop 1 · Act III (*The Moon — Coolant Vault Annex `G3-A`*)  
 **Beat:** Beat 9 (`G3-A` Boss Clear & *Twist B* Lock)  

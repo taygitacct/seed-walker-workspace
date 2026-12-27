@@ -1,4 +1,4 @@
-# Project: Seed-Walker — Stage 6 Draft: `SC-34` — *The Sea of Static & `G3-C`*
+# Project: Seed-Walker — Stage 6 Draft: `SC-34` — *The Sea of Static*
 
 **Act / Loop:** Loop 1 · Act III (*The Moon — The Sea of Static, Master Buoy Terminal `G3-C`*)  
 **Beat:** Beat 9 (Final Act III Gate Clear & 4-Note Master Clock Sync)  
@@ -26,7 +26,7 @@ Then a tiny, scratched **yellow spherical beacon drone** bobbed gently up out of
 
 P.I.P. drifted softly down beside the yellow sphere—cyan fins flickering quiet recognition. “Hold on…” P.I.P. murmured. “I know that song. That’s the exact tune Toby was humming by the underground lake… and Captain Tobias out on the flooded highway.”
 
-T0-B1 tilted its scuffed yellow casing happily toward the silver basin, where three dimmed **relay pylons** drifted slowly out past a jagged cluster of sunken server towers. Behind them, hovering upright inside a glass cage suspended over the center of the crystal sea, swung a huge **Floating Brass Sonar Bell**—silent and cold: **`G3-C` — Master Buoy Terminal**.
+T0-B1 tilted its scuffed yellow casing happily toward the silver basin, where three dimmed **relay pylons** drifted slowly out past a jagged cluster of sunken server towers. Behind them, hovering upright inside a glass cage suspended over the center of the crystal sea, swung a huge **Floating Brass Sonar Bell**—silent and cold: the **Master Buoy Terminal**.
 
 Right above it orbited **three broken satellite shells**—matte white and scorched gold, spinning out of phase around each other—each one screeching one **fractured, off-key slice** of the four-note melody straight across the basin.
 
@@ -98,7 +98,7 @@ T0-B1 spun twice happily in zero-G beside Gamer’s cracked visor—projecting, 
 
 “*`PRIORITY FRIEND DETECTED.`* Thank you for remembering the song, fisher. Safe flight lane unlocked. Catch you on the next tide!”
 
-Gamer stood quiet on the calm glass rim for three slow breaths—feeling the **Quantum Relay Charm** settle warm against their chest pouch beside **Toby’s dry brass button**. All three Act III gates (**`G3-A`**, **`G3-B`**, **`G3-C`**) stood glowing green around the crater horizon.
+Gamer stood quiet on the calm glass rim for three slow breaths—feeling the **Quantum Relay Charm** settle warm against their chest pouch beside **Toby’s dry brass button**. All three **Crater-01** seals stood glowing green around the crater horizon.
 
 Behind them, up the smooth silver promenade inside **Crater-01 Outpost**, warm amber filament lights blinked invitingly behind the curved glass airlock of **`Zero-G Flagon`**.
 

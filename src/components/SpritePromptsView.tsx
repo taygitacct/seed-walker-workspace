@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Check, Copy } from 'lucide-react';
 import { composeFullPrompt, parseSpritePromptDoc } from '../lib/spriteParser';
 
-type SpriteAct = 'act1' | 'act2' | 'act3';
+type SpriteAct = 'act1' | 'act2' | 'act3' | 'countess';
 
 interface SpritePromptsViewProps {
   docContents: Record<string, string>;
@@ -13,6 +13,7 @@ const ACT_TABS: { id: SpriteAct; label: string; docId: string; accent: string }[
   { id: 'act1', label: 'Act I · Underworld', docId: 'act1-sprites', accent: 'text-amber-700' },
   { id: 'act2', label: 'Act II · Overworld', docId: 'act2-sprites', accent: 'text-cyan-700' },
   { id: 'act3', label: 'Act III · Moon', docId: 'act3-sprites', accent: 'text-indigo-700' },
+  { id: 'countess', label: 'Loop 10+ · The Countess', docId: 'countess-prompts', accent: 'text-rose-700' },
 ];
 
 export function SpritePromptsView({

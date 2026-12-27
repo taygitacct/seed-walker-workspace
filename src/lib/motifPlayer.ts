@@ -1,4 +1,4 @@
-export type MotifEra = 'act1' | 'act2' | 'act3' | 'harmony' | 'architect';
+export type MotifEra = 'act1' | 'act2' | 'act3' | 'harmony' | 'architect' | 'countess';
 
 export interface MotifNote {
   freq: number;
@@ -39,6 +39,11 @@ export const MOTIF_PRESETS: MotifPreset[] = [
     label: 'Architect Chime',
     subtitle: 'Loop 1 polite pause cue',
   },
+  {
+    id: 'countess',
+    label: 'Countess · E4',
+    subtitle: 'Loop 10+ return echo',
+  },
 ];
 
 // Toby's canon 4-note melody ("Doo—do—dee—dum"): warm D major / suspended cadence
@@ -54,6 +59,15 @@ export function buildMotifSchedule(era: MotifEra): MotifNote[] {
     return [
       { freq: 587.33, startSec: 0.0, durationSec: 0.5, gain: 0.14 }, // D5 sterile glass
       { freq: 880.0, startSec: 0.06, durationSec: 0.7, gain: 0.08 }, // A5 crisp overtone
+    ];
+  }
+
+  if (era === 'countess') {
+    return [
+      { freq: 164.81, startSec: 0.0, durationSec: 2.1, gain: 0.14 }, // E3 obsidian organ base
+      { freq: 329.63, startSec: 0.08, durationSec: 1.9, gain: 0.09 }, // E4 answering echo
+      { freq: 493.88, startSec: 0.16, durationSec: 1.6, gain: 0.05 }, // B4 hollow fifth
+      { freq: 311.13, startSec: 0.55, durationSec: 1.35, gain: 0.04 }, // D#4 subtle crimson tension
     ];
   }
 
@@ -113,6 +127,10 @@ export function playMotifPreview(era: MotifEra): boolean {
       osc.type = 'sine';
       filter.type = 'highpass';
       filter.frequency.setValueAtTime(220, now + note.startSec);
+    } else if (era === 'countess') {
+      osc.type = 'sawtooth';
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(520, now + note.startSec);
     } else {
       osc.type = 'triangle';
       filter.type = 'lowpass';

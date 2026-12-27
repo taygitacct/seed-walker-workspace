@@ -8,86 +8,88 @@
 
 ---
 
-Cold humid mist clung thick along the gleaming vertical rails of **`ORBITAL CAP`**.
+Cold humid mist clung along the vertical rails of **`ORBITAL CAP`**.
 
-Standing dead center across the closed circular shaft rim—trench coat drenched, twin cyan energy blades hum-low in both fists—waited **Capt. Vex**. Looking straight down at Gamer’s **complete humming `Chrono-Key`**, then flicking sharp eyes sideways toward the echoing clatter of **Corrected** silhouettes closing down the outer bay behind Gamer’s boot heels.
+Standing center-frame on the circular shaft rim—coat drenched, twin cyan blades humming low—waited **Capt. Vex**. Their gaze locked onto Gamer’s humming **`Chrono-Key`**, then flicked toward the clatter of **Corrected** silhouettes closing down the outer bay behind Gamer’s heels.
 
-Right out of the middle of Vex’s chest, invisible to Vex’s own eyes yet glaring bright gold beneath the warmth of Gamer’s *Quantum Relay Charm*, **Calder Vail’s razor-thin golden thread** rose dead-straight upward past the steel roof beams toward an unseen sky.
+Out of Vex’s chest, invisible to their own eyes yet glaring bright under Gamer’s *Quantum Relay Charm*, **Calder Vail’s golden thread** rose taut through the steel roof beams toward an unseen sky.
 
-“Late again,” Vex snapped—voice tight, fast, pushed a half-step louder than normal to drown out shaking nerves. “Hand over the key, mole-rat. You’ve got no clue what’s waiting past that door.”
+“Late again,” Vex snapped—voice fast, pushed loud to drown out shaking nerves. “Hand over the key, mole-rat. You’ve got no clue what waits past that door.”
 
-“Neither do you,” Gamer said quietly, stopping ten feet short—leaving **Bram’s chipped pickaxe** hanging low at their side. “Not really. Vex… stop moving for ten seconds.”
+“Neither do you,” Gamer said, stopping ten feet short—leaving **Bram’s chipped pickaxe** hanging low at their side. “Not yet. Vex… stop moving for ten seconds.”
 
-“I don’t stop for *anyone*!” Vex’s left hand twitched hard against the **empty brass compass** buried deep inside their pocket. “You beat me in *Geode-Hearth*. You beat me off the pier. Every time I turn around you’re two paces ahead carrying old junk—and I’m **still** supposed to let you open the finish line?”
+“I don’t stop for *anyone*!” Vex’s left hand twitched against the **empty brass compass** buried in their pocket. “You beat me in *Geode-Hearth*. You beat me off the pier. Every time I turn around you’re two paces ahead carrying old junk—and I’m *still* supposed to let you crack the finish line?”
 
-“It isn’t a race anymore,” Gamer said flatly. “**Calder Vail** is standing over your shoulder holding a string.”
+“It isn’t a race,” Gamer said flatly. “**Calder Vail** is standing over your shoulder holding a string.”
 
-Vex’s laugh cut dry and ugly through the humming shaft air. “Cute trick. Try keeping my edge straight in a basement shaft without falling flat on your—”
+Vex’s laugh cut dry through humid air. “Cute trick. Keep my edge in a basement shaft without falling flat on your—”
 
-“*Your edge isn’t yours,*” Gamer cut in—not cruel, just dead honest—and took one firm step forward.
+“*Your edge isn’t yours,*” Gamer cut in—steady, un-cruel—and took one firm step forward.
 
-Something snapped straight behind Vex’s eyes—not anger alone, pure humiliated **terror**.
+Vex’s breath hitched. Their eyes flicked wildly between Gamer’s scarred visor and the empty air over their own shoulders. “Shut up. You don’t know what I gave up to stay fast.”
 
-*If the speed isn’t mine, what’s left?*
+“Then explain why Orin never heard your boots touch down,” Gamer pressed. “Explain why you fell twenty feet onto hollow timber without kicking a pebble. You never even looked down.”
 
-Vex lunged!
+“Because I’m *good*, mole-rat!” Vex’s voice cracked raw on the last syllable—blades trembling an inch higher, white knuckles choking both hilts. “If the speed isn’t mine—if the jump isn’t mine—then *what’s left?* Tell me I didn’t earn a single rung up this well!”
 
-No sly grin. No clean playful feint. **Pure bitter desperation.** Twin cyan blades whipped forward fast enough to sing clean through humid lunar air—catching Gamer off-balance before they raised the pickaxe neck!
+Before Gamer finished opening their mouth, terror snapped Vex forward.
 
-Gamer twisted sideways fast—eating a vicious spinning **elbow slam** dead flat across the **cracked port visor**.
+No sly grin. No playful feint. **Just desperate pride.** Twin cyan blades sang through wet lunar air—catching Gamer before they raised the pickaxe neck.
+
+Gamer twisted hard—eating a spinning **elbow slam** flat across the **cracked port visor**.
 
 *CRACK!*
 
-Glass exploded across Gamer’s cheek. Warm salt blood beaded straight down along their jawbone as Gamer slammed hard back-shoulder against the slick titanium rail post—breath knocking short, left ribs flaring bright orange!
+Glass exploded across Gamer’s cheek. Warm blood ran down their jawbone as Gamer slammed back against the slick titanium rail—breath knocked short, left ribs flaring bright orange.
 
-“*Gamer!*” P.I.P. shrieked sharply—nearly darting straight at Vex’s collar before Gamer threw one steady hand up to hold the drone back.
+“*Gamer!*” P.I.P. shrieked, nearly darting at Vex’s collar until Gamer lifted one hand to hold the drone back.
 
-“Wait!” Gamer spat blood clean onto the wet gold grate—breathing hard, staring dead-straight up into Vex’s furious, panting face hovering two feet away with both blades quivering wildly at Gamer’s throat.
+“Wait!” Gamer spat blood onto the wet gold grate. Panting hard, staring up into Vex’s furious face two feet away, both blades shaking at Gamer’s throat.
 
 Gamer didn’t raise the pickaxe. Didn’t pull a **Hearth-Spool** Wind.
 
-With one steady, trembling gloved hand, Gamer reached into their chest pouch and lifted **two small things straight up between Vex’s blades**:
+With one steady gloved hand, they reached into their chest pouch and lifted **two small things between Vex’s blades**:
 
-First: **the dull brass coat rivet** torn from Vex’s trench coat down in `SUB-LEVEL A`.  
+First: **the dull brass coat rivet** torn from Vex’s coat in `SUB-LEVEL A`.  
 Second: **the glowing `Quantum Relay Charm`**.
 
-Right as the charm’s pale cyan shimmer kissed the brass rivet’s face—
+The moment the charm’s pale cyan shimmer kissed the brass rivet—
 
-**The rivet lit blazing gold.**
+**The rivet blazed gold.**
 
-Not faint. Not maybe. It **pulsed**—*thump… thump… thump…*—in exact razor-sync with the quiet polite **glass chime** rippling softly down straight through the vertical shaft ceiling!
+Not faint. Not maybe. It **pulsed**—*thump… thump… thump…*—in exact sync with the polite **glass chime** rippling down through the shaft ceiling.
 
 *Chime.*
 
-And right underneath the glowing charm’s arc, catching the wet brushed-gold reflection along the smooth bulkhead mirror directly beside Vex’s left shoulder—
+And inside the charm’s arc, catching the wet brushed-gold reflection on the bulkhead mirror beside Vex’s shoulder—
 
-**the glowing golden thread snapped visible straight out of Vex’s chest.**
+**the golden thread snapped visible out of Vex’s chest.**
 
-Stretching thin and tight up past the curved rim. Anchored straight onto **two twin glowing golden spectacle rims** gleaming calm, level, and spotless in the glass above their own reflection.
+Stretching thin and taut past the curved rim. Anchored onto **two twin glowing golden spectacle rims** gleaming calm, level, and spotless above their own reflection.
 
-Vex froze dead still.
+Vex froze.
 
-Every drop of color drained clean out of their jaw. Both cyan blades trembled violently downward an inch, dimming low toward pale dying sparks.
+Every drop of color drained off their jaw. Both cyan blades trembled downward an inch, dimming to dying sparks.
 
-“…No,” Vex whispered—barely a breath, every bit of swagger shattered instantly down to bare bone. “No—that’s—*my grapple.* My jumps. I trained—I beat the quarry—I survived the pier—”
+“…No,” Vex whispered—bravado stripped down to bare bone. “No—that’s—*my grapple.* My jumps. I trained—I beat the quarry—I survived the pier—”
 
-“You survived the pier because you’re stubborn,” Gamer said quietly—blood trickling warm down their chin, voice completely gentle. “He didn’t make you brave. He just tied his stopwatch onto your coat so he could measure me against you.”
+“You survived the pier because you’re stubborn,” Gamer said—blood trickling warm down their chin, voice quiet. “He didn’t make you brave. He tied his stopwatch to your coat to measure me against you.”
 
-Vex staggered one clumsy step backward—boot catching awkwardly against the raised seam rail for the **very first time since Act I**. Their hand jerked blindly down to yank **the empty needleless compass** straight out of their trench-coat pocket.
+Vex staggered one clumsy step back—boot catching awkwardly on the raised seam rail for the **first time since the Underworld**. Their hand jerked down to yank **the empty needleless compass** from their coat pocket.
 
-Under the charm’s pale light, the hollow brass glass pulsed faint **cyan-gold**—**pointing dead straight at Gamer’s bruised sternum**, shifting smoothly left and right whenever Gamer breathed!
+Under the charm’s pale light, the hollow brass glass pulsed **cyan-gold**—**pointing at Gamer’s bruised sternum**, shifting left and right whenever Gamer breathed.
 
 Not north. Never north.
 
 *Gamer.*
 
-“*Bastard,*” Vex breathed—voice cracking clean through on pure raw hurt and shame, eyes shining bright and furious behind wet messy white hair. “He used my own compass to chase you?”
+“*Bastard,*” Vex breathed—voice cracking on raw hurt and shame, eyes shining furious under wet white hair. “He used my own compass to chase you?”
 
-“Yeah,” Gamer said softly, resting their scarred palm lightly over the edge of Vex’s shaking wrist. Real pulse hammering wildly beneath dry skin. “Just like he locked the whole world behind glass to stop himself from losing anyone.”
+“Yeah,” Gamer said, resting their scarred palm lightly over Vex’s shaking wrist. A real pulse hammered beneath dry skin. “Same way he locked the world behind glass to stop himself from losing anyone.”
 
-For two long quiet seconds, neither of them looked away. Zero race. Zero wall left between them.
+For two long seconds, neither looked away. Zero race. Zero wall left between them.
 
-Then—outside the main **`ORBITAL CAP`** blast doors—**heavy steel slammed loud** as **Vail’s override klaxons** drowned the shaft crimson and white-gold wireframe claws began tearing straight through the sealed lock!
+Outside **`ORBITAL CAP`**, **heavy steel slammed**. **Vail’s override klaxons** drowned the shaft crimson as white-gold wireframe claws tore into the sealed lock.
 
 ---
 

@@ -28,7 +28,7 @@ Gamer raised their gloved hand once—watching fine silver ash cling motionless 
 
 Half a mile down the curving slope rose **The Seed Engine**.
 
-It was bigger up close than any canyon spire in Act I or glass tower in Act II. A colossal obsidian monolith hanging suspended off the crater floor without a single support strut, split top-to-bottom by pulsing **golden voxel veins**. Around its lower third, thick crusts of **crimson glitch-frost** crept upward—slow, silent, eating sharp notches straight out of matte black stone.
+It was bigger up close than any canyon spire in the Underworld or glass tower in New Babel. A colossal obsidian monolith hanging suspended off the crater floor without a single support strut, split top-to-bottom by pulsing **golden voxel veins**. Around its lower third, thick crusts of **crimson glitch-frost** crept upward—slow, silent, eating sharp notches straight out of matte black stone.
 
 Where the red crust met gold light, individual bricks shuddered out of alignment for half a frame before snapping back wrong.
 

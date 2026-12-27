@@ -1,4 +1,4 @@
-# Project: Seed-Walker — Stage 6 Draft: `SC-33` — *`G3-B`: Orbital Cap*
+# Project: Seed-Walker — Stage 6 Draft: `SC-33` — *Orbital Cap*
 
 **Act / Loop:** Loop 1 · Act III (*The Moon — Launch-Deck Zero, Rail-Check Shaft `G3-B`*)  
 **Beat:** Beat 9 (`G3-B` Boss Clear & Full Vertical Spine Confirmation)  
@@ -8,7 +8,7 @@
 
 ---
 
-The air inside **Rail-Check Shaft `G3-B`** felt colder than the hangar—dead dry, metallic, ringing subtly like an empty elevator well twenty stories tall.
+The air inside the **Rail-Check Shaft** felt colder than the hangar—dead dry, metallic, ringing subtly like an empty elevator well twenty stories tall.
 
 Thick twin **vertical titanium rails** plunged straight down from Gamer’s boots past a gleaming circular glass floor seal thirty meters below, ringed with warning amber beacons blinking steady in silence.
 
@@ -106,7 +106,7 @@ She didn’t ask about the bruising on Gamer’s ribs. She simply pulled the gle
 
 “Look after yourself down on the crystal sea, rookie,” Vance said quietly. “**Nav-Bot T0-B1’s** been humming waiting on that final buoy for cycles. Finish the clock… and your **Space Form** flies clean against whatever’s sitting on that monolith.”
 
-Gamer nodded once—ribs aching steady, **one *Hearth-Spool* Wind left**, port visor cracked sharp, two gates green (**`G3-A`**, **`G3-B`**)—and stepped back out toward the shimmering silver glow of **`The Sea of Static`**.
+Gamer nodded once—ribs aching steady, **one *Hearth-Spool* Wind left**, port visor cracked sharp, two seals green (**Coolant Vault**, **Orbital Cap**)—and stepped back out toward the shimmering silver glow of **`The Sea of Static`**.
 
 ---
 

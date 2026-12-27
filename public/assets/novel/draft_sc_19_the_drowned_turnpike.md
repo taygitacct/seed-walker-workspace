@@ -8,39 +8,51 @@
 
 ---
 
-Fog sat thick and luminous over **The Drowned Turnpike**.
+Fog hung thick and pale over **The Drowned Turnpike**.
 
-Half-submerged six-lane concrete highway piers tilted quietly out of oily bioluminescent tide—rusted roofs of sunken yellow taxis glowing faintly underneath schools of translucent **Puddle-Koi** gliding smooth across submerged crosswalk stripes.
+Past the edge of downtown concrete, traffic noise drained into black tide lapping rusted guardrails. Half-sunk six-lane highway piers tilted out of oily bioluminescent water. Broken green exit signs grazed the surface above the glowing roofs of sunken **yellow taxis**. Translucent **Puddle-Koi** drifted over drowned crosswalk stripes. Along the broken ramp, two **Scrap-Crabs** in license-plate shells froze flat against gravel, polishing lost coins between stubby claws.
 
-Moored beside a sagging overpass ramp bobbed a patched yellow tugboat. On its bow, coiling frayed hemp rope across one shoulder, stood **Captain Tobias**—softly **whistling three slow notes out into the fog:**
+Through the pearly drift groaned a lone **brass foghorn**. The note vibrated low in Gamer’s ribs before dying into dark ripples.
+
+Moored beside a sagging overpass ramp bobbed a patched yellow tugboat, hull scarred brown from years of rebar pilings. On the bow stood **Captain Tobias**, coiling frayed hemp over one shoulder. He stared across the flat black tide and **whistled three slow notes into the fog:**
 
 *`D4 — A4 — F#4 — __`*
 
-He stopped dead—**and two hundred yards out beneath dark bay ripples, a muffled metallic buoy gently finished the fourth note back:**
+He stopped. Lips parted, coil resting against his oilskin sleeve.
+
+For two heartbeats, only wet wood creaked against rubber tires.
+
+**Then—two hundred yards out beneath dark ripples—a muffled harbor buoy finished the fourth note:**
 
 *`…E4.`*
 
-Gamer froze one foot off the wet concrete lip.
+Gamer froze one boot off the concrete lip. Hair prickled cold down their neck beneath *Vespera’s* rain-wrap.
 
-“Easy on the pier, landlubber,” Tobias called softly without looking surprised, flicking a warm rotating brass spotlight straight over slick algae slabs. “Those edges slip like greased eels. You hear that?”
+“Easy on the pier, landlubber,” Tobias called, unfazed. He clicked on a warm brass spotlight that cut wide amber across slick algae slabs and sunken taxi aerials. “Those ledges slip like greased eels. You hear that?”
 
-“Yeah,” Gamer said quietly, stepping carefully aboard the warm steel gunwale as a floating jellyfish-like **Fog-Drifter** bumped sparking power cords harmlessly off the insulated bow fender. “The fourth note.”
+“Yeah,” Gamer said. They stepped aboard the swaying steel gunwale as a drifting **Fog-Drifter** bumped sparking billboard cords off the tug’s rubber fender. “The fourth note. Right on pitch.”
 
-“My compass has been spinning wild since dawn,” Tobias sighed—resting both forearms on the wet rail, peering down into dark green tide. “I don’t salvage past midnight anymore. Every time the water drops flat and I hum that old tune—something dead below the interchange **finishes the song**. Feels like an old cave-fisher’s lullaby from before the water rose.”
+“Been doing it since the water turned warm,” Tobias sighed, leaning weathered forearms on the damp rail. He pulled a cracked brass compass off his belt chain. Its needle shivered between east and nowhere, refusing north.
 
-Down on the humming deck console beside Tobias’s elbow, **a green phosphor sonar sweep flared bright**—locking dead-straight down below three collapsed highway pylons where a sunken **toll-booth plinth** pulsed steady electric-cyan beneath forty feet of oil-dark water!
+“Quit trusting noon three summers back,” Tobias murmured, snapping the lid shut. “Every clear Tuesday, shadow dead under my boots, that needle still pulled down toward the drowned toll booths. Haven’t salvaged past midnight since. Every time the tide goes flat and I hum that old tune—something under the interchange **finishes the song**. Feels like a cave-fisher’s lullaby from before the water rose.”
 
-“`G2-C`: **The Flooded Turnpike Vault**,” P.I.P. read softly off the bouncing sonar ring, blue visor narrowing low. “Exact same steady pulse interval as *Toby’s* buoy back in *Glass-Weir*. Just louder.”
+Gamer’s thumb grazed **Toby’s dry brass button** inside their vest pocket. A soaked yellow raincoat rocking on mossy pier stones forty miles down flashed behind their eyes. Even the smell of diesel grease and toasted *kelp* off Tobias’s galley echoed *Glass-Weir’s* damp dock ropes.
 
-“Take your **Hydro-Sub** rig down past the flooded signposts,” Tobias said warmly, tossing Gamer a dry coiled tether line. “Shut off whatever’s feeding that ghost static—and I’ll tune your **Hydro-Seal** tight for deep trench pressure. Never know when you’ll need to go deep after *Leviathan-09*.”
+“Funny thing,” Tobias added, tapping a rope coil flush against the bollard with his heel. “My grandfather swore that highway carried ten thousand cars a day before the basin dropped. Now the only traffic is glowing carp and machines that forgot how to stop ringing.”
 
-Gamer glanced briefly out past the misty harbor marker where a colossal curved spine briefly broke neon waves two miles south—**half steel hull, half glowing sea-serpent**—before dropping silently back beneath black chop.
+In the wheelhouse behind him, **a phosphor sonar sweep flared bright.** It ticked around twice, then locked beneath three collapsed pylons where a sunken **toll-booth plinth** pulsed steady electric-cyan forty feet down.
 
-“Appreciate it,” Gamer said, unlatching the **Hydro-Core** clasp strapped heavy along their wet vest and rolling cleanly over the tugboat rail straight into cold glowing harbor water.
+“**The Flooded Turnpike Vault**,” P.I.P. read off the ring, blue visor narrowing over the dial. “Same pulse interval as *Toby’s* buoy back inside *Glass-Weir*. Just louder—and deeper.”
 
-*Armor plates snapped smoothly shut.*
+“Take your **Hydro-Sub** rig past the flooded signposts,” Tobias said, tossing Gamer a coiled tether wrapped in yellow buoy-tape. “Watch the dark lane past Exit Four. Some big bronze koi sleeps behind the girder ribs, and he hates loud engines. Shut off whatever’s feeding that ghost static under the interchange, and I’ll tune your **Hydro-Seal** for trench pressure. Never know when you’ll need to go deep after *Leviathan-09*.”
 
-Legs streamlined tight into twin quiet hydro-jets—visor locking crystal-clean as Gamer dove straight down through drifting amber *Puddle-Koi* toward the glowing cyan toll-booth resting in black silt below.
+Gamer looked past the blinking red harbor marker. Two miles south, a colossal curved spine broke the neon waves—**half rusted hull, half glowing sea-serpent**—throwing a pale crescent of spray before sinking back beneath chop. Ten seconds later, its wake rocked iron underfoot and died smooth.
+
+“Appreciate it,” Gamer said. Salt wind stung their sliced wrist. They unlatched the **Hydro-Core** clasp along their vest and rolled backward off the rail into glowing harbor water.
+
+*Armor plates snapped shut.*
+
+Twin hydro-jets hummed along streamlined legs. The helmet rim sealed blue as cold foam swallowed the city light above. Gamer kicked downward through drifting amber *Puddle-Koi* toward the pale cyan toll-booth pulsing in black silt below.
 
 ---
 
@@ -48,8 +60,8 @@ Legs streamlined tight into twin quiet hydro-jets—visor locking crystal-clean 
 
 | Check | Result | Notes & Continuity Links |
 | :--- | :--- | :--- |
-| **Character-World Fit** | **Pass** | **Captain Tobias** echoes *Toby Reed* (`SC-07`) seamlessly—giving the **4-note motif** an unforgettable eerie payoff (*he stops on `F#4` and the sunken buoy finishes **`E4`**!*, mirroring **`SC-52`**'s final echo!). |
-| **Cause-and-Effect** | **Pass** | Gives Gamer the **deep-pressure Hydro-Seal tuning** needed later in **`SC-25` (*The Trench*)**! First close *Hydro-Sub* dive prep before **`G2-C`**. |
-| **Plot-Convenience Flags** | **Pass** | Natural sonar lock straight onto the sunken toll-booth plinth below the piers. |
-| **Voice & Style Audit (`CL-13`)** | **Pass (~510w drafted)** | Moody, salty, luminous fog-horn atmosphere. |
-| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-05`, **`CL-07` (`D4–A4–F#4–E4`!)**, `CL-12`, `CL-13`, `CL-14`. Direct bridge into **`SC-20` (*`G2-C`: Siren-02 & The Broadcast Tape*)**. |
+| **Character-World Fit** | **Pass (Draft 2 Expanded)** | Atmospheric fog-horn immersion over sunken yellow taxis, **Puddle-Koi**, **Scrap-Crabs**, **Fog-Drifter**, and **Capt. Tobias’s** crisp compass story echoing *Toby Reed* (`SC-07`) before the buoy answers **`…E4`**! |
+| **Cause-and-Effect** | **Pass** | Sets up the **deep-pressure Hydro-Seal tuning** needed in `SC-25` (*The Trench*), locks sonar onto the sunken **toll-booth plinth**, and primes Gamer cleanly for **`SC-20`**. |
+| **Plot-Convenience Flags** | **Pass** | Every world clue arrives naturally through Tobias’s compass, sonar sweep, and living harbor details. |
+| **Voice & Style Audit (`CL-13`)** | **Pass (Draft 2 Expanded)** | Salty, luminous, melancholic; zero meta codes in narration, strict curly quotes. |
+| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-05`, **`CL-07` (`D4–A4–F#4–E4`)**, `CL-12`, `CL-13`, `CL-14`. Direct bridge into **`SC-20` (*Siren-02 & The Broadcast Tape*)**. |

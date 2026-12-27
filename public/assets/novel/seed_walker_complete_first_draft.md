@@ -1,7 +1,7 @@
 # SEED-WALKER
 
-*Companion Novel — Complete First Draft Manuscript (Draft 1.1 — Proofread Pass)*  
-**Chapters:** 52 · **Interludes:** 6 · **Word Count:** ~46,905 words
+*Companion Novel — Complete First Draft Manuscript (Draft 2 WIP — Packets A, B, C & D Complete)*  
+**Chapters:** 52 · **Interludes:** 6 · **Word Count:** ~64,952 body words
 
 ---
 
@@ -39,13 +39,13 @@
   - [Interlude 03 — Sky Exposure](#interlude-03-sky-exposure)
   - [Chapter 12 — Crosswalk Breach](#chapter-12-crosswalk-breach)
   - [Chapter 13 — “Sparks” & The Unwritten Tab](#chapter-13-sparks-the-unwritten-tab)
-  - [Chapter 14 — Rinn's Corkboard Loft](#chapter-14-rinns-corkboard-loft)
-  - [Chapter 15 — G2-A: The Sunken Subway](#chapter-15-g2-a-the-sunken-subway)
+  - [Chapter 14 — Rinn’s Corkboard Loft](#chapter-14-rinns-corkboard-loft)
+  - [Chapter 15 — The Sunken Subway](#chapter-15-the-sunken-subway)
   - [Chapter 16 — The Sky-Gala & The Vance Feud](#chapter-16-the-sky-gala-the-vance-feud)
   - [Chapter 17 — The Canopy-Roofs](#chapter-17-the-canopy-roofs)
-  - [Chapter 18 — G2-B: The Glass Conservatory](#chapter-18-g2-b-the-glass-conservatory)
+  - [Chapter 18 — The Glass Conservatory](#chapter-18-the-glass-conservatory)
   - [Chapter 19 — The Drowned Turnpike](#chapter-19-the-drowned-turnpike)
-  - [Chapter 20 — G2-C: Siren-02 & The Broadcast Tape](#chapter-20-g2-c-siren-02-the-broadcast-tape)
+  - [Chapter 20 — Siren-02 & The Broadcast Tape](#chapter-20-siren-02-the-broadcast-tape)
   - [Chapter 21 — Under-Bridge Drydock](#chapter-21-under-bridge-drydock)
   - [Chapter 22 — Sub-Level A](#chapter-22-sub-level-a)
   - [Chapter 23 — Drift-Pod Quiet](#chapter-23-drift-pod-quiet)
@@ -59,10 +59,10 @@
   - [Chapter 28 — Silver Dust & Airlock Hush](#chapter-28-silver-dust-airlock-hush)
   - [Chapter 29 — Bay-88 & Archivist Zero](#chapter-29-bay-88-archivist-zero)
   - [Chapter 30 — The Hydro-Dome](#chapter-30-the-hydro-dome)
-  - [Chapter 31 — G3-A: Mycelium-09](#chapter-31-g3-a-mycelium-09)
+  - [Chapter 31 — Mycelium-09](#chapter-31-mycelium-09)
   - [Chapter 32 — Launch-Deck Zero](#chapter-32-launch-deck-zero)
-  - [Chapter 33 — G3-B: Orbital Cap](#chapter-33-g3-b-orbital-cap)
-  - [Chapter 34 — The Sea of Static & G3-C](#chapter-34-the-sea-of-static-g3-c)
+  - [Chapter 33 — Orbital Cap](#chapter-33-orbital-cap)
+  - [Chapter 34 — The Sea of Static](#chapter-34-the-sea-of-static)
   - [Chapter 35 — Zero-G Flagon & The Echo Booth](#chapter-35-zero-g-flagon-the-echo-booth)
   - [Chapter 36 — Quiet Orbit Pods](#chapter-36-quiet-orbit-pods)
   - [Chapter 37 — Echo-Vex: Perimeter Lock](#chapter-37-echo-vex-perimeter-lock)
@@ -84,6 +84,7 @@
   - [Chapter 50 — The Unlisted Answer](#chapter-50-the-unlisted-answer)
   - [Chapter 51 — Holding the Door Open](#chapter-51-holding-the-door-open)
   - [Chapter 52 — Open Sky](#chapter-52-open-sky)
+  - [Post-Credits — The Countess](#post-credits-the-countess)
 
 ---
 
@@ -109,75 +110,97 @@ A sliver of warmth wakes against rough iron.
 
 Pitch dark.
 
+Not the soft dark of a closed room, or the blue dark behind tired eyelids. Flat, airless dark—heavy enough to sit on Gamer’s chest until their ribs pressed back.
+
 Iron met rock.
 
 *CLINK. CLINK. CLINK.*
 
 On the third swing, **one jagged block of Sun-Ore split cleanly down the seam**—spilling thick honey-gold light straight across cramped basalt walls and stinging Gamer’s blinking eyes wide open.
 
+For two ragged breaths they couldn’t move. The light didn’t behave like a fire or a lamp; it poured out of the fracture itself, thick and motionless, turning wet stone dust into drifting flecks of copper. It burned across their cheekbones with a dry, quiet heat that made their throat tighten.
+
 They stood chest-heaving inside a tunnel barely wider than their own shoulders, dust flaking off rolled utility sleeves, worn boots braced against damp clay. One gloved fist still gripped a scarred iron **starter pickaxe**—bevel already nicked diagonally across the left shoulder, leather handle rubbed warm from palms they couldn’t remember using.
+
+Gamer turned the blade an inch sideways in the honey-gold spill. Whoever had swung this iron before hadn’t been gentle with it. Yet their wrist knew the balance instantly, choking up on the wrapped shaft without thinking.
 
 *Warm. Like sunlight that forgot the sky.*
 
-No name surfaced behind the thought—just one stitched cloth tag sewn inside their vest collar reading **`UNLISTED — GAMER`**.
+No name surfaced behind the thought. They tested the quiet inside their own head the way a tongue finds an empty tooth socket—nothing there but clay smell, ringing ears, and one stitched cloth tag sewn inside their vest collar reading **`UNLISTED — GAMER`**.
 
 Then the golden warmth dropped dead cold across Gamer’s knuckles for **one razor-sharp second**.
 
 *(Frosted cold glass flat beneath shaking palms. Warm hands closing tightly around theirs—then slipping smoothly out of reach into pale silence.)*
 
-Gamer gasped hard, nearly dropping the pickaxe straight into the ore dust, heart hammering dry against their ribs. *What was—*
+Gamer gasped hard, nearly dropping the pickaxe straight into the ore dust, heart hammering dry against their ribs. Their free palm slammed flat against the wet basalt beside their shoulder to stop the tunnel from tilting sideways. The rock was grit and cold damp, nothing smooth, nothing pale.
+
+*What was—*
 
 *BZZT-chirp!*
 
-Something small, round, and desperately earnest **popped straight out of Gamer’s unlatched backpack**—flickering warm brass wings shaped like an antique fairy-lantern, wobbling sideways on tiny panicked thrusters before slamming gently against Gamer’s knuckles to hover!
+Something small, round, and desperately earnest **popped straight out of Gamer’s unlatched backpack**—flickering warm brass wings shaped like an antique fairy-lantern, wobbling sideways on tiny panicked thrusters before slamming gently against Gamer’s knuckles to hover.
 
 “Oh gosh—that’s really nice!” a bright, slightly breathless voice whispered straight beside Gamer’s left ear. “*Sorry, sorry*, I didn’t mean to peek at your thoughts again! Your visor blinked all dreamy—well, okay, you *almost* dropped your pickaxe too, which is totally fine, dust makes everything slippery!”
 
-Gamer jumped backward cleanly until their spine thudded hard against damp stone, pickaxe raised blind. “What are you?”
+Gamer jumped backward cleanly until their spine thudded hard against damp stone, pickaxe raised blind across their chest. The shaft shook once before their fingers locked down on it. “What are you?”
 
 “**P.I.P.!**” the little lantern-drone beamed, bobbing upright and projecting a neat pale-amber grid straight across Gamer’s bruised glove. “Personal Index Pod! Basically your friendly tunnel buddy! Seed integrity’s sitting at ninety-eight percent, which is basically an A-plus, and—good news! You just cracked your very first **Sun-Ore** block!”
 
-Gamer blinked hard at the hovering light. “You… read my mind?”
+Gamer blinked hard at the hovering light, tracking the warm smear of brass wings against black rock. “You… read my mind?”
 
 “Just the loud parts!” P.I.P. squeaked apologetically, wings tucking flush with genuine mortification. “Honest! Pod-tether quirk—I cracked your hatch open, so sometimes feelings leak out sideways. I promise not to read your embarrassing dreams! Oh—aw geez—”
 
-P.I.P.’s warm amber beam snapped abruptly up toward the low jagged stone roof.
+P.I.P.’s warm amber beam snapped abruptly up toward the low jagged stone roof. The light flattened, turning sharp and narrow as it traced a long black hairline fissure overhead.
 
 “Bad news: there’s a thick bedrock ceiling straight above us… **and something heavy on the other side just loaded in.** Let’s pocket that glow-rock before the ceiling sneezes, okay?”
 
-Deep rock groaned above them—crisp dry pebbles ticking hard off Gamer’s dusty hair and rattling down into the ore seam!
+Deep rock groaned above them—not the hollow creak of shifting gravel, but a slow, weighted thrum that travelled down Gamer’s spine into the soles of their boots. Crisp dry pebbles ticked hard off Gamer’s dusty hair and rattled down into the ore seam.
 
-From twenty feet up the dark side-branch tunnel, **two ember-orange eyes blinked open low to the gravel.**
+They ducked instinctively, eyes straining up into the dark crack. Nothing blinked back. Only dust, thinning slowly in the gold spill.
 
-Low serrated claws clicked softly across wet rock. A hunched **Basalt Stalker**—sleek dark hide cracked with glowing sulfur seams, starving for the fresh warm light spilling out of the Sun-Ore—dropped into a tight stalking crouch.
+Then, twenty feet up the dark side-branch tunnel, **two ember-orange eyes blinked open low to the gravel.**
 
-“Oh biscuits,” P.I.P. whispered fast. “Big dog—uh, *basalt* dog! Don’t freeze, pal—swing low when its ribs glow!”
+Low serrated claws clicked softly across wet rock. A hunched **Basalt Stalker**—sleek dark hide cracked with glowing sulfur seams, ribs rising and falling like bellows starved for air—dropped into a tight stalking crouch, nose twitching hungrily toward the fresh warm light spilling out of the Sun-Ore.
 
-Gamer wiped wet stone dust clean across their cheek, felt their jaw lock tight on pure instinct, and stepped forward over the broken chunks—scooping one warm pulsing shard of Sun-Ore into their belt pouch before **sliding a rough starter visor cleanly down over their brow.**
+“Oh biscuits,” P.I.P. whispered fast. “Big dog—uh, *basalt* dog! Keep your lantern side tucked—those things chew straight through warm rock! Don’t freeze, pal—swing low when its ribs glow!”
+
+Gamer wiped wet stone dust across their cheek, jaw locking tight on instinct, and stepped over the broken chunks. They scooped one warm pulsing shard of Sun-Ore into their belt pouch before **sliding a rough starter visor down over their brow.** The tinted glass darkened the ore flare into sharp manageable edges.
 
 The Stalker sprang.
 
-Gamer sidestepped two inches off its lunging jaw—stone grit kicking high across their worn boot—and **brought the chipped starter pickaxe down hard across its bright sulfur shoulder.**
+It cleared half the tunnel in one silent lunging sweep, black grit spraying off its back claws. Gamer sidestepped two inches off its snapping jaw—stone dust kicking high across their worn boot—and **brought the chipped starter pickaxe down hard across its bright sulfur shoulder.**
 
 *CRACK.*
 
-Sparks flew hot and amber. The Stalker snarled sharp, spun sideways across damp clay, swiped a glancing claw hard across Gamer’s left sleeve—stinging skin clean through rolled fabric—and lunged straight back in for the light!
+Sparks flew hot and amber, stinging dry across Gamer’s glove. The pickaxe bit only shallowly through thick crusted hide and jarred painfully all the way up into their elbow. The Stalker snarled sharp, spun sideways across damp clay, and swiped a glancing claw hard across Gamer’s left sleeve—stinging skin clean through rolled fabric—before flattening down and lunging straight back in for the glowing pouch at their belt.
 
-Gamer braced both boots wide, read the glowing ribs rising, and drove the blunt flat of the iron heel squarely into its snout—knocking it howling back down the dark curve before slamming the pickaxe home one clean last time.
+“Left! Watch your left!” P.I.P. chirped wildly, throwing a brief dazzling flare right across the creature’s squinting eyes.
 
-Dark cracked shale tumbled cleanly away into faint drifting embers.
+Gamer didn’t have time to swing clean. They braced both boots wide in the slick clay, watched the sulfur ribs flare bright under the dark hide as it coiled, and drove the blunt flat of the iron heel squarely into its snout. Bone met iron with a dull crunch. The Stalker skidded howling back down the dark curve, claws scraping pale sparks off wet shale, and tried to twist upright—just a fraction slow.
+
+Gamer stepped forward into the ringing echo and slammed the pickaxe home one clean last time behind its ear.
+
+The sulfur glow went out all at once. Dark cracked shale tumbled cleanly away into faint drifting embers that hissed briefly against wet clay and vanished.
 
 Silence returned—thick, dusty, ringing faintly behind Gamer’s bruised ear.
 
-Gamer breathed hard, pressing one palm briefly against the shallow stinging scrape along their forearm. Real dirt. Real sting. Real warmth burning steadily inside the pocketed Sun-Ore.
+For a full minute Gamer didn’t lower the pickaxe. They stood swaying slightly inside the cramped cut, sucking cold damp air down dry lungs, watching the last orange flecks curl up and go dark. Every muscle in their forearms trembled with an ugly leftover snap.
 
-“Well gosh,” P.I.P. cheered softly, circling Gamer’s dusty visor with a tiny proud wobble. “First fight down, zero broken bones! You’re *rock-solid*, pal! …Get it? Because of the rocks?”
+Slowly, they set the iron head against their boot and pressed one dirty palm against the shallow stinging scrape along their left forearm. Blood beaded thin and warm beneath pale grit. Real dirt. Real sting. Real warmth burning steadily through the leather of their pouch where the chipped Sun-Ore rested against their hip.
+
+They stared down at the pale golden light leaking out of the cracked wall—no wick, no oil, no smoke, just raw honey-gold glowing patiently straight out of cold stone—and couldn’t quite make their head accept that a tunnel could hold a sun inside it and keep it secret.
+
+Behind them, deep down the curve they’d dropped in from, the air smelled faintly of cold slate and damp iron. Ahead, where the passage dipped gently downward, the draft carried something stranger: charred wood, dry salt, and the tiniest edge of sizzling spice.
+
+“Well gosh,” P.I.P. cheered softly, circling Gamer’s dusty visor with a tiny proud wobble before dipping close to inspect the scraped sleeve. “First fight down, zero broken bones! Well—okay, one tiny boo-boo, don’t tell your collar tag. You’re *rock-solid*, pal! …Get it? Because of the rocks?”
 
 Gamer stared dryly at the buzzing brass lantern, then couldn’t quite stop one quiet corner of their mouth from pulling upward. “Terrible.”
 
 “Yeah, I’m workshopping it,” P.I.P. admitted happily, casting a slender amber trail beam straight down the sloping corridor where a faint, impossibly broad **honey-gold glow** waited beyond the next bend. “Come on! Smells like woodsmoke and hot stew up ahead—and way fewer bitey dogs!”
 
-Gamer hefted the scarred starter pickaxe back onto their shoulder, glanced **once** backward at the dark cracked stone ceiling where something enormous seemed to sit humming just out of sight, and stepped forward toward the light.
+Gamer pushed the visor back up onto their forehead, wiped one smudge of wet blood off their thumb against their trousers, and hefted the scarred starter pickaxe back onto their shoulder. Its diagonal bevel caught the ore’s warm gleam for a heartbeat, already worn smooth at the lip.
+
+They glanced **once** backward at the dark cracked stone ceiling—listening to a faint, heavy hum sitting impossibly steady somewhere miles above the dirt—and then stepped forward toward the light.
 
 ---
 
@@ -251,7 +274,7 @@ Warm crackling hearth fire took its place—low dark timber beams strung with bo
 
 Something low behind Gamer’s sternum loosened two full inches without asking permission.
 
-Counter right. Hearth stove left. Slate bounty board dead-center by the doorframe reading *`G-A: BASALT MAW — SHIFT SURGE`*. Without knowing why, Gamer filed that exact floorplan cleanly behind their eyes like an address worth keeping.
+Counter right. Hearth stove left. Slate bounty board dead-center by the doorframe reading *`BASALT MAW — SHIFT SURGE`*. Without knowing why, Gamer filed that exact floorplan cleanly behind their eyes like an address worth keeping.
 
 Behind the simmering cast-iron kettle stood **Saffron the Peddler**—fast bright eyes, rolled linen sleeves, colorful folded scarves draped neatly along an overhead rope line. She snapped two fingers sharply across the steaming counter.
 
@@ -309,65 +332,93 @@ Gamer drank the last warm swallow from the chipped clay mug, stood slowly up, an
 
 ## Chapter 04 — Straight Seams
 
-The door to **Orin’s Slate Parlor** smelled like wet limestone and chalk dust.
+The door to **Orin’s Slate Parlor** smelled of wet limestone and chalk dust.
 
-No lute inside. No forge roar. Just a high circular stone chamber hung with quiet swaying brass pendulums, flat tablets propped against stacked crates, and **one massive sealed door sunk flush into the rear wall.**
+No lute inside. No forge roar. Only a high circular stone chamber hung with swaying brass pendulums, flat tablets propped against stacked crates, and **one massive sealed door sunk flush into the rear wall.** Every step came back thin and dry off the curved ceiling, measuring itself twice before fading.
 
-Gamer slowed to a quiet halt three paces off the threshold.
+Gamer halted three paces off the threshold.
 
-Carved straight across the dead-cold grey slab stood **three interlocking circles**—razor-smooth, machine-clean, zero hammer marks anywhere along the rim.
+Carved across the dead-cold grey slab stood **three interlocking circles**—machine-smooth, zero hammer marks along the rim. Not a speck of soot clung to the inner curve, though the rest of Geode-Hearth wore forge ash like seasoning.
 
-“Huh,” Gamer breathed softly. “Decorative dwarf brickwork?”
+“Huh,” Gamer breathed, tipping their head to catch the lamp angle. “Decorative dwarf brickwork?”
 
-“Oh, probably!” P.I.P. chimed brightly—just a shade *too* briskly beside their cheek. “Masons love circles! Really ties a wall together!”
+“Oh, probably!” P.I.P. chimed—a shade *too* brisk beside their cheek. “Masons love circles! Really ties a wall together!”
 
-Beside a low cedar table sat **Old Man Orin**—blind cartographer, rolled linen sleeves beneath a lightweight indigo vest, fingertips gliding delicately across raised cyan chalk lines drawn straight across dark slate.
+Gamer angled an eyebrow at the lantern-drone. “You’ve never sounded less sure about a wall.”
 
-“Count the echoes before you step, child,” Orin said calmly, never turning his face away from the stone. “**Stone doesn’t lie—only the straight seams do.**”
+“I’m *very* sure it’s a wall!” P.I.P. hurried on, hovering two inches lower. “Thick! Very flat! Let’s ask the gentleman with the chalk!”
 
-Gamer stepped closer cautiously. “What’s behind it?”
+Beside a low cedar table sat **Old Man Orin**—blind cartographer, linen sleeves rolled under an indigo vest, fingertips gliding across raised cyan chalk lines on dark slate. Blue dust coated both knuckles. A corkboard leaned behind him, speckled with wax slips and frayed string markers pointing down the canyon roads.
 
-“Nothing that opens for fists,” Orin murmured, tapping one crooked knuckle lightly against the cold interlocking rings. “The world above isn’t sky, new boot. It’s just *more world*. If you mean to break the ceiling, you’ll need **two Resonance Keys** from the outer gates, **titanium plating** out of *Cinder-Shelf*, and the **Earth-Core** locked down inside the **Bedrock Sanctum**.”
+“Count the echoes before you step, child,” Orin said, never turning from the stone. “**Stone doesn’t lie—only the straight seams do.**”
+
+Gamer edged closer, eyeing the chalk arcs. Too tidy to match the rough hand-drawn bridges radiating from Geode-Hearth. “What’s behind it?”
+
+“Nothing that opens for fists,” Orin murmured, tapping one knuckle against the cold interlocking rings. “The world above isn’t sky, new boot. It’s *more world*. If you mean to break the ceiling, you’ll need **two Resonance Keys** from the outer gates, **titanium plating** out of *Cinder-Shelf*, and the **Earth-Core** locked inside the **Bedrock Sanctum**.”
+
+Gamer rested a palm on the chipped grip of their pickaxe. “Sounds crowded.”
+
+“Crowded enough,” Orin said—and tilted his head a fraction toward the parlor arch before the air split.
 
 *ZING-thwip!*
 
-Steel whistled razor-close past Gamer’s right ear!
+Steel whistled past Gamer’s right ear.
 
-A blackened **grapple hook** bit clean overhead into the parlor arch—and a blurred shadow dropped effortlessly **twenty feet straight onto Orin’s corner crate without making a single creak!**
+A blackened **grapple hook** bit overhead into the stone arch. A blurred shadow dropped **twenty feet onto Orin’s corner crate without a creak.**
 
-Gamer flinched sideways, starter pickaxe snapping half-up—
+Gamer flinched sideways, pickaxe snapping half-up across their ribs, boots throwing grit across the chalked floor.
 
-Standing crouched easy on balanced heels sat **Vex the Delver**—sharp laughing eyes, a ragged **crimson scarf** tossed loose across one slim shoulder, **twin cyan crystal daggers** spinning lazy between practiced fingers.
+Crouched balanced on the crate sat **Vex the Delver**—sharp laughing eyes, a ragged **crimson scarf** tossed across one shoulder, **twin cyan crystal daggers** spinning between practiced fingers.
 
-No dust kicked off Vex’s dry boots. Not even a tiny pebble shifted off the stacked timber crate underneath their weight.
+No dust kicked off Vex’s dry boots. Not a pebble shifted off the timber crate beneath their weight.
 
-“Save your breath, gramps,” Vex smirked lazily toward Orin before flicking cold bright eyes straight onto Gamer’s scuffed vest. “Rookie here still smells like wet tunnel clay.”
+“Save your breath, gramps,” Vex smirked toward Orin before flicking bright eyes onto Gamer’s scuffed vest. “Rookie here still smells like wet tunnel clay.”
 
-Vex hopped down effortlessly—silent as ash—landing two paces away, close enough Gamer caught ozone tang beneath warm lantern light.
+Vex hopped down—silent as ash—landing two paces off across the far edge of Orin’s slate table, close enough for Gamer to catch ozone beneath the lantern warmth.
 
-“Let’s get one rule straight before you waste my time,” Vex said smoothly, twin cyan edges humming thin and sharp. “**Nothing down here owes you a fair fight, and nothing stays yours for long.** You want that Core? Take it off me—if you even survive the outer rings.”
+“Try not to trip over your own pickaxe on the way out,” Vex added, leaning one hip against the corner and tapping the flat of a cyan dagger on the wood—*tick, tick*. “I already pinned the best routes on the road board downstairs. Left you the leaky ones.”
 
-Just before Vex tapped a smoke-voxel pellet onto the stones, Gamer caught **one unguarded micro-second**:
+Gamer held the pickaxe, lowering the point half an inch. “Kind of you. Afraid I’d pass you?”
 
-**Vex’s sharp eyes flicked sideways straight back onto Orin’s sealed *Tri-Circle Door*—half a breath too long, jaw tightening just a fraction beneath the smirk.**
+A quick spark jumped behind Vex’s eyes—surprise that the clay-stained rookie talked back at all. “Pass me? With *that*?” Vex nodded toward the diagonal notch bitten into Gamer’s iron bevel. “Half the quarry’s still stuck in your hinge, mole-rat. Tell me you even know which bridge leaves town.”
 
-*Like they’d tried that lock before.*
+“Left off the lantern arch,” Gamer said dryly. “Three loose planks on the approach.”
+
+Vex’s smirk stalled half a breath before sliding back smoother than before. “Lucky guess. Doesn’t mean you’ve got the legs for the canyon.” They pivoted around the slate table, boots whispering across cyan dust, leaning close enough that cool air snapped off their crimson scarf. “One rule before you waste my time. **Nothing down here owes you a fair fight, and nothing stays yours for long.** You want that Core? Take it off me—if you survive the outer rings.”
+
+“Good thing I wasn’t counting on fair,” Gamer said, eyes steady on theirs. “Only solid footing.”
+
+Vex let out a sharp breath—half scoff, half laugh—and stepped back toward the arch, twin cyan edges humming thin.
+
+“Oh, excuse me—real quick!” P.I.P. piped up, drifting between Gamer’s chin and the table with zero self-preservation. “Wanted to say your rope work on that hook is *marvelous*! Super tidy bowline—oh, wait, slip-hitch? Either way, real sturdy!”
+
+Vex blinked, staring at the hovering brass fairy-lantern as if a spoon had complimented their posture. “Did your lamp rate my knots?”
+
+“Well gosh, credit where credit’s due!” P.I.P. beamed. “Nobody notices a good knot until something drops!”
+
+Vex’s left eyebrow twitched. They opened their mouth for a retort, thought better of it, and reached into their belt pouch for a smoke-voxel pellet.
+
+Before Vex tapped it onto the stone, Gamer caught **one unguarded micro-second**:
+
+**Vex’s sharp eyes flicked sideways back onto Orin’s sealed *Tri-Circle Door*—half a breath too long, jaw tightening beneath the smirk.**
+
+*Like they’d tried that lock before—and hated what didn’t answer.*
 
 *POP.*
 
-Thick grey-blue smoke curled cleanly across the chalk floor—swallowing Vex’s crimson tail cleanly up into the side arch with one bright sharp laugh fading toward the chasm bridge!
+Thick grey-blue smoke curled across the chalk floor—burnt sulfur and wet wire—swallowing Vex’s crimson scarf up into the side arch with a bright laugh fading toward the chasm bridge.
 
-Gamer stood blinking in drifting smoke dust. *Charming.*
+Gamer stood blinking in drifting smoke, waving a palm before their face. *Charming.*
 
-“Oh biscuits!” P.I.P. bounced earnestly beside Gamer’s jaw, peering delightedly at the neat taut loop coiled beside the cracked arch stone where Vex’s line had bit. “Well, I *sure* appreciate the constructive feedback, Vex! Mighty crisp grappling knot, too!”
+“Oh biscuits!” P.I.P. bounced beside Gamer’s jaw, peering at the neat taut loop coiled by the arch where Vex’s line had bit before slipping free. “Well, I *sure* appreciate the constructive feedback, Vex! Mighty crisp grappling knot, too!”
 
-Then P.I.P. whispered cheerily closer toward Gamer’s ear: “I heard your thought too—don’t mind them, pal! Bet they’re just cranky before lunch. Come on, let’s go check the big bridge!”
+Then P.I.P. whispered closer to Gamer’s ear: “I heard your thought too—don’t mind them, pal! Bet they’re cranky before lunch. Come on, let’s check the big bridge!”
 
-Behind them, Old Man Orin’s pale fingers rested motionless on the dead-cold stone circle.
+Behind them, pale pendulums steadied. Old Man Orin’s fingers rested motionless on the dead-cold stone circle, cyan dust smudged across his thumb.
 
-“Fast boots,” Orin murmured quietly into the emptying room—not quite smiling, listening hard to the silent stone. “Didn’t hear them touch down once.”
+“Fast boots,” Orin murmured into the emptying room—listening hard to the silent stone. “Didn’t hear them touch down once.”
 
-Gamer tucked that strange thought neatly beside the twin golden reflections glowing inside hearth steam—and pushed out through the arched doorway toward the wide canyon light waiting past the town gate.
+Gamer looked back at the unmoving crate, then at the three razor-clean rings sunk seamless into the parlor wall. They tucked that silence beside the twin golden reflections glowing inside hearth steam—and pushed out the arched doorway toward canyon light past the town gate.
 
 ---
 
@@ -375,33 +426,49 @@ Gamer tucked that strange thought neatly beside the twin golden reflections glow
 
 Stepping past **Geode-Hearth’s** outer lantern arch tore the world open twenty times wider than Gamer knew dirt could stretch.
 
-Tall pale-gold godrays dropped miles straight down from ***The Quilt***—slicing cleanly across a **twenty-four-kilometer canyon basin** of terraced mesas, distant aqueduct ruins, and twin silver waterfalls dissolving into forty-five kilometers of luminous amber mist.
+Tall pale-gold godrays dropped miles straight down from ***The Quilt***—slicing cleanly across a **twenty-four-kilometer canyon basin** of terraced mesas, distant ruined aqueducts, and twin silver waterfalls dissolving into forty-five kilometers of luminous amber mist. Far below, deep fissures glowed faintly red with magma and pale cyan with distant spore fog; far above, high hanging mushroom shelves clung beneath milk-gold cloud strata strung with faint steel ziplines.
+
+The air tasted different out here—less forge soot, more wet limestone and wide drifting wind that tugged lightly at Gamer’s rolled sleeves. Gamer stopped cleanly at the bridge parapet, palms resting flat against warm sun-less stone, listening to the basin breathe. Water fell miles away with a steady hush no ceiling should have been tall enough to hold.
 
 *Far beyond the warm lamps, the basin stretches wide enough to swallow small doubts whole—and wake much larger ones.*
 
 *Didn’t know dirt could be this big.*
 
-“Well gosh—look at all that sky-colored dirt!” P.I.P. sang out happily beside Gamer’s cheek, bouncing high enough to catch a drifting gold **Lantern-Moth** right past its brass lantern glass. “Wide view out here so we can spot trouble—and waterfalls—a league off!”
+“Well gosh—look at all that sky-colored dirt!” P.I.P. sang out happily beside Gamer’s cheek, bouncing high enough to catch a drifting gold **Lantern-Moth** right past its brass lantern glass. “Wide view out here so we can spot trouble—and waterfalls—a league off! Just, uh, maybe don’t lean too far over the rail, okay? That drop’s got opinions.”
 
-A plump purple **Geode-Beetle** ambled peacefully across the warm limestone flags beside **Glow-Trail Waystation**, where **Hobb the Lantern-Bearer** waved from under a canvas pergola and swung a small glowing brass **Way-Lantern** upright against the timber post.
+A plump purple **Geode-Beetle** ambled peacefully across the warm limestone flags beside **Glow-Trail Waystation**, chewing lazily on a clump of lichen while three smaller beetles trundled in line behind it like polished river stones. Beneath a weathered canvas pergola, **Hobb the Lantern-Bearer** waved and swung a small glowing brass **Way-Lantern** upright against the timber post.
 
-“Good pace, traveler!” Hobb called cheerfully. “Tag that pylon so you never walk this stretch twice unless you want the scenery—and free bench there if your boots need drying!”
+“Good pace, traveler!” Hobb called cheerfully, wiping condensation off a kettle lid. “Tag that pylon so you never walk this stretch twice unless you want the scenery—and free bench there if your boots need drying! My camp anvil patches dull blades to half-edge, no charge.”
 
-Gamer tapped the warm brass globe—one clean harmonic hum sinking straight into the stone beneath their soles—before pressing on along the wind-brushed ridge toward the monumental stone arches suspended over swirling chasm mist ahead: **Silt-Cross**.
+Gamer tapped the warm brass globe—one clean harmonic hum sinking straight through their palm into the stone beneath their soles—before pressing on along the wind-brushed ridge. Every half-mile the road unfolded another shelf of canyon depth: pale quartz pillars stabbing out of misty basins far left, thin ribbons of amber smoke curling upward from distant basalt cracks to the right, and straight ahead, the monumental stone arches suspended over swirling chasm mist: **Silt-Cross**.
 
-Wagons rattled loud over iron-bound planks. Hanging cloth banners snapped briskly in the canyon draft. Inside a fluttering velvet pop-up booth lashed beside the upper toll rail, **Lady Vespera** peered cleanly over a crystal lorgnette straight at Gamer’s scuffed starter boots.
+Even from half a mile out, the crossroads sounded alive. Wagons rattled loud over iron-bound planks. Hanging cloth banners snapped briskly in the canyon draft, carrying the sharp scent of salted cave-trout, oiled harness leather, and hot mint broth from simmering caravan braziers.
 
-“Oh, *darling*, promise me you didn’t pick those boots in bright light,” Vespera sighed dramatically, waving one silk-gloved hand toward a gleaming standing mirror glowing pale gold. “Color clashes terribly with the Sun-Ore. Bring me glitched relics when you clear those outer gates, won’t you? If you’re going to break ceilings, you might as well keep an *unforgettable silhouette*.”
+Inside a fluttering velvet pop-up booth lashed beside the upper toll rail, **Lady Vespera** peered cleanly over a crystal lorgnette straight at Gamer’s scuffed starter boots. Silk curtains ruffled bright gold behind her shoulder, brushing against a gleaming standing mirror etched with delicate vine-work.
 
-Gamer glanced down dryly at their clay-stained heels, muttered a polite “Working on it,” and stepped clear toward the toll gate—where a sharp brass bell cut bright through caravan chatter!
+“Oh, *darling*, promise me you didn’t pick those boots in bright light,” Vespera sighed dramatically, flicking one silk-gloved wrist to set the pale mirror humming. “Color clashes terribly with the Sun-Ore. And that forearm scrape—honestly, did nobody tell you torn linen went out two eras ago?”
+
+Gamer glanced down dryly at their clay-stained heels and rolled cuff. “It was a busy tunnel.”
+
+“Tunnels are *never* an excuse for drab hems,” Vespera countered, though her eyes sharpened with sudden genuine interest as she leaned closer over the cushion rim. “I collect rare trinkets from the Surface Myths—things from places nobody down here remembers painting. Bring me glitched relics when you clear those outer gates, won’t you? If you’re going to save the world or break ceilings or whatever Bram is muttering about, you might as well keep an *unforgettable silhouette*.”
+
+“Working on it,” Gamer said politely, backing out of silk range before she could pin a scarf to their vest.
+
+Two paces down the timber deck, a sharp brass bell cut bright through caravan chatter.
 
 *CLANG-clink.*
 
-**Maren Silt-Weaver**—sleeveless linen vest, chalk-smudged ledger satchel, rolled trousers—let the cord drop off her chipped brass **crossing-bell** and leaned easy against the iron rail beside young *Jorik* pinning bounties onto the timber board.
+**Maren Silt-Weaver**—sleeveless linen vest, chalk-smudged ledger satchel, rolled trousers—let the cord drop off her chipped brass **crossing-bell** and leaned easy against the iron rail beside young **Jorik Bell**, who stood on a stool pinning fresh weathered contract slips onto the bounty board.
 
-“Four bridges, three moods, one pack-lizard with an attitude,” Maren said dryly, sizing Gamer up from visor to soles. “Welcome to **Silt-Cross**, fresh boots. Hope your stitches hold.”
+“Four bridges, three moods, one pack-lizard with an attitude,” Maren said dryly, sizing Gamer up from visor to soles. “Welcome to **Silt-Cross**, fresh boots. Hope your soles are stitched tight.”
 
-She raised her worn heel twice and **tapped it cleanly against a recessed bronze rivet gleaming flush between the cracked bridge flagstones.**
+Jorik glanced sideways past a nail between his teeth. “If you’re looking for saddle work or a Geode-Beetle rental, wait till the second wagon unloads—last guy forgot to latch the bridle and we chased her halfway to the meadow.”
+
+“And keep your fingers off her ears,” Maren added smoothly, snapping her chalk ledger shut against one palm. “She bites lightning when she’s grumpy.”
+
+Gamer cracked half a smile. “Sounds easy to manage.”
+
+Maren didn’t smile back right away. Instead, she raised her worn heel twice and **tapped it cleanly against a recessed bronze rivet gleaming flush between the cracked bridge flagstones.**
 
 Gamer crouched slowly—wiping dry stone soot straight off the flat metal flange with one gloved thumb.
 
@@ -409,95 +476,111 @@ Stamped dead-straight along the centerline of the rivet sat five tiny block char
 
 **`TRANSIT AXIS 00`**
 
-“Old builders laid these stones to exact right-angle bearings before my grandmother’s grandmother carried a ledger,” Maren said, gesturing down the canyon axis pointing dead straight back toward **Geode-Hearth’s** distant lamps. “Fancy dwarf talk for *‘everything useful crosses right here.’*”
+“Old builders laid these stones to exact right-angle bearings before my grandmother’s grandmother carried a ledger,” Maren said, gesturing down the canyon axis pointing dead straight back toward **Geode-Hearth’s** distant lamps. “Fancy dwarf talk for *‘everything useful crosses right here.’* Funny thing, though—you lay a plumb-string off that rivet during Lantern-Hour and it pulls dead straight north, clean off the map.”
 
 *That isn’t a mason’s mark. That’s a survey pin.*
 
-“And look—same dead-straight line as Orin’s slate!” P.I.P. buzzed low, dipping close to scan the tiny bronze head. “Okay, I’m officially logging *‘why does a fantasy bridge have highway coordinates?’*”
+“And look—same dead-straight line as Orin’s slate!” P.I.P. buzzed low, dipping close to scan the tiny bronze head before glancing quickly up at the chasm rail. “Okay, I’m officially logging *‘why does a fantasy bridge have highway coordinates?’*”
 
-Gamer stared out past the bridge rail across the shimmering chasm haze where the four roads split out toward glowing mushroom hollows (*Spore-Mire*), smoking lava chutes (*Cinder-Shelf*), and quiet terraced lake piers (*Glass-Weir*).
+Gamer stood slowly, staring out past the bridge rail across the shimmering chasm haze where the four roads split toward glowing mushroom hollows (*Spore-Mire*), smoking lava chutes (*Cinder-Shelf*), and quiet terraced lake piers (*Glass-Weir*).
 
 Far across the sunlit mist hanging high over the empty gorge, **two faint specks of pale gold caught the godray angle for half a heartbeat**—perfectly round, perfectly level—before thin drifting cloud wiped them clean away.
 
-Gamer straightened slowly, fingers brushing silently against the cold brass rivet mark still clinging to their thumb.
+Gamer didn’t blink until the haze turned blank white again. Their thumb rubbed silently across the faint bronze grit still clinging to their glove.
 
-“Need a lift?” Maren asked, nodding toward a timber caravan wagon harnessed to a snoring, scaly pack-lizard. “Flat **twelve Sun-Marks** on the bell—runs *Spore-Mire*, *Cinder-Shelf*, and *Glass-Weir*. Or cut straight up the **Quarry Barricade** if you feel like racing that red-scarfed lunatic who blew through here ten minutes back.”
+“You still breathing, fresh boots?” Maren asked, following Gamer’s gaze into the empty mist with one practical squinting frown before shrugging toward a timber caravan wagon harnessed to a snoring, scaly pack-lizard. “Need a lift? Flat **twelve Sun-Marks** on the bell—runs *Spore-Mire*, *Cinder-Shelf*, and *Glass-Weir*. Never touch a traveler’s tools, just their coin pouch.”
 
-Gamer’s jaw tightened with a faint, stubborn spark. “Which road did Vex take?”
+Gamer shook their head slowly, dragging their eyes off the mist. “How long ago did a red-scarfed runner come through?”
 
-Maren grinned dryly, jerking one thumb straight up toward the rising steam whistles echoing off the **EH-3 Quarry ridge**. “Follow the screaming rails. Try not to get flattened.”
+Maren barked a short dry laugh, jerking one thumb straight up toward the rising steam whistles echoing off the **Quarry Barricade** ridge. “Ten minutes back. Nearly took off Jorik’s hat and owes me two axles if they break another rail. Follow the screaming iron—and try not to get flattened.”
+
+Gamer adjusted the strap across their shoulder, listening once to the high shrill whistle curling out of the canyon rock ahead, and started up the ridge.
 
 ---
 
 ## Chapter 06 — The Quiet Ledge
 
-Violet-amber **Quartz Dusk** bled cool blue shadows through the splintered timber cranes of **EH-3 Quarry Barricade**.
+Violet-amber **Quartz Dusk** bled cool blue shadows through the splintered timber cranes of the **Quarry Barricade**.
 
-Overhead, a tattered **crimson banner** snapped briskly off a rusted hoist beam.
+Overhead, a tattered **crimson banner** snapped briskly off a rusted hoist beam. Below the timber spike wall, iron mine-rails ran bent and half-buried through crushed basalt, glittering faintly where ore carts had scraped them raw years before.
 
 Gamer scrambled up the last steep gravel switchback, lungs burning warm dust—just in time to watch **Vex** drop cleanly off the crane line ahead of them, kicking a smoking **Rail-Burrower** husk aside with the dry toe of one boot.
 
 “Late again!” Vex called down, spinning a cyan dagger lazy across scarred knuckles. “Already skimmed the top crate, cleared the ambush, and tagged the hold. Keep trailing behind me and you’ll spend your whole life sweeping up scraps other people dropped.”
 
-“Didn’t ask you to leave any,” Gamer shot back dryly, steadying their pickaxe across one forearm.
+“Didn’t ask you to leave any,” Gamer shot back dryly, steadying their pickaxe across one forearm and catching their breath behind a stacked timber sleeper.
 
-Before Vex could fire a comeback—
+“Good,” Vex grinned sharp. “Because I didn’t.”
+
+Before Vex could fire another comeback—
 
 *SHRIEEEEEEE!*
 
-A shrill **brass steam whistle** tore loud off the stone wall straight underneath their boots!
+A shrill **brass steam whistle** tore loud off the stone wall straight underneath their boots.
 
-Splintered cross-ties exploded straight skyward! Out of the crumbling gravel berm erupted **Snag-Jaw, the Rail-Foreman**—an armored alpha Rail-Burrower the size of a freight wagon, wearing a **dented brass foreman’s hard-hat** jammed crooked between snapping iron mandibles!
+Splintered cross-ties exploded straight skyward. Out of the crumbling gravel berm erupted **Snag-Jaw, the Rail-Foreman**—an armored alpha Rail-Burrower the size of a freight wagon, wearing a **dented brass foreman’s hard-hat** jammed crooked between snapping iron mandibles. Two smaller, ember-eyed burrowers erupted right behind its segmented wake, spitting hot gravel across the siding.
 
 *Is that bug wearing a hat?*
 
-“Not just a hat—a *union badge*!” P.I.P. squeaked frantically beside Gamer’s cheek. “Duck when the gravel whistles!”
+“Not just a hat—a *union badge*!” P.I.P. squeaked frantically beside Gamer’s cheek. “Duck when the gravel whistles—and watch the little soot-hungry ones!”
 
-Gamer dove flat sideways behind a rusted ore cart as **Snag-Jaw’s** serrated jaws shattered the rail where their knees had been half a breath before!
+Gamer dove flat sideways behind a rusted ore cart as **Snag-Jaw’s** serrated jaws shattered the rail where their knees had been half a breath before. Shrapnel sang off the cart rim, rattling Gamer’s teeth. One smaller burrower hissed straight across the gravel toward their belt pouch, drawn dead-straight to the warm glow of their tucked Sun-Ore. Gamer swung wide from one knee—the pickaxe knocking it sprawling back into the rubble—just as twin cyan blades sliced clean across the second flanker from above.
 
-Up on the right ledge, **Vex didn’t bolt**—dropping into a low sniping crouch to crack sharp cyan throwing-shards down into the creature’s glowing neck joint while Gamer drew the howling charge straight across parallel track sleepers!
+Up on the right ledge, **Vex didn’t bolt.** They dropped into a low sniping crouch to crack sharp cyan throwing-shards down into Snag-Jaw’s glowing neck joint while Gamer drew the howling charge straight across parallel track sleepers.
 
-“Hey! Keep it off the crane line—!” Vex barked sharp.
+Snag-Jaw hissed out a boiling gust of grey steam and reversed hard down the parallel rails—gravel spraying ten feet high as its segmented plating scraped sparks off the iron spikes. Gamer vaulted sideways over the left sleeper, boots slipping half an inch on oiled shale, feeling the wind off the swinging jaws tug flat across their vest.
 
-“Hold still and stop whistling—!” Gamer yelled back, ducking hard under a whipping iron tail that clipped their left shoulder pad. Their thumb hooked the brass **Hearth-Spool** mid-roll—one quick **Draw** of hot mint vapor punching straight into bruised lungs—before they came up across wet grit and slammed the **starter pickaxe** straight down between the dented brass hard-hat and the creature’s crackling jaw hinge!
+“Left rail! Keep it off the crane line—!” Vex barked sharp, leaping down onto a swaying winch beam to loose two more crisp shards that rattled uselessly off the creature’s dented brass crown.
+
+“Kind of busy running!” Gamer yelled back, ducking behind the thick iron axle of a tipped ore wagon as Snag-Jaw slammed straight into it—bending the timber bed half upright and showering warm dust over Gamer’s hunched shoulders. The creature shook itself free, whistle shrieking flat and furious, and came surging back across the bent sleepers with its glowing throat seam exposed wide beneath the brass rim.
+
+Gamer timed the whistle’s inhale, stepped onto the vibrating iron rail, and dropped low—only a fraction too slow.
+
+Snag-Jaw’s whipping iron tail clipped hard across their left shoulder pad, spinning Gamer sideways across gravel with a bright hot burst of pain racing down to their elbow.
+
+Breath knocked clean out of their chest, Gamer rolled through loose basalt grit. Their thumb hooked the brass **Hearth-Spool** mid-roll—one quick **Draw** of hot mint vapor punching straight into bruised lungs, clearing the white edge behind their eyes just long enough to read the beast skidding around for a killing pass.
+
+“Hold still and stop whistling—!” Gamer yelled, coming up hard across wet grit on one braced knee. They didn’t swing wild this time; they waited for the massive head to drop level with the parallel spikes, planted both heels, and slammed the **starter pickaxe** straight down between the dented brass hard-hat and the creature’s crackling jaw hinge.
 
 *CRACK-TOOT!*
 
-The bent brass whistle split cleanly down the middle with one absurd, flat dying puff of steam!
+The bent brass whistle split cleanly down the middle with one absurd, flat dying puff of steam.
 
-**Snag-Jaw** skidded hard across bent rails, armored plates shuddering open into drifting orange embers before settling dead flat against the gravel pit—lighting the iron **shortcut brazier** upright beside the ridge with a warm blue flare.
+**Snag-Jaw** skidded hard across bent rails, knocking two loose timber ties into the ravine below. Armored plates shuddered open into drifting orange embers before settling dead flat against the gravel pit—lighting the iron **shortcut brazier** upright beside the ridge with a warm blue flare.
 
-Dust drifted slow and thick in fading purple light.
+Dust drifted slow and thick in fading purple light. Far below, pebbles rattled once, twice, then went quiet.
 
-Neither Gamer nor Vex moved right away. Both collapsed onto the flat stone **overlook ledge** beside a warm flickering basalt fissure—chests heaving hard against dusk air, boots dangling straight above the endless lantern-dotted canyon drop.
+Neither Gamer nor Vex moved right away. Both collapsed onto the flat stone **overlook ledge** beside a warm flickering basalt fissure—chests heaving hard against dusk air, boots dangling straight above the endless lantern-dotted canyon drop. Warm amber light climbed thin across their dust-streaked knees; miles out across the basin, *Silt-Cross* hung like a tiny ribbon of sparks over black chasm fog.
 
-Gamer reached silently for their **Hearth-Spool** (2/3 Winds left after the shoulder clip—warm mint vapor steadying a bruised side), caught their breath, and glanced sideways toward Vex.
+Gamer eased their bruised left shoulder back against cool stone and reached silently for their **Hearth-Spool**—two Winds left out of three after the shoulder clip, faint mint tang still sticking sharp inside their throat. They caught their breath and glanced sideways toward Vex.
 
 The smirk was **gone**.
 
-Sitting two feet away on cracked stone, Vex wasn’t counting loot. They held a battered, scuffed **old brass compass** open flat against one palm—lid cracked, rim dented… **and zero needle floating inside the empty glass housing.**
+Sitting two feet away on cracked stone, Vex wasn’t counting loot or bragging about damage. They held a battered, scuffed **old brass compass** open flat against one palm—lid cracked, rim dented… **and zero needle floating inside the empty glass housing.**
 
-Vex’s thumb rubbed slowly, blindly around the empty glass circle.
+Vex’s thumb rubbed slowly, blindly around the empty glass circle. Round once. Pause. Round again.
 
 *Wait. They’re not racing for the gold.*
 
 “Look at this shaft,” Vex murmured quietly—all razor edge stripped clean out of their voice, almost bitter, staring down straight past the **Geode-Hearth** lamps toward the flat orange smoke rising above *Cinder-Shelf*. “Look at those flat straight walls down in *Shaft 3*. Every time somebody finds something down here worth keeping—a good camp, a decent crew, a quiet afternoon—it gets buried or wiped clean.”
 
-Vex exhaled sharply through their nose, shoulders dropping half an inch.
+Gamer didn’t interrupt. The canyon wind brushed dry across the ledge between them, tugging gently at the loose red edge of Vex’s scarf.
+
+Vex exhaled sharply through their nose, shoulders dropping half an inch—the first time Gamer had seen them look tired instead of sharp.
 
 “So yeah. I race. I grab what I can hold, and I don’t attach names to anything.”
 
-Ten seconds of dead-honest stillness stretched clean between them—warm fissure light softening the sharp line of Vex’s jaw, close enough Gamer felt heat radiating off their dusty crimson scarf.
+Ten seconds of dead-honest stillness stretched clean between them—warm fissure light softening the sharp line of Vex’s jaw, close enough Gamer felt heat radiating off their dusty crimson scarf. Somewhere down in the dark quarry pit, the blue brazier hissed gently in cooling basalt. Neither of them reached to fill the quiet.
 
 Then Vex snapped the empty brass lid shut with one sharp *click*, stood abruptly upright, and jerked the smirk straight back onto their mouth like a visor slamming down.
 
-“Don’t read into it, rookie,” Vex barked, hooking a black grapple line straight up toward the dark ravine overhang. “You’re still in my dust.”
+“Don’t read into it, rookie,” Vex barked, hooking a black grapple line straight up toward the dark ravine overhang. “You’re still in my dust. And try dodging *before* the tail comes next time.”
 
 *ZING.*
 
 Crimson cloth vanished straight up into violet dusk—leaving only one loose pebble ticking gently off the ledge.
 
-Gamer sat still for two long heartbeats, watching the silent shadow where Vex had stood.
+Gamer sat still for two long heartbeats, watching the silent shadow where Vex had stood, letting the cool dusk air settle into the ache along their shoulder.
 
 Beside Gamer’s bruised shoulder, **P.I.P.** didn’t bounce. Didn’t crack a rock pun. Didn’t apologize once.
 
@@ -515,51 +598,75 @@ Over the next two days along *Maren’s* canyon circuit, Gamer learned the Under
 
 ### I. *Spore-Mire* — The Blinking Root
 
-Inside a hollowed-out toadstool lit by pulsing cyan lanterns, **Myra Moss-Thumb** waved a steaming wooden spoon wildly past her drooping mushroom-cap hat—one bright green **sprout** bobbing straight up out of her messy hair!
+Humidity met Gamer fifty yards before the first glowing hollow. Mist coiled soft and sweet between giant spotted stalks thick as bridge piers, while shallow cyan pools reflected trembling mushroom-cap houses strung together by wet woven rope. Outside one terrace wall, dye-mixer *Nessa* dipped pale linen into steaming blue vats; inside the hollowed-out apothecary toadstool, a bubbling ceramic pot sent sharp herbal steam curling straight out through the doorway.
 
-“Hold it! Don’t step on the carpet—it’s breathing! Well, *mostly* breathing!” Myra gasped, snatching a pale glowing spore off the floor with tongs.
+**Myra Moss-Thumb** waved a steaming wooden spoon wildly past her drooping mushroom-cap hat—one bright green **sprout** bobbing straight up out of her messy hair! Beside the hearthstone, her apprentice *Bramble* hurriedly shifted a bowl out of splash range.
 
-It blinked steadily between her fingers: *ON. OFF. ON. OFF.*
+“Hold it! Don’t step on the carpet—it’s breathing! Well, *mostly* breathing!” Myra gasped, snatching a pale glowing spore off the floor with tongs. “Oh, thank the crystals, a traveler with boots that haven’t melted yet!”
 
-“My prize glow-caps started blinking like tiny angry fireflies last night! My stew tastes like copper coins and thunder now!”
+The spore blinked steadily between her fingers: *ON. OFF. ON. OFF.*
 
-“Wait a second,” P.I.P. muttered softly over Gamer’s shoulder, amber scanner dimming half a shade. “That’s not magic moss. That’s binary error code.”
+“My prize glow-caps started blinking like tiny angry fireflies last night!” Myra moaned, peering close enough that her floppy hat brushed the tongs. “My stew tastes like *copper coins and thunder* now! Clear whatever’s tangling the roots down in the deep hollow and I’ll brew you a batch of Spore-Cap Stew strong enough to chew through granite—plus proper dye that won’t wash out on your first puddle!”
 
-Down in the tangled root hollow behind her cap house, Gamer hacked clear a clump of choking red mycelium—and **brushed glowing blue moss clean off the buried trunk.**
+“Wait a second,” P.I.P. muttered softly over Gamer’s shoulder, amber scanner dimming half a shade as it tracked the steady pulse across the pale cap. “That’s not magic moss. That’s binary error code. Let’s go take a look before the mushrooms start asking us for a Wi-Fi password.”
+
+Down in the tangled root hollow behind her cap house, the warm herbal smell soured sharp into ozone and cold wet pennies. Damp stone walls wept beads of electric-blue mist. Gamer squeezed past overhanging mossy ribs and hacked clear a thick knot of choking red mycelium pulsing violently against the wet floor—slashing twice until the bruised roots parted sideways.
+
+They knelt in slick mud and **brushed glowing blue moss clean off the buried trunk.**
 
 No gnarled wooden root.
 
-A **thick, cracked fiber-optic conduit** pulsing electric-cyan **liquid coolant** straight into the soil keeping *Spore-Mire’s* mushrooms—and Gamer’s chipped clay mug resin—glowing bright!
+A **thick, cracked fiber-optic conduit** lay wedged cleanly into the bedrock, wrapped in rusted clamp rings and leaking electric-cyan **liquid coolant** straight into the soil keeping *Spore-Mire’s* mushrooms—and the pale dried resin ring inside Gamer’s chipped clay mug—glowing bright!
 
-P.I.P.’s cheerful voice dropped a full octave. “Uh… that’s not magic sap. Why is there server plumbing under a fantasy mushroom forest?”
+Gamer hovered one bare knuckle an inch over the pulsing split. The fluid hissed faint and cold, stinging dry across their fingertip—nothing like sap, nothing like stream water.
 
-Gamer wiped a faint smear of cool cyan condensate silently off their knuckle and sealed the leak with packed clay. *One town built on pipes.*
+P.I.P.’s cheerful voice dropped a full octave. “Uh… that’s not magic sap. That’s high-grade liquid coolant. Why is there server plumbing under a fantasy mushroom forest?”
+
+“Cooling something hot,” Gamer murmured quietly, watching the steady blinking glow run straight up the vertical rock wall toward *The Quilt*, disappearing miles beyond reach. They wiped the faint cyan smear off their knuckle and packed stiff grey river clay tight across the split seam until the pulsing settled back to a slow calm blue.
+
+Myra rewarded them with a hot tin of savory broth and one tiny pale sprout tucked wryly beside Gamer’s pack strap—still muttering that the basement pipes must be catching cave-fever.
+
+*One town built on pipes.*
 
 ---
 
 ### II. *Cinder-Shelf* — The Flat Wall
 
-Orange embers blew dry upward from deep lava vents—roaring against heavy soot-stained timber scaffolding perched along **Cinder-Shelf’s** magma lip.
+Orange embers blew dry upward from deep lava vents—roaring against heavy soot-stained timber scaffolding perched along **Cinder-Shelf’s** magma lip. Down beneath the catwalks, raw rivers of sluggish amber magma cracked the dark basalt floor with enough heat to curl the dry edges off Gamer’s vest collar and turn every breath metallic and thick.
 
-**Kaelen Coal-Hand**—one eye squinted tight behind a brass welder’s loupe—**tapped a heavy brass wrench twice** against a wooden minecart rail:
+Steel chains groaned as ore carts swung past overhead, hauling black chunks toward terraced smelting bins. Beside a rattling winch bench sat **Kaelen Coal-Hand**—thick soot pressed permanent across his forearms, one eye squinted tight behind a **brass welder’s loupe**—**tapping a heavy brass wrench twice** against a wooden minecart rail:
 
 *CLINK. CLINK.*
 
-“Gravity works fast down here, kid,” Kaelen growled dryly, nodding his soot-black chin toward **Shaft 3**. “My crew snapped four iron pickaxes on a wall down there. Flat as a dinner plate. Cold as kitchen tile, even with magma ten feet underneath it. Clear out that slagged-up **Cinder-Golem** sitting in front of it, and I’ll weld you a **Subspace Strap** for that pack—plus fresh treads for whatever crazy rig you’re building.”
+“Don’t stand there gawking at the lava, kid,” Kaelen growled dryly, nodding his soot-black chin toward **Shaft 3**. “Gravity works fast down here. Tie your straps before leaning over the chute.”
 
-Twenty minutes of roaring slag dust, swinging iron fists, and cracked ribs later, Gamer smashed **Slag-Mason #04** apart beside the glowing titanium plates on its ribs—leaving the smoke clearing slow off the rear bulkhead of **Shaft 3**.
+He pointed one thick gloved thumb down the smoking ladder pit. “My crew snapped four iron pickaxes on a wall down in Shaft 3. Flat as a dinner plate. Cold as kitchen tile, even with magma ten feet underneath it. And when you hit it? *Rings like hollow thunder.* Help me clear out the slagged-up **Cinder-Golem** sitting in front of it, and I’ll weld you a **Subspace Strap** for that pack—plus fresh treads for whatever crazy rig you’re building.”
+
+Gamer tightened their visor strap and dropped down the sweltering iron rungs. Heat rolled thicker with every yard until sweat stung raw into the healing scrape along their left forearm. At the bottom of **Shaft 3**, embers drifted slowly around a hunched furnace shape planted motionless against the rear rock face: **Slag-Mason #04**.
+
+It dragged itself awake with a grinding roar, raising two massive iron-and-slag fists welded straight from bent rail ties.
+
+Gamer ducked hard under the first molten sweep—heat blistering hot across their shoulder—and swung hard into its smoking hip joint. Ash sprayed blinding across their visor. When they angled upward and struck the flat plate bolted across its chest, though, the pickaxe rang bright and clean instead of biting clay—and **Slag-Mason #04** froze completely dead mid-swing for half a heartbeat.
+
+“Its ribs have lettering!” Gamer gasped, scrambling back over cracked basalt as orange fissures flared wide along the golem’s cooling waist.
+
+“Hit the cold crack before it heats back up!” P.I.P. called sharp, dipping clear of spitting embers.
+
+Twenty gritty minutes of roaring slag dust, bruised knuckles, and tight rolls later, Gamer waited out the golem’s sweeping fist, slid underneath its heavy guard, and drove the chipped pickaxe twice straight through the cooling orange fissure behind its stenciled plate. Slag crumbled cleanly apart in a dull sizzling avalanche—leaving smoke drifting slow off the rear bulkhead of **Shaft 3**.
 
 No rough stone.
 
-Impossibly smooth **brushed titanium**, cold to the bare palm, stamped flat in faded stencil ink:
+Impossibly smooth **brushed titanium**, dead-cold to the bare palm even ten feet from boiling lava, stamped flat in faded stencil ink:
 
 **`SECTOR 01 — SUB-LEVEL B`**
 
-Kaelen hobbled close with a sputtering lantern—and froze dead silent.
+Kaelen hobbled down the final ladder rungs with a sputtering lantern—and froze dead silent.
 
 *CLINK. CLINK.* He tapped his brass wrench twice nervously straight against the flat cold steel—listening to the hollow ringing thud vanish miles upward.
 
 “…Ancient dwarf steel,” Kaelen muttered, voice tight around the edges as he pried a single gleaming **titanium scrap flake** off the loose seam frame and slapped it into Gamer’s glove alongside a stitched leather **Subspace Strap**—widening Gamer’s pack by two fresh harness loops. “Never seen lettering like that, though. Don’t go borrowing trouble behind that door, kid. Take the flake for your **Drill-Tank** nosecone.”
+
+Gamer turned the cold razor-smooth metal between soot-stained fingers. Far below their soles, magma popped softly. Straight behind the plate, nothing breathed at all.
 
 *Two towns built on steel.*
 
@@ -567,25 +674,39 @@ Kaelen hobbled close with a sputtering lantern—and froze dead silent.
 
 ### III. *Glass-Weir* — The Sunken Bell
 
-Soft amber ripples lapped quiet quartz piers above deep clear lake water.
+Soft amber ripples lapped quiet quartz piers above deep clear lake water. After *Cinder-Shelf’s* dry roar, the hush of **Glass-Weir** felt almost dizzying—cool damp stone smelling faintly of wet slate and fresh moss, tall pale crystal columns dropping straight down beneath the surface like drowned cathedral ribs.
 
 Sitting barefoot on the glowing wooden raft edge in a patched yellow raincoat, **Toby Reed** dangled his worn boots over the lake—**softly humming a tune Gamer already knew by heart from *The Amber Flagon*:**
 
 *D4 — A4 — F#4 — E4.*
 
-“Hey! Watch the splashes—scares the cave-trout!” Toby smiled brightly, tossing Gamer a cool glass **Hydro-Seal** charm. “Listen… every night at moon-tide—Orin says there’s a big silver rock past the roof—something down at the bottom of the weir starts ringing. *Clang… clang… clang.* Dive past the sunken pillars and tell me what’s down there?”
+Beside his heel, a tiny dome-shelled **Silt-Turtle** wearing a soft moss glow bumped gently against the plank rim, blinking placid dark eyes up at Gamer.
 
-Cool refracted water swallowed Gamer cleanly—holding calm steady breath through the glowing seal down past mossy quartz arches toward the deep muffled *clang.*
+“Hey! Watch the splashes—scares the cave-trout!” Toby smiled brightly, scratching the turtle’s warm shell rim before tossing Gamer a cool glass **Hydro-Seal** charm carved with swirling ripples. “And don’t mind Pip-Junior here, she only nibbles shiny buckles.”
 
-Half-buried in lakebed silt sat **no bronze temple bell.**
+Toby dropped his feet still in the dark water and tilted his chin up toward the far distant ceiling stone. “Listen… do you hear it? Every night at moon-tide—well, *I* call it moon-tide, Orin says there’s a big silver rock up past the roof—something down at the bottom of the weir starts ringing. *Clang… clang… clang.* Hold your breath with that seal, dive past the sunken pillars, and tell me what’s down there?”
 
-A rusted modern **steel harbor buoy**—red LED still blinking weakly beside a corroded round speaker grille leaking faint metallic static into the water:
+Gamer tucked the cool glass charm against their collarbone. “Does it sound like a bell?”
 
-*`…Loop Check. Seed Active. Awaiting Migration…`*
+“Like one waiting for somebody to answer,” Toby said softly, squinting out across the glassy sheet.
 
-Bubbles streamed frantically out of P.I.P.’s waterproofed vents. “…Well. That’s deeply unsettling. Grab that **Mk. I Brass Data-Cube Shard** clipped to the side and let’s get some air!”
+Cool refracted water swallowed Gamer cleanly—shocking quiet clamping snug around their ears as P.I.P. tucked its vents flush behind their collar and flickered a pale waterproof beam down through drifting amber shafts. Gamer kicked steadily downward past mossy quartz arches, darting blind cave-trout scattering silver around sunken masonry steps, following the slow muffled *clang* pulsing steady up from the basin floor.
 
-Surfacing gasping beneath the calm yellow glow of Toby’s lantern, Gamer clung quietly to the wet raft edge—listening while Toby absently hummed **D4–A4–F#4–E4** back into the echoing water.
+Pressure thickened behind their cheekbones. Then the beam caught rusted iron emerging out of clean pale silt.
+
+Half-buried in lakebed sand sat **no bronze temple bell.**
+
+A rusted modern **steel harbor buoy**—paint blistered down to bare orange plates, chained taut to a buried concrete plinth—its tiny red LED still blinking weakly beside a corroded round speaker grille leaking faint metallic static straight into the water:
+
+**`…Loop Check. Seed Active. Awaiting Migration…`**
+
+Bubbles streamed frantically out of P.I.P.’s vents. “…Well. That’s deeply unsettling. Grab that **Mk. I Brass Data-Cube Shard** clipped to the side and let’s get some air!”
+
+Gamer’s fingers slid cold across the un-riveted brass corner clipped to the buoy’s iron loop—far too clean, far too exact—and popped it free before kicking hard upward toward the pale gold ceiling shimmer.
+
+Surfacing gasping beneath the calm yellow glow of Toby’s lantern, Gamer clung quietly to the wet raft edge, water dripping heavy off their hair and sleeves. Toby pulled them lightly by one wrist up onto the dry planks without asking why their knuckles sat so white around the damp leather pouch.
+
+Across the dark flat lake, the faint muffled *clang* lingered twice more before softening out beneath Toby’s absent-minded hum—*D4 — A4 — F#4 — E4*—rolling easy off the quartz piers.
 
 *Pipes. Steel. Radio buoy.*
 
@@ -599,53 +720,105 @@ Time to hit the outer **Resonance Gates**.
 
 ## Chapter 08 — Basalt Maw & Sunken Weir
 
-### I. Gate G-A — *The Basalt Maw*
+### I. *The Basalt Maw*
 
-A sweeping iron trestle bridge spanned the cliff mouth at **G-A**, its timber posts trembling under warm amber draft.
+A sweeping iron trestle bridge spanned the cliff mouth of the **Basalt Maw**, its bolted timber posts trembling steadily under warm amber draft rising out of the gorge below. Deep underneath the planks, distant cascades hissed into fog while pale lantern pylons faded back along the winding quarry trail toward *Silt-Cross*.
 
-Gamer cranked the **brass winch-bell** lever beside the staging deck. One booming iron toll rolled straight down into the abyss—and parallel ore rails roared awake beneath their heels!
+Gamer stood alone for one tight breath on the wide staging deck, dwarf-sized against the massive timber-braced portal cut raw into the dark stone cliff. Their bruised shoulder still throbbed faintly from the quarry ambush. Straight ahead waited a waist-high **brass winch and signal-bell** console bolted beside two parallel mine-rails plunging down into coal-black dust.
+
+They grabbed the oiled iron lever and pulled it clean back.
+
+One booming iron toll rolled straight down into the abyss—echoing twice, three times, fading heavy until the steel rails hummed directly underneath Gamer’s worn boot treads!
 
 *When the bell strikes the final shift, iron forgets it was ever meant to be moved by hands. Behold: the Foreman who never clocked out.*
 
-Out of swirling coal-dust erupted **Foreman Grate, *The Iron Millipede***—a roaring train of segmented armored ore-carts crowned by a swinging brass signal bell!
+Coal dust exploded straight out of the tunnel throat.
+
+Up the twin iron rails roared **Foreman Grate, *The Iron Millipede***—a towering train of segmented armored ore-carts welded straight onto thrashing burrowing legs, crowned by a massive rusted cow-catcher and a heavy swinging **brass signal bell** screaming like a factory whistle cut loose from its brakes!
 
 *That’s… a mine-cart wearing a centipede.*
 
-“Technically a centipede wearing a railway budget, and yes, I heard that too!” P.I.P. yelled cheerfully beside Gamer’s cheek. “Duck when the bell rings—and smack the uncoupled ore cars straight back into its nose!”
+“Technically a centipede wearing a railway budget, and yes, I heard that too!” P.I.P. yelled cheerfully beside Gamer’s cheek, zipping sideways as loose shale clattered down from the timber arch overhead. “Duck when the bell rings—and smack the uncoupled ore cars straight back into its nose!”
 
-Gamer threw themselves sideways off a falling rockburst, drove the **starter pickaxe** hard through a glowing brass coupler pin, and kicked a loose smoking coal-car rolling straight back down the timber rail!
+The signal bell tolled—*CLANG!*—and half the ceiling stone shook loose across the left track!
 
-*CRUNCH-CLANG!*
+Gamer vaulted sideways across a rusted cross-tie just as hot slate thundered down into the dirt behind their heel. Sparks sprayed amber along the right rail as the iron locomotive thundered past, heat scorching dry off its grinding wheels, dragging six rattling coal-carts inches past Gamer’s rolled sleeve.
 
-Sparks rained blue-gold down the shaft. One brief frame flashed faded stencil paint straight beneath the rusted prow plate—*LINE 01*—before the iron prow buckled inward and the **signal bell snapped loose with one clean, ringing tone.**
+It slammed straight into the far granite bumper, sparks flaring blue-white, and shrieked cleanly onto a curved siding loop to come charging back.
 
-Silence settled warmly over *The Basalt Maw*. Gamer scooped up **Resonance Key #1**—heavy, warm brass humming steady—and caught *Maren’s* grateful grin and *Bram’s* double-ember toast back down the road at *Silt-Cross* before turning straight toward the dark misty arches of **G-B**.
+“Now! Back end!” P.I.P. chirped sharp, bobbing low over the blinking orange coupler pins linking the trailing coal cars.
+
+Gamer didn’t chase the jaws. They sprinted tight down the center gravel bed beside the roaring segmented flank, timing the rattling sway, and **drove Bram’s chipped starter pickaxe straight down through a glowing brass coupler pin.**
+
+*SNAP!*
+
+Hot grease burst across their glove. Two rear ore carts sheared cleanly off the howling line—fishtailing wild down the track until Gamer braced both boots wide behind a switch-lever frame and **drove the iron flat of their pickaxe dead into the loose coal cart’s back bumper!**
+
+Momentum caught it. The heavy iron cart rolled screaming back straight down the parallel rails—gaining furious speed against the charging engine turning out of the coal smoke!
+
+*CLANG!* went the signal bell again. More ceiling rock crashed loose, hammering Gamer’s shoulder back half a step against a timber support beam. Dust blinded half their visor. Through swirling orange haze, they heard iron wheels screaming dead-straight toward their position—
+
+Then *CRUNCH-CLANG!*
+
+The loose smoking coal-cart smashed **dead-center into Foreman Grate’s rusted iron prow!**
+
+Sparks rained blue-gold down the shaft. The monster reared violently backward off the bent spikes, wheels spinning furious sparks into empty air. For **one crisp, startling split-second** inside the blinding arc flare, faded painted lettering flashed straight across the cracked steel beneath the rusted cow-catcher:
+
+**`LINE 01 — SUB-COMMUTER`**
+
+*Why does a mine-cart have train-line paint?*
+
+Before Gamer could catch a breath to read the rest, Foreman Grate came thundering back down onto bent rails—shuddering hard, swinging its heavy prow blindly across the gravel. Gamer kicked a second uncoupled hopper-car loose off its cracked hinge, rolled flat beneath a showering burst of crushed basalt, and watched the iron tail whip sideways and slam the locomotive skull clean into the timber side-brace!
+
+With one final shrieking screech of twisted axles, **the iron prow buckled inward—and the heavy brass signal bell snapped cleanly off its chain, rolling twice across the dust before landing upright with one clean, quiet ring.**
+
+*DING.*
+
+Steam hissed thin and tired out of cracked cylinders. Slowly, the roaring dust settled warmly across the *Basalt Maw*, leaving only tiny fading orange embers drifting harmlessly down toward the gorge mist.
+
+Gamer stood bent over both braced knees for a long minute, panting hard, wiping warm soot off their stinging lip. When they reached down into the cooling prow rubble, their fingers closed around **Resonance Key #1**—heavy, solid brass humming steady against their raw palm.
+
+Outside on the trestle road back down to *Silt-Cross*, word traveled fast behind the rattling caravan wagons: the awful shift bell was finally silent. *Maren* toasted Gamer off the crossing rail with a raised tin cup and cleared their bridge pass without docking a single coin; *Bram* was reportedly already brewing double-ember tea back in *Geode-Hearth*.
+
+Gamer felt lighter walking out of the gorge—maybe **a little too light**—straight toward the dark misty arches waiting across the far flooded basin of the **Sunken Weir Arch**.
 
 ---
 
-### II. Gate G-B — *The Sunken Weir Arch*
+### II. *The Sunken Weir Arch*
 
-Half-submerged mushroom arches stretched silent across indigo **Lantern-Hour** water.
+Half-submerged mushroom arches stretched silent across indigo **Lantern-Hour** water. Beyond the cracked stone causeway hung drifting ribbons of wet moss and warm amber lantern reflections stretching clean toward distant broken viaduct pillars.
 
-Gamer turned the carved stone rune-dial plinth—sinking one quiet pale-blue circle outward across mirror-flat depth—and stepped knee-deep inside **Weir Zero**.
+Gamer turned the carved **stone rune-dial plinth** on the foreground dock—sinking one quiet pale-blue circle outward across mirror-flat depth—and waded knee-deep through chilling black water into **Weir Zero**.
+
+Their wet trousers tugged heavy around their calves. Every step broke thin amber circles outward across the dark glass surface.
 
 *Something waited beneath the water long before the towns agreed to call it a river.*
 
-Rising silently from dripping weeds stood **The Bell-Keeper of Weir Zero**—a towering moss-clad guardian crowned in a cracked bronze **diving bell** helmet, gripping a barnacled anchor-halberd.
+Rising silently from dripping weeds at the center of the flooded hall stood **The Bell-Keeper of Weir Zero**—a towering moss-clad stone guardian crowned in a cracked bronze **diving bell** helmet, gripping a barnacled anchor-halberd taller than two wagons.
 
 *BOOM.*
 
-The helmet tolled—**exact same resonant tone vibrating beneath *Toby’s* pier at *Glass-Weir*.**
+Its helmet tolled—sending ankle-deep concentric waves surging straight across the flooded tiles—**the exact same deep resonant note vibrating beneath Toby’s pier at *Glass-Weir*.**
 
 Gamer rushed it.
 
-Too cocky off G-A. Too eager to beat Vex’s clock.
+Too cocky off the *Basalt Maw*. Too impatient to beat Vex’s clock up the ridge.
 
-They swung hard straight inside the sweeping anchor arc—**taking a brutal barnacled flat-blade slam dead across the brow!**
+“Watch the ripple ring!” P.I.P. called sharp—but Gamer was already splashing straight inward ahead of the echo, eyes locked dead on the glowing gap beneath the bronze rim instead of the water flattening out around their own shins.
 
-The **visor strap snapped clean in half.** Cold dirty water flooded sideways over Gamer’s blinding eyes. Rib bones screamed sharp against drowned masonry as Gamer scrambled blindly for the **Hearth-Spool**—pulling **its final mint breath dry** (0/3 Winds left) just as the towering diving bell knelt straight into dark ripples and **tolled once deafeningly across the entire vault!**
+They swung hard straight inside the sweeping anchor arc—missing by three sloppy inches as wet iron slid crooked off mossy stone.
+
+The towering guardian pivoted smoothly on silent ankles and **brought the barnacled flat of the anchor-blade dead across Gamer’s brow!**
+
+The **visor strap snapped clean in half.** Cold dirty water flooded sideways over Gamer’s blinding eyes. Rib bones screamed sharp against drowned masonry as Gamer skidded backwards ten feet through knee-deep silt—scraping raw knuckles against broken stone before scrambling blindly up onto one shaking knee!
+
+“Gamer—behind the arch! *Behind the arch!*” P.I.P. shrieked frantically above the roaring splash.
+
+Too dizzy to measure the room, Gamer scrambled for the brass **Hearth-Spool** at their hip. One thumb flicked the spinning lid—hot mint vapor roaring into bruised lungs (**two Winds left**). Five seconds later, a second wave slammed them flat against a cracked pillar (**one Wind left**). Half-blind and coughing river silt, they pulled **its final mint breath dry** (**zero left**)—just as the towering diving bell knelt into dark ripples and **tolled once across the vault.**
 
 White light drowned sound.
+
+The bronze note hammered straight through Gamer’s skull until stone, arch, and sky turned sideways.
 
 Dark water closed cold over Gamer’s chin.
 
@@ -653,25 +826,63 @@ Dark water closed cold over Gamer’s chin.
 
 *POP-sizzle.*
 
-An orange rescue flare glowed faintly through wet fog.
+An orange rescue flare hissed bright and acrid through wet midnight fog.
 
-Gamer coughed violently awake flat on rough wooden planks—soaked freezing cold, bruised purple from collarbone to hip, cracked visor hanging loose by one torn leather string beside a sputtering tin campfire.
+Gamer coughed violently awake flat on rough wooden planks—gagging dirty weir water, ribs blazing purple-hot from collarbone to hip, cracked visor hanging lopsided by one torn leather string beside a sputtering tin campfire stove.
 
-**Old Sal**—grumpy angler sage of **FC-4 Weir Pier**—nudged Gamer’s ribs dryly with a weathered oar butt and shoved a chipped enamel cup of bitter mint tea straight into their trembling hand.
+Every joint felt filled with wet gravel.
 
-“Told ya,” Sal rasped, squinting down at the flat dark river. “When the weir turns mirror-flat, stop swinging and look behind an arch. Your noisy little lantern burned half its battery screaming flares till I dragged ya out.”
+Sitting on an overturned bait crate two feet away, **Old Sal**—grumpy weathered angler sage of the weir pier, oilskin coat damp across sloped shoulders—nudged Gamer’s bruised ribs dryly with a worn oar butt and shoved a chipped enamel cup of bitter mint tea straight into their trembling hand.
 
-P.I.P. hovered unusually low beside Gamer’s bruised shoulder—amber glow dimmed tiredly, wings drooping flat. “Oh biscuits… I’m so sorry, pal. Lost a whole day pulling you dry. And lost about fifteen percent of our loose **Sun-Marks** paying Sal’s bait-line tow. Tools are dulled down to rough iron too—we’ll need a **Cold-Iron Patch** from Bram’s bench.”
+“Told ya,” Sal rasped, squinting out across the flat dark river where the distant arch hung silent under drifting fog. “When the weir turns mirror-flat, stop swinging and look behind an arch. Stupidest rush job I’ve seen since my cousin tried fishing during a rockslide. Your noisy little lantern burned half its battery screaming flares till I dragged ya out by the collar.”
 
-Gamer sat quiet through the dull pounding behind their eyes, sipping the bitter tea. Real bruises. Real lost daylight. Real humbled respect for the water.
+He tossed a fresh square of dry peat onto the sputtering tin burner. Damp oilskin along his shoulders hissed faint steam against the sudden warmth. Somewhere far down the water, the broken weir slapped quietly against its mossy pier posts—slow, patient, completely unhurried by Gamer’s wrecked ribs.
 
-Next dusk, **re-patched cleanly by Bram at half-edge** with **3/3 Winds** ticked full, Gamer walked back into **Weir Zero** *slow*—ducking behind broken stone arches every time the diving bell knelt to toll, counting ripples like *Orin* taught them, slipping inside clean on the quiet breath between echoes.
+P.I.P. hovered unusually low beside Gamer’s bruised shoulder—amber glow dimmed tiredly, tiny brass wings drooping flat, not a single pun anywhere in sight.
 
-The **Bell-Keeper** lowered calmly onto one knee—silent glass water smoothing flat around it—and yielded **Resonance Key #2** without spilling another drop of blood.
+“Oh biscuits… I’m so sorry, pal,” P.I.P. whispered miserably. “Lost a whole day pulling you dry. And lost about fifteen percent of our loose **Sun-Marks** paying Sal’s bait-line tow back to the road. Tools are dulled down to rough iron too—we’ll need a **Cold-Iron Patch** from Bram’s bench before we swing anything heavy again.”
 
-Two Keys humming warm inside the pack. One clear road to the **Bedrock Sanctum**.
+Gamer sat quiet beside the tin stove through the dull steady pounding behind their eyes, cradling the dented cup with both shivering hands and swallowing bitter hot mint down a raw throat. The thought stung worse than the purple bruise wrapped tight beneath their ribs: *a whole lost day*. While Gamer sat dripping beside a bait crate waiting for their fingers to stop shaking, Vex was probably already leaning on the ridge above the **Bedrock Sanctum**, tossing a pebble down the shaft and grinning at nothing.
 
-And yet—far down the fog beyond *Scribe Penn’s* watch tent—something white and spotless waited behind a cracked cathedral arch marked **G-C**.
+“Your shoulder’s gonna bark till dawn,” Sal muttered, turning a rusted bait-hook clean through his calloused thumb without looking over. “Best thing you can do right now is quit losing fights with a bucket of water.”
+
+Real bruises. Real lost daylight. Cold wet silence clinging tight to every stitch of cloth.
+
+No shortcut erased the ache.
+
+The walk back along the ridge toward *Geode-Hearth* the next morning felt painfully slow—boots heavy, iron pickaxe dull and chalky against their shoulder, villagers glancing briefly at the torn leather strap dangling off their cracked visor before turning politely back to their work. At the forge, **Bram** didn’t tease them once. He just took the scarred iron silently, hammered a free **Cold-Iron Patch** straight across the chipped lip to half-edge, fixed the visor leather with a scrap rivet, and slid the tool back across the anvil with one gruff nod.
+
+“Water doesn’t rush,” Bram muttered. “Stop acting like it owes you a hurry.”
+
+That dusk, **patched clean to half-edge** with **all three Winds** rewound full beside the hearth fire, Gamer walked back down into **Weir Zero** *slow*.
+
+No charging forward. No watching Vex’s ghost over their shoulder.
+
+*BOOM.*
+
+The cracked bronze diving bell dropped to toll. Gamer didn’t lunge—they stepped calmly behind a broad broken stone arch, pressed both flat palms against damp mossy limestone, and **counted the ripples like Old Man Orin taught them to count echoes.**
+
+One wave slapping left. One rolling right. The long quiet hollow breath *between* echoes where the guardian dragged its massive barnacled anchor back up through heavy silt. Cold water lapped straight up across Gamer’s knuckles—and Gamer waited. No rush. Not one heartbeat early.
+
+On the third toll, Gamer stepped smoothly out from behind the pillar *inside* the silence—boots sliding silent and sure beneath the swinging shaft—and drove the patched starter pickaxe **clean into the cracked seam behind the bronze diving-bell collar.**
+
+*CLANG.*
+
+Not a frantic bash. One measured, ringing strike—dropping cleanly behind the opposite arch before the barnacled counter-swing even cleared the moss. Water sprayed silver across the limestone pillar right where Gamer’s ribs had been half a second earlier.
+
+“*Oh!* Clean! Clean!” P.I.P. breathed softly right beside their collar, careful not to shout.
+
+Two more patient passes. Counting ripples against their own pulse. Letting the broad stone arch soak up the ringing bronze shockwaves while cold silt shifted smoothly beneath their boots. Watching the pale glow leaking beneath the cracked rim thin gently into quiet dark blue water—until on the fourth silent gap, **Gamer hooked both gloved hands cleanly around the cracked anchor shaft and knocked the bell-keeper off its footing.**
+
+The **Bell-Keeper** didn’t shatter or roar.
+
+It lowered calmly onto one massive mossy knee—silent glass water smoothing flat and unbroken around its bronze chest—and let its dark lantern glow fade gently out, yielding **Resonance Key #2** cleanly onto the shallow flooded stone without spilling another drop of blood.
+
+Far back across the weir dock, the night air turned impossibly quiet—*Toby’s* haunted moon-tide clang gone clean from the bottom of the lake at last.
+
+Gamer lifted **Resonance Key #2** out of the cold water, feeling both heavy brass keys hum quietly side by side inside their damp pack. One clear straight road waited ahead down into the **Bedrock Sanctum**.
+
+And yet—far down the fog beyond *Scribe Penn’s* quiet canvas watch tent—something white and spotless waited behind a cracked cathedral arch where blue steam curled straight over old mossy stone.
 
 ---
 
@@ -689,99 +900,179 @@ Step softly when the cave forgets how to be uneven.
 
 ## Chapter 09 — The Split-Bulkhead Descent
 
-Gamer didn’t even need **G-C**. Two Resonance Keys already clinked heavy inside the pack.
+Gamer didn’t need the third seal. Both brass **Resonance Keys** already clinked warm inside their pack.
 
-Still—passing **Scribe Penn’s** canvas watch post (FC-7), where the quiet clerk muttered softly *“Masonry doesn’t hiss blue steam,”* Gamer couldn’t walk past the crack.
+Still—passing **Scribe Penn’s** canvas watch post along the outer basalt rim, where the thin clerk hunched beside a sputtering lamp with charcoal poised over linen, Gamer couldn’t walk past the crack.
 
-A towering rough-stone cathedral arch split jaggedly right down the middle—exposing **spotless brushed-titanium blast doors** stamped smooth with **three interlocking circles**, weeping faint electric-cyan coolant fog straight down across mossy steps!
+Penn didn’t look up. “Orin thinks those hinges are old masonry,” he murmured, voice dry as slate. “Masonry doesn’t hiss blue steam. And it doesn’t stop my lamp flickering every time the breeze turns.”
 
-No rough cavern air survived past the brass pressure terminal.
+“Anyone come back out of there?” Gamer asked.
 
-Inside stretched flat gleaming white tiles, zero dust, zero echoed dripping water—and **one floating construct stitched awkwardly out of rusted cathedral hinges and crisp white orbital shutters** orbiting a spinning tri-circle aperture:
+“Never saw anyone go in,” Penn replied, scratching one last straight line before setting the charcoal down on a flat stone. “Watch your heels. The floor doesn’t sound right.”
+
+A hundred paces deeper down the cracked gorge road waited the **Split-Bulkhead**—a rough-stone cathedral arch peeled open down its center as though something colossal had punched through a chapel wall from behind.
+
+Exposed in the fracture stood **spotless brushed-titanium blast doors** stamped with **three interlocking circles**, weeping slow plumes of cold electric-cyan coolant fog across mossy limestone steps.
+
+A brass-and-glass pressure terminal hummed beside the left jamb. Gamer tapped one gloved knuckle on its pane—the latch gave a polite *click*—and the massive white seam glided open without a scrape of grit.
+
+Gamer stepped across the threshold.
+
+And **every familiar sound in the Underworld died behind their heel.**
+
+For a full second Gamer froze, ears popping in the pressure drop. Behind them, wet cave rock held water drips, gorge wind, distant cricket ticks, and grit under leather. One stride inside, **none of it existed.**
+
+No cave drips. No echo off vault ribs. No coal-dust, stew smoke, or damp moss.
+
+Just cold air smelling of wiped glass and chilled metal—and flat gleaming white tiles where **even the slap of Gamer’s boot soles vanished, swallowed by the dustless floor.**
+
+Unsettled between their shoulder blades, Gamer tapped the iron ferrule of Bram’s pickaxe against the seam at their toe.
+
+*Tck.*
+
+No ring. No gravel bounce. No drifting echo skipping up toward stone. The sound died an inch off the floor, snuffed like a blotter pressed onto ink. Gamer glanced back at the open door; three paces out, grey limestone wept a bead of mineral water that vanished the instant it crossed the brass lip.
+
+“Oh biscuits,” P.I.P. whispered—barely stirring the air beside Gamer’s jaw, wings tucked tight as if embarrassed to hum. “I don’t like this room. Why is it quieter than a held breath?”
+
+“Too straight,” Gamer murmured, shifting their grip higher on Bram’s patched shaft.
+
+Ahead hung **no roaring beast, no rusty rail-engine, no mossy diving-bell.**
+
+Floating dead-center above the spotless tile glided **a sleek construct stitched from rusted cathedral hinges and crisp white orbital shutters**, orbiting a slowly rotating tri-circle aperture:
 
 **Archon-Patch “Index-Null.”**
 
 *Politely, relentlessly, the room attempts to correct an error named You.*
 
-“`ERROR: Subject off-schedule. Returning to Layer 1.`”
+It angled its white front shutter downward—measuring Gamer from mud-caked boot heel to cracked visor leather with unhurried precision—and spoke in a flat voice stripped of malice:
+
+**`ERROR: Subject off-schedule. Returning to Layer 1.`**
 
 *…Did it just try to fold me away?*
 
-“I hate clean machines!” P.I.P. hissed frantically behind Gamer’s ear. “Aim straight for the shutter seam when those square boxes blink!”
+“I hate clean machines!” P.I.P. hissed behind Gamer’s ear, amber beam tightening on the tiles. “Aim for the shutter seam when those square boxes blink!”
 
 No wild animal lunges. No whistling ore-carts.
 
-Crisp **white wireframe boxes** snapped neatly across the floor like ledger cells—closing flat with razor geometric precision that chipped Gamer’s boot heel twice until they rolled inside the narrow un-boxed hinge seam, driving **Bram’s** patched starter pickaxe straight through the whistling titanium latch!
+Index-Null shifted an orbital panel two inches left—and **crisp white wireframe filing boxes snapped across the floor.**
 
-On **Loop 1**, it didn’t even roar when it broke—just folded smoothly upright inside a thin whisper of vented steam, **printing one neat white thermal receipt** straight down onto the gleaming floor before shutting dark:
+Like ledger cells ruled in glass, four luminous squares slammed up into waist-high shimmering walls. Gamer kicked back just in time; one glowing edge shaved a neat sliver off their rubber boot tread without raising a spark.
+
+*Round one: containment.*
+
+Gamer bolted sideways across the silent floor, reading the next pattern lighting two paces ahead—a tidy checkerboard box trapping them three strides left of the chassis. Instead of bashing the wall, they waited until the outer corner blinked before closing, tucked low, and **dived through the narrow seam as the white glass snapped shut behind their calves.**
+
+The cell rang once with a polite, disappointed click—empty.
+
+Before Index-Null could rotate its tri-circle aperture to square the room again, Gamer came up from one knee and swung Bram’s pickaxe against its outer cathedral hinge.
+
+*CRACK.*
+
+Rust peeled onto dustless white tile—the first dirty speck in the chamber. Index-Null drifted back three feet without flinching, tilted its white shutter plate down at the smudge, and chimed as a **second wave of interlocking boxes folded out from the ceiling.**
+
+**`CORRECTION: Variance persists. Tightening margin.`**
+
+“Okay, definitely creepier than a roaring dragon,” Gamer muttered through grit teeth, ducking inside a shrinking corner corridor as white grids sliced left and right, folding the floor smaller with every heartbeat.
+
+One flat glowing wall brushed their bruised forearm—no heat, no splatter, just a numb pull as if light wanted to erase bruise, dust, and arm together. Gamer flinched free, braced both heels against the seam, and spotted it: the **single un-boxed hinge strip** blinking bare beneath the spinning tri-circle plate as the machine paused to realign its next square.
+
+Gamer didn’t think. They vaulted across the blinking lip, slid two inches on smooth tile, and **drove Bram’s patched iron bevel dead-center into the whistling titanium latch.**
+
+*HISS.*
+
+Cold cyan coolant sprayed bright across Gamer’s cheek.
+
+Index-Null didn’t roar when it broke. No embers. No falling rubble.
+
+It drifted upright in a whisper of vented steam, folded its shutters inward like a clerk tidying a desk at closing—and **printed one white thermal receipt** drifting down onto the gleaming floor before going dark:
 
 **`STATUS: DEFERRED`**
 
-Pressed razor-faint into the lower corner of the paper—almost invisible until tilted against the cyan glow—sat **a delicate watermark of twin round spectacles joined by a tiny straight bridge.**
+Pressed faint in the lower corner of the dry slip—invisible until tilted into lingering cyan glow—sat **a delicate watermark of twin round spectacles joined by a tiny straight bridge.**
 
-Gamer crouched slowly on cold tile to lift the dry paper slip.
+Gamer crouched on cold tile to lift the thin paper.
 
-Right beside their worn boot lay a **flat shallow puddle of pale cyan coolant.**
+Beside their shaved boot heel lay a **shallow puddle of pale cyan coolant.**
 
-Gamer stared straight down into the mirror-still surface.
+Gamer stared down into the mirror-still surface.
 
-**Reflected clean across the glowing blue glass floated two thin warm-gold circles—twin glowing lenses watching patiently downward.**
+**Reflected across the glowing blue glass floated two thin warm-gold circles—twin lenses watching downward.**
 
-Gamer whipped their head straight up toward the vaulted ceiling.
+Gamer whipped their head up toward the vaulted ceiling.
 
-*Empty white steel. Nobody standing there.*
+*Empty white steel. Nobody there.*
 
-When Gamer looked back down into the puddle, only their own soot-streaked face stared back beside a buzzing amber fairy-lantern.
+Only spotless dustless plates, humming too quiet to explain. When Gamer looked back down, only their own soot-streaked face stared back beside a trembling amber fairy-lantern.
 
-“Let’s go,” Gamer whispered softly, folding the `STATUS: DEFERRED` slip deep inside their pack beside *Saffron’s* chipped clay mug. “Right now.”
+“Let’s go,” Gamer whispered, folding the `STATUS: DEFERRED` slip deep inside their pack beside *Saffron’s* chipped clay mug and *Toby’s* strange brass shard. “Right now.”
 
-Out at FC-7, *Scribe Penn* silently took a hurried charcoal rubbing off the outer shutter seam—walking three leagues in dead silence back to *Old Man Orin’s* slate parlor without looking over his shoulder once.
+Walking back across the brass threshold felt like surfacing from water. Wet cave drips, gravel wind, and crunching dirt hit Gamer’s ears hard enough to drop their shoulders in dizzy relief.
+
+Out at the canvas watch post, **Scribe Penn** watched Gamer step out of the cyan mist without a word. His pale eyes dropped once to the frost of coolant on Gamer’s cheek, then past them to the gleaming white arch settling behind its seal.
+
+Penn stood, tore a hurried charcoal rubbing off the outer cathedral hinge where metal met stone—pressing hard enough that his trembling graphite snapped in half across the last line. He didn’t curse. Didn’t dust his cuff. He folded the coarse linen twice along its seam, tucked it inside his buttoned vest against his ribs, and laid one ink-stained hand on Gamer’s forearm in a tight, wordless warning.
+
+Neither spoke. Penn nodded once—sober, quiet—and turned back down the dusty canyon road, starting the three-league walk to *Old Man Orin’s* slate parlor without looking back.
 
 ---
 
 ## Chapter 10 — Lantern-Hour
 
-Indigo **Lantern-Hour** settled tenderly over **Geode-Hearth**.
+Indigo **Lantern-Hour** settled over **Geode-Hearth**.
 
-Down below the wooden overlook ledge, dozens of tiny warm paper globes swayed gently off the bridge cables—casting amber pools straight across mossy chimneys, *Bram’s* banked forge awning, and *The Amber Flagon’s* softly glowing oak window.
+Below the overlook ledge, dozens of paper globes swayed off the bridge cables—amber pools over mossy chimneys, *Bram’s* banked forge awning, and *The Amber Flagon’s* glowing oak window. Now and then the cooling iron at the smithy ticked once, a faint sigh swallowed by the hush of the river bridge and one drifting bar of lute music.
 
-Gamer sat with worn boots dangling over the quiet edge, feeling two heavy brass **Resonance Keys** and *Kaelen’s* flat **titanium flake** weigh silently inside the pack against their bruised spine. Tomorrow morning meant walking down into the **Bedrock Sanctum**—and if the rumors held straight, breaking straight past ***The Quilt*** itself.
+*D4 — A4 — F#4 — E4.*
 
-Gamer tilted their chin upward toward the dense drifting cloud strata hiding everything above stone.
+Gamer dangled worn boots over the edge, bruised shoulders slackening against the timber rail. Inside their pack rested the two brass **Resonance Keys**, rag-wrapped beside Saffron’s chipped clay mug and *Toby’s* strange brass shard.
 
-“Hey, P.I.P.?” Gamer asked softly into the cool dusk air.
+Between scraped thumbs, Gamer turned *Kaelen’s* flat **titanium flake** over and over.
 
-“Yeah, pal?” P.I.P. floated gently closer, warm brass lantern light wrapping soft across Gamer’s cheek.
+No matter how long it sat in their palm, the scrap never took body heat the way iron did. One face held brushed machining lines too fine for sandstone. Whenever a swaying lantern swung past, the metal flashed bright white instead of honey-gold—like it remembered a colder light nobody down here had seen.
+
+Beside their knee, a golden Lantern-Moth spiraled around the rail post, dusting flecks across Gamer’s boot toe before drifting into river mist. Lower still, lanterns winked out along the quarry trail as crews unharnessed pack-lizards for the night. Bridge planks groaned under a late guard’s boots, then went still.
+
+Tomorrow meant the **Bedrock Sanctum**—and if rumors held, breaking past ***The Quilt*** itself. Gamer tapped the cloth-wrapped **Resonance Keys** through the canvas; twin brass ridges gave a dull clink, heavy with bruises from quarry rails and the flooded weir.
+
+Down on the cobbles, *Saffron* stepped outside her oak door to hang a tea cloth over the rail, squinted up at the dark arch, and slipped back in from the draft. Even up here, Gamer smelled woodsmoke, mint, and cooling bread.
+
+*Funny how fast dirt starts feeling like a room you don’t want to leave.*
+
+Gamer tucked Kaelen’s cold flake into the front pouch and tilted their chin toward the cloud strata hiding everything above stone.
+
+“Hey, P.I.P.?” Gamer asked into the cool dusk.
+
+“Yeah, pal?” P.I.P. drifted closer, warm lantern light touching Gamer’s cheek.
 
 “If the ceiling breaks… do we ever get to come back here?”
 
-For once, P.I.P. didn’t bounce. Didn’t crack a terrible pun. It hovered low beside Gamer’s sleeve—unusually soft, unexpectedly tender.
+For once, P.I.P. didn’t bounce. Didn’t crack a pun. It hovered low by Gamer’s sleeve, amber light rippling across the chipped rim of its glass cage.
 
 “The stone stays,” P.I.P. whispered. “The people… they carry the echo of you, even when they forget your name. Honestly, keeping that part safe is the whole reason I’m not supposed to—”
 
-**P.I.P. froze dead mid-sentence.**
+**P.I.P. froze mid-sentence.**
 
-For **one razor-sharp frame**—no longer than the blink of a cold eye—the flickering brass fairy-lantern vanished completely, replaced by **razor-clean cyan-and-gold wireframe lines** hanging impossibly still in indigo air.
+For **one razor-sharp frame**—no longer than a blink—the flickering brass fairy-lantern vanished, replaced by **cyan-and-gold wireframe lines** hanging stark in indigo air.
 
-**One faint, polite *glass chime* rang cleanly beside Gamer’s left ear.**
+**One faint, polite *glass chime* rang beside Gamer’s left ear.**
 
 Then—*blink.*
 
-Warm flickering amber popped violently back! P.I.P.’s tiny brass wings flailed frantically two inches off balance, forcing a shrill, shaky giggle straight out of nowhere:
+Warm amber popped back. P.I.P.’s brass wings flailed off balance, forcing a shrill giggle out of nowhere:
 
 “—er, *supposed to spoil*, I mean! Oh biscuits, totally normal fairy-lantern hiccup! Bad humidity! …Heh, maybe we just got a little *mist-taken*, huh? Go get some sleep, pal. Big day tomorrow.”
 
-Silence stretched quiet and fragile along the overlook rail.
+Silence stretched fragile along the rail.
 
-No chime lingered. Only drifting lanterns swaying silent down the gorge.
+No chime lingered. Only paper lanterns swaying over the gorge, and the familiar tick of *Bram’s* cooling hearth iron below.
 
-Gamer stared straight at the frantic hovering light—watching the tiny brass cage tremble slightly trying hard to look cheerful—and reached gently up to tap two warm knuckles once lightly beside its little glass dome without pushing it to confess.
+Gamer stared at the frantic hovering light—watching its brass cage tremble as it tried to look cheerful—and reached up to tap two knuckles beside its glass dome without pushing it to confess.
 
 *…That wasn’t humidity.*
 
-“Goodnight, P.I.P.,” Gamer said quietly.
+“Goodnight, P.I.P.,” Gamer said.
 
-“‘Night, Gamer,” P.I.P. murmured softer, dimming its lantern carefully down into soft warm nightlight—hovering close, stubbornly refusing to drift away until Gamer’s eyes closed.
+“’Night, Gamer,” P.I.P. murmured, dimming its lantern into warm nightlight—hovering close, refusing to drift off until Gamer’s eyes closed.
 
 ---
 
@@ -789,55 +1080,137 @@ Gamer stared straight at the frantic hovering light—watching the tiny brass ca
 
 ### I. The *Bedrock Sanctum*
 
-Deep underneath the stone roots of **Geode-Hearth**, both **Resonance Keys** clicked cleanly together into the iron seam—rolling the **Bedrock Sanctum** gates wide open onto heat, sulfur dust, and a colossal rising roar.
+Deep underneath the stone roots of **Geode-Hearth**, the morning air thinned out into sulfur heat and humming brass.
 
-Halfway across the cavern floor, **Vex** swung overhead on a tight grapple line—crimson scarf blazing bright against rising embers—racing dead-hard toward the pulsing golden core hovering dead-center between two basalt pillars!
+Both **Resonance Keys** rode hot inside Gamer’s palm as the narrow stair dropped past the town’s oldest retaining arches—massive curved stone ribs stained black with centuries of furnace soot. Each step downward drank another degree of lantern cool. No moss grew this low. No *Lantern-Moths* drifted past the iron rungs. Even the distant trickle of town cistern pipes stopped three landings up, replaced by one steady low thrumming sound vibrating straight up through Gamer’s worn boot soles like the floor itself had a slow, heavy heartbeat.
+
+Ahead, crouched easy on a jutting basalt bracket ten feet above the sealed threshold gate, waited **Vex**.
+
+Their crimson scarf was tied tight across their lower face against swirling sulfur grit. One scuffed boot swung lazily over open air; twin cyan crystal daggers already rested drawn across their knees, humming faint cold blue light against scorched basalt.
+
+“Thought you overslept, mole-rat,” Vex called down, dropping effortlessly across the iron rail—once again making almost no sound on wet stone—and landing three paces ahead of Gamer’s boots. “Heard the third seal cracked out past Penn’s tent too. You trying to leave me nothing to break?”
+
+“Just making sure the ceiling stays honest,” Gamer said dryly, stepping past Vex to brush warm soot away from the twin glowing recesses sunk deep into the monumental iron door. Up close, the interlocking brass rings carved along the jamb looked eerily smooth—too sharp, too un-weathered to belong beside rough cavern iron.
+
+Vex stepped closer half a pace—banter cooling just a fraction as low deep vibrations shook fine grey dust off their shoulder pads and down the back of Gamer’s neck.
+
+“Hotter than *Shaft 3* down here,” Vex murmured, eye flicking briefly toward the sealed seam where orange light pulsed thin along the bottom threshold. “I dropped a flare down the air vent twenty minutes ago. Never heard it hit bottom.”
+
+Gamer glanced back sideways. “You’re still standing right in front of the door.”
+
+“Doesn’t mean I want to lose a race to a guy in a patched vest,” Vex countered, though the tight corner of their jaw didn’t quite relax into their usual grin. “Whatever sits behind that plate isn’t some quarry bug wearing a hat. Don’t freeze when it comes out of the floor.”
+
+“Wasn’t planning on it,” Gamer replied, fitting both brass keys smoothly into the carved slots. “Try not to run off without looking where you land.”
+
+Vex scoffed softly—barely a smirk, closer to nervous adrenaline—and hooked a blackened grapple line cleanly back over their forearm. “Me? Please. Watch how it’s done.”
+
+Gamer turned both keys together.
+
+*CLANG-THOOM.*
+
+Ancient iron ground wide open—rolling back onto blistering heat, drifting amber ash, and a subterranean cathedral wide enough to swallow half of *Geode-Hearth*. Dead-center between two basalt pillars hovered the **Earth-Core**, pulsing rich furnace-gold above cracked black bedrock.
+
+Halfway across the glowing chasm floor, **Vex didn’t wait.** They fired the grapple high into the vaulted basalt rib, swinging hard and fast straight across rising sulfur vents—crimson scarf blazing bright against the amber air—racing dead-hard toward the Core!
 
 “Mine, mole-rat!” Vex called fiercely—
 
 *ROOOOOOAR!*
 
-The cavern floor exploded straight upward!
+The cavern floor exploded straight upward.
 
-A colossal segmented **Core-Wyrm**—armored basalt plates humming amber-gold around **Sun-Ore** fissures, **already fractured down its outer shell because Gamer had broken all three outer seals**—tore straight up across Vex’s grapple line!
+Towering thirty feet above the swirling lava dust erupted a colossal segmented **Core-Wyrm**—molten basalt plating riveted around glowing amber **Sun-Ore** fissures, jaws ringed in spinning teeth of crushed quartz. Yet across its chest and upper flank, **wide hairline cracks bled bright golden light right along the armor seams—already fractured down its outer shell because Gamer had broken all three outer seals.**
 
 *No world lets its children break the ceiling without first testing the iron in their hands.*
 
-Vex twisted brilliantly mid-air, bringing **twin cyan crystal daggers** screaming down straight onto the Wyrm’s basalt rib—
+“Oh biscuits—okay, *definitely* not a quarry bug!” P.I.P. yelped, dropping instantly low behind Gamer’s visor ear as boiling gravel rained down across the stone threshold.
+
+Mid-arc, Vex didn’t flinch. They twisted brilliantly in mid-air, boots tucked high behind their crimson scarf, driving **both twin cyan crystal daggers** screaming straight downward onto the Wyrm’s glowing basalt rib—
 
 *SHATTER.*
 
-Both bright blades burst clean into useless dust against glowing armor! Shock slammed Vex sideways hard across a stone outcrop—shoulder hitting brutal rock, breath tearing raw out of their throat as the Wyrm coiled wide to strike again!
+The impact rang flat and sickening across the whole chamber. Both bright blades burst cleanly into useless drifting blue dust against the armored curve—leaving nothing inside Vex’s bruised fists except two empty hilt-stubs humming dying sparks! The recoil slammed Vex sideways hard across a jutting stone outcrop; their right shoulder cracked brutal black rock, breath tearing raw and hollow out of their throat as they slid ten gritty feet down toward the smoking fissure edge while the Wyrm coiled wide to strike again.
 
-“No—wait, my edge didn’t even scratch it!” Vex yelled hoarse, gripping their bruised shoulder while locking stunned eyes straight onto Gamer. “Hey! Rookie—don’t get buried down here with me! **Take the Core!** Hit it hard enough to make this whole ceiling remember us!”
+Half a beat of dead shock crossed Vex’s soot-smeared face. Those blades had cut clean through quarry slate, tunnel locks, and *Spore-Mire* stalks without ever chipping once.
+
+“No—wait, my edge didn’t even scratch it!” Vex yelled hoarse, clutching their bruised right shoulder with one gloved fist while locking stunned, wide eyes straight onto Gamer across the roaring amber smoke. “Hey! Rookie—don’t get buried down here with me! **Take the Core!** Hit it hard enough to make this whole ceiling remember us!”
 
 Gamer didn’t hesitate.
 
-They stepped squarely **between Vex and the charging beast**, yanking *Kaelen’s* riveted **Cinder-Shelf titanium nosecone** upright straight over their bruised chest!
+Hot ash seared their visor rim as they sprinted dead straight across buckling basalt **between Vex and the charging jaws**, feeling heat scorch straight through their jacket sleeves as a whipping ember tail shattered solid stone three feet left of their boot heel. Gravel rained sharp off their shoulders. Sliding forward on bruised knees right beneath the towering furnace shadow, Gamer yanked *Kaelen’s* riveted **Cinder-Shelf titanium nosecone** upright straight over their bruised chest!
 
-**P.I.P.** didn’t stammer once. It shot forward straight into Gamer’s glowing plate—flaring blinding honey-gold across the entire chamber!
+The Wyrm reared high, mandibles glowing furnace-white.
+
+Beside Gamer’s ear, **P.I.P.** trembled violently for half a terrified heartbeat—little brass wings flapping frantic against the blinding heat wave—then **stopped shaking dead.**
+
+No pun. No giggle. Pure blazing warmth.
 
 *Earth-Core’s hot… like grabbing a furnace by the ribs.*
 
-“**Earth-Core sync complete!**” P.I.P. sang steady and fearless. “You’re doing rock-solid, pal—**initiating Vehicle Form! Hold onto your hair!**”
+“**I’m scared too, pal—let’s hit it anyway!**” P.I.P. cried fierce and bright, shooting straight forward out of Gamer’s peripheral sight directly into the glowing titanium chest plate!
 
-Gamer threw back both shoulders, clenched both scarred fists—and **gleaming armor plates folded inward straight around their boots, chest, forearms, and brow.**
+Blinding honey-gold light flooded every crack of the Sanctum!
 
-Heavy riveted treads locked straight out of their soles. Twin exhaust stacks hissed white steam behind their shoulders. A colossal spinning **Sun-Ore Drill** slammed forward over both locked gauntlets!
+“**Earth-Core sync complete!**” P.I.P. sang steady and fearless inside Gamer’s ears. “You’re doing rock-solid, pal—**initiating Vehicle Form! Hold onto your hair!**”
+
+Gamer threw back both shoulders, clenched both scarred fists—and **gleaming heavy armor plates folded inward straight around their boots, chest, forearms, and brow.**
+
+Hydraulic clamps snapped loud around their wrists. Heavy riveted steel treads slammed solid downward out of their soles, cracking the hot basalt cleanly beneath them. Twin exhaust stacks erupted behind their shoulder blades, hissing scalding white steam straight against the cavern roar. Inside the cramped dark cab glass, thick furnace heat rushed hot across Gamer’s cheekbones—grease, hot copper, raw ozone—and every heavy lever, throttle pedal, and bone-deep engine tremor ran *directly* down their own spine and bruised ribs!
+
+A colossal spinning **Sun-Ore Drill** slammed forward over both locked gauntlets, screaming awake with a deep iron whine that shook loose teeth of ash straight down from the vaulted roof.
 
 **Gamer *was* the Drill-Tank.**
 
-Treads chewed stone sparks as Gamer roared straight ahead—ramming head-first through the fractured amber armor seam, batting falling boulders cleanly aside with reinforced titanium plating, tearing **segment after segment** clean off the roaring Wyrm until one blinding final vertical drill-burst **shattered the Core-Wyrm wide open!**
+“*Whoa*—” Gamer breathed inside the ringing cab, feeling raw diesel-bright weight hum steadily down through both knees. Even breathing moved the faint amber needle painted beside their chin.
 
-Golden embers drifted quiet across the dark floor.
+“Left flank! Aim straight for the cracked amber seam!” P.I.P.’s voice crackled warm and fierce across the tiny glass readout humming beside Gamer’s brow. “All three seals weakened those plates—punch right through before it dives!”
 
-Left humming gently right at center stone hovered the **Earth-Core**.
+Gamer slammed both drive levers hard forward.
 
-Back against the battered outcrop ledge, **Vex** dragged themselves slowly upright onto bruised boots—shaking dust cleanly out of messy hair, forcing one battered, **genuinely proud half-grin.**
+Heavy steel treads chewed bright orange sparks off dark basalt, roaring straight ahead across crumbling slabs as **the first pass** crashed headlong into the beast! Falling boulders hammered loud like sledgehammers against the reinforced roof plating—deafening inside the steel shell, rattling Gamer’s jaw shut until their teeth clicked—while hot gravel bounced blinding white across the thick armored glass.
 
-“Okay. Fine,” Vex called dryly across the fading turbine roar. “You earned the first lap. Don’t get comfortable—**I’m finding my own way up!**”
+The Wyrm whipped a broad segmented flank straight across their path. Gamer didn’t slow—didn’t flinch—leaning their whole shoulder straight into the right drive pedal while **the spinning Sun-Ore Drill slammed square through the Wyrm’s fractured amber seam!**
 
-Gamer cracked the heavy visor turret briefly upward—giving one sharp, breathless two-finger salute straight back to the crimson scarf disappearing sideways toward the outer ledges—before climbing out for **one last quiet hour** inside the city below *The Quilt*.
+*SCREEEEEE-CRUNCH!*
+
+Molten rock sprayed fierce yellow across the thick viewport, dripping slow like liquid wax before sliding away. One entire armored ring sheared clean off its brass rivets, tumbling roaring sideways into the deep fissure below! The Core-Wyrm shrieked high and furious—an ear-splitting rasp of stone tearing stone—whipping backward across the Sanctum floor to drag down a howling curtain of falling ceiling rock.
+
+A heavy basalt slab crashed squarely across the right exhaust stack. Pressure alarms blinked sudden red inside the cramped cab glass!
+
+“Right stack’s pinched—heat climbing!” P.I.P. warned sharp, tiny light flaring bright amber beside the dials. “Drop left and vent before the cab cooks us!”
+
+Gamer jammed hard on the left tread brake—pivoting sideways on screeching steel tracks as scorching friction smoke and hot oil flooded cleanly through the cab air vent—and punched the twin rear boosters directly through a falling stone arch! Iron ribs groaned under brutal pressure. Sweat poured blind straight past Gamer’s eyebrows into their stinging eyes; their palms slipped once on wet brass grip levers before locking white-knuckle tight again.
+
+Overhead, the cavernous Sanctum groaned. Dust rained thick as snow across the glowing lava floor. Halfway across the ledge, **Vex** ducked flat beneath a falling boulder, waving one frantic arm straight upward toward the coiled beast—*not retreating, refusing to look away.*
+
+The Core-Wyrm reared vertical thirty feet straight up into sulfur smoke, every cracked golden ring glowing furnace-bright. Its massive jaws hinged impossibly wide—heat pouring fierce enough to peel blisters off dark steel—exposing **the blinding molten throat-core burning dead-center behind spinning quartz teeth.**
+
+“Second seam—wide open!” P.I.P. shouted fierce. “Now, pal! Don’t give it room to close!”
+
+Gamer locked both braced forearms straight forward, felt every trembling tendon from boot-heel to cracked collarbone merge cleanly into the screaming titanium nosecone, and **fired the drill wide open straight through the roaring gap!**
+
+Fire engulfed the cab glass. Weight crushed flat across Gamer’s ribs as treads dug trench-deep grooves through solid bedrock—chattering violently, screaming high enough to shake tears loose—pushing inch by agonizing inch through blinding fractured stone! One molten rib slammed hard down across the roof turret, crushing the upper frame half an inch inward—
+
+*Crack.*
+
+And then—**nothing held.**
+
+One blinding final vertical drill-burst blew clean straight out through the Wyrm’s glowing spine!
+
+Light shattered the dark like thick amber glass turning suddenly to gold.
+
+The colossal armored segments split cleanly outward into silent drifting embers—cascading gently across hot cooling stone like dying festival lanterns tumbling slow down into fog before dimming completely away.
+
+Heat subsided slow. Steam vented loud and tired off the cooling exhaust stacks behind Gamer’s knees.
+
+Left humming gently right at center stone hovered the **Earth-Core**—warm, bright, palm-steady.
+
+Back against the battered outcrop ledge, **Vex** dragged themselves slowly upright onto bruised boots—shaking thick stone soot cleanly out of messy hair, staring wide-eyed at the smoking **Drill-Tank** before forcing one battered, **genuinely proud half-grin.**
+
+“Okay. Fine,” Vex called dryly across the fading turbine roar, rubbing their bruised shoulder lightly with dusty fingers. “You earned the first lap. Don’t get comfortable—**I’m finding my own way up!**”
+
+Gamer cracked the heavy visor turret briefly upward—cool sulfur-scented air rushing gratefully over their sweat-soaked brow—and gave one sharp, breathless two-finger salute straight back to the crimson scarf disappearing sideways toward the outer ledges.
+
+Then they powered down the humming treads, peeled the heavy armor plates quietly back into their belt rig, pocketed the glowing **Earth-Core**, and climbed up the winding stair for **one last quiet hour** inside the city below *The Quilt*.
 
 ---
 
@@ -845,35 +1218,95 @@ Gamer cracked the heavy visor turret briefly upward—giving one sharp, breathle
 
 Word ran faster than caravan wagons down every cobblestone lane of **Geode-Hearth**: *the ceiling was about to open.*
 
-Gamer walked slow past warm lantern smoke, keeping the pack light, stopping long enough to remember every face before stepping upward:
+Doors stood half-ajar along the terraced bridge walls. Lantern smoke drifted sweet and slow through cool golden hush. Gamer walked unhurried down the winding stone street, keeping their pack light, stopping long enough to look every face clean in the eyes before stepping upward.
 
-* **Bram** stood silent at his cooling anvil, wiping soot dry off one thick forearm after setting down the strange **Mk. I brass cube shard** from *Glass-Weir* he’d barely dared touch with tongs. *“Took me half a lifetime to get that pickaxe balanced. Don’t bend it on whatever lives upstairs.”*
-* **Saffron** slid one **folded wax-paper Geode-Honey Bun wrap** snug across Gamer’s palm—clicking it gently against the outer edge of the **chipped clay mug** tucked safe in their sling. *“One extra bun wrapped tight. If the sky tastes weird, eat it first.”*
-* **Maren** leaned off the bridge rail by her chipped brass bell. *“Whole town feels like the night before a long trip. Don’t forget our bridge, Seed-Walker.”*
-* **Toby Reed** walked all the way up from *Glass-Weir* humming **D4–A4–F#4–E4** softly under his breath, pressing one **dry brass button** warmly straight into Gamer’s glove. *“Tell the silver rock up there I said hi.”*
-* **Old Man Orin** stood quiet beside the still **dead-cold *Tri-Circle Door***—not glowing yet, just humming faint stone silence behind his pale knuckles—and smiled straight upward at the cloud quilt overhead. *“Go see if the stars have straight seams, too.”*
+Outside his banking smithy, **Bram the Geode-Smith** stood silent beside the cooling anvil, wiping grey soot dry off one thick forearm onto his scorched leather apron. Resting neatly on the flat timber workbench beside his tongs sat the strange **Mk. I brass cube shard** Gamer had brought back up from *Glass-Weir*—turned neatly corner-forward where Bram had barely dared touch it with bare skin.
+
+“Took me half a lifetime to get that pickaxe balanced,” Bram grunted low, picking up the scarred iron tool once more with calloused hands just to test its crooked notch cleanly against the edge of the bench before handing it silently back. “Half the apprentices I trained swore the heel sat too heavy on the pull-stroke. Told ’em wait till they hit honest basalt.”
+
+“It’s saved me more times than my helmet,” Gamer smiled softly, closing their fingers around the dark sweat-polished handle.
+
+Bram glanced sharply down at the un-riveted brass cube shard sitting untouched between them. “Never seen smithing without a hammer-mark before. No seam. No solder bead. Gives me a headache just squinting at it.” He sighed through his nose, wiping a stubborn black smudge cleanly off Gamer’s sleeve cuff without asking—hands clumsy and gentle all at once. “Take the cube. Take the oilskin wrap too. And listen, kid—if the roof breaks loud, don’t stand under the arch.”
+
+“Thank you, Bram.”
+
+“Bah. Cave-fever,” Bram muttered, turning swiftly back toward his cooling embers before his gruff mouth could soften another inch. “Get moving. Whole street’s staring.”
+
+Ten paces down the winding lane, warm woodsmoke and toasted cinnamon drifted cleanly through the oak doorway of **The Amber Flagon**.
+
+**Saffron** stood right across the threshold with pale flour dusting her rolled cuffs and a damp tea towel slung neatly over her shoulder, holding out one neat **folded wax-paper Geode-Honey Bun wrap** tied twice with thin hemp string. She reached out and clicked it gently against the outer edge of the **chipped clay mug** tucked safe inside Gamer’s sling—the pale dried cyan resin ring still hiding quiet inside its hairline crack.
+
+“One extra bun wrapped tight,” Saffron said fast, though her bright smile sat a shade softer around the corners than usual. “Don’t let that sour-faced smith tell you iron fills a stomach. If the sky tastes weird, eat it first. And don’t let that little lantern talk you out of sitting down to eat warm meals, either.”
+
+Gamer wrapped careful fingers around the warm paper packet, feeling sweet heat still pushing gently through the creased fold. “I still owe you a tab for the mug.”
+
+“Then you’d better come back down and pay it,” Saffron shot back smoothly—leaning forward briskly to tuck Gamer’s twisted collar flat before backing one quick step inside the glowing oak doorway where lantern-light brushed golden over the counter rack behind her. “Watch your boots, new boot. You only get one pair that fits right out the tunnel.”
+
+Up on the high stone crossing arch above the cooling river mist, **Maren Silt-Weaver** leaned easy against the iron rail beside young *Jorik*, letting the woven cord hang slack beneath her chipped brass crossing-bell. Down along the flagstones, her stubborn pack-lizard let out one low grumpy grunt toward Gamer’s dust-streaked pack and swung its broad grey snout slowly away.
+
+“Whole town feels like the night before a long trip,” Maren remarked dryly, squinting out across the shimmering lantern-dotted basin stretching twenty-four kilometers into amber haze. “Caravans are lined up three deep down at *Silt-Cross* just waiting to see if the milk-cloud cracks. Half the drovers brought extra lanterns just to sit on the ridge.”
+
+“Scared?” Gamer asked quietly.
+
+Maren barked a soft laugh and reached out to tap her chipped crossing-bell once—*CLANG-clink.* The small ringing note dropped cleanly out across the wet stone gorge. “Been staring at that ceiling since before I could read a ledger, kid. If there’s more road on the other side, somebody ought to go mark the mile-posts. Just… don’t forget our bridge, Seed-Walker.”
+
+Gamer rested one palm lightly against the warm bronze rail beside the survey rivet, feeling the old groove cut smooth by thousands of steady hands. “Won’t.”
+
+Waiting halfway down the mossy stone steps by the basin lantern stood **Toby Reed**, soaked halfway up his calves from walking all the way up from *Glass-Weir* in his patched yellow raincoat. He rocked once gently back onto his heels, humming *D4 — A4 — F#4 — E4* softly under his breath into the quiet dusk—the exact quiet four-note shape that hung faintly over the black water every night.
+
+“Pip-Junior tried to follow me up the wagon road,” Toby grinned shyly, wiping wet moss off his sleeve before holding out one small worn fist. “Had to bribe her with three cave-trout to stay by the raft. She wasn’t happy about it.”
+
+He opened his hand and pressed **one dry brass button** warmly straight into Gamer’s glove—smooth along the rim, faintly dented along the back shank from years of damp river pockets.
+
+“Kept that off my old raincoat,” Toby said brightly, smiling straight up toward the glowing cloud strata hanging miles overhead. “Orin says there’s a big silver rock past the dirt. Tell it I said hi, okay?”
+
+Gamer closed their fingers carefully around the cool dry brass, feeling the tiny dent press sharp against their palm before tucking it snug into their front pouch right beside Saffron’s folded honey-bun wrap. “I promise.”
+
+Last waited **Orin’s Slate Parlor**.
+
+Inside the hushed circular limestone chamber, brass pendulums ticked slow through chalk-dusted air smelling faintly of old paper and cooling wax. **Old Man Orin** stood quiet beside the still **dead-cold Tri-Circle Door**—not glowing yet, just resting pale knotted knuckles lightly against the razor-clean interlocking circles carved deep into the grey wall.
+
+“You hear it?” Orin asked gently, never turning his face away from the flat stone.
+
+Gamer stopped beside him, listening hard through the parlor silence. Only faint muffled town footsteps outside and the soft steady tick of the wall clock. Not a single hum behind the door. “Just stone.”
+
+Orin’s crooked mouth lifted softly. “Today, yes. Keep walking straight anyway.” He tipped his pale chin upward toward *The Quilt* overhead, indigo vest catching thin warm lamp glow. “Penn came back down the ridge two hours ago with grey dust on his sleeve and wouldn’t sit near the hearth. Whatever waits up past the milk-cloud, child—go see if the stars have straight seams, too. And when you hear a silence that sounds cleaner than rock, remember which side breathes.”
+
+Gamer bowed their head once silently to the blind cartographer, lingered one brief heartbeat beside the dead-cold rings etched deep into rock, and turned back down the long quiet stair toward the heat waiting below.
 
 ---
 
 ### III. Breaking the Roof
 
-Back inside the **Bedrock Sanctum**, Gamer stood alone beneath solid overhead stone, strapped **Bram’s** pickaxe tight beside **Saffron’s** chipped mug, **folded honey-bun wrap**, and **Toby’s dry brass button**—and folded back cleanly inside the humming **Drill-Tank**.
+Back inside the **Bedrock Sanctum**, quiet smoke curled lazy off scarred cooling stone.
 
-“Full throttle?” Gamer asked softly.
+Gamer stood alone beneath solid overhead rock, checking every strap tight across their chest one final time—**Bram’s chipped starter pickaxe** wedged secure behind their shoulder, **Saffron’s chipped clay mug** cushioned neat inside canvas, the **folded honey-bun wrap**, **Toby’s dry brass button**, and *Bram’s* strange **Mk. I brass cube shard** tucked close inside the pack.
 
-“Full throttle!” P.I.P. beamed—voice warm and glowing bright inside the cabin glass. “Oh gosh, I can’t believe we pulled that off—next stop, whatever’s on the other side of the dirt!”
+Then they breathed deep and folded straight back inside the humming **Drill-Tank**.
 
-Gamer aimed the spinning **Sun-Ore Drill** straight vertical at solid cavern bedrock—**and slammed the boosters wide open.**
+Heat wrapped instant around their shoulders. Heavy treads groaned awake across fractured basalt.
 
-Fire tore down beneath heavy treads. Stone roared deafeningly into dust, sparks, and crushing pressure as they bored straight upward past buried rock—**expecting dirt and stars—**
+“Full throttle?” Gamer asked softly into the dim green-and-gold glow of the cab glass.
 
-*Higher.*
+“Full throttle!” P.I.P. beamed—voice warm and glowing bright beside Gamer’s cheek. “Oh gosh, I can’t believe we pulled that off—next stop, whatever’s on the other side of the dirt!”
 
-Rushing wind shrieked faintly through thick dark concrete—**joined suddenly by the unmistakable wail of distant city sirens!**
+Gamer gripped both levers, tilted the massive spinning **Sun-Ore Drill** **straight vertical at solid cavern bedrock**—and **slammed the boosters wide open.**
 
-Gamer closed both eyes against blinding glare—
+Fire tore down beneath locked treads.
 
-**And blasted straight upward through cracked asphalt into dazzling, real blue sky.**
+The Sanctum vanished inside roaring amber dust, showering white sparks, and crushing downward pressure as Gamer bored cleanly upward through dense ancient stone. Old black basalt shrieked off the spinning flutes first—dense, stubborn, shaking Gamer’s clenched teeth inside the cramped cab glass—then softer wet limestone smelling faintly of mineral springs and moss roots. Higher still, cool wet clay swallowed the viewport before something **unnaturally flat and straight** screeched hard against the tip of the titanium drill!
+
+Rebar. Twisted iron wire. Buried conduits pulsing a faint, alien electric hum straight through the hull!
+
+“Wait—that’s not dirt—!” P.I.P. gasped bright beside Gamer’s jaw. “Why is there *poured rock* up here?!”
+
+Crushing weight suddenly lurched thin and hollow overhead.
+
+Rushing wind shrieked faintly through thick dark concrete—**joined suddenly by the unmistakable, jarring wail of distant city sirens!**
+
+Gamer gripped the shaking brass handles, slammed both eyes shut against blinding overhead glare—
+
+**And blasted straight upward through cracked painted asphalt into dazzling, real blue sky.**
 
 ---
 
@@ -893,478 +1326,780 @@ They blink hard at the blue as if blue were not also painted—and step anyway i
 
 ## Chapter 12 — Crosswalk Breach
 
-Yellow traffic lights buzzed dead quiet over a paved six-lane crosswalk.
+Yellow traffic lights buzzed over a six-lane crosswalk.
 
-Then the center line **swelled, cracked, and blew skyward** in a smoking fountain of dark asphalt, gravel, and golden sparks!
+Cars idled three deep behind white paint—exhaust shimmering in midday haze, turn signals ticking inside closed windows. A commuter in brown loafers shifted his paper coffee cup from left hand to right, waiting for the green walk sign.
 
-Gamer’s **Drill-Tank** roared straight up out of the earth—skidding three ragged tire-lengths across painted white stripes before slamming to a hissing stop **four inches shy of a frozen office worker’s paper coffee cup.**
+Then the center line **swelled, groaned, and blew skyward** in a fountain of black asphalt, concrete dust, gravel, and golden sparks.
 
-Steam vented sharp. With a clean cascade of clicking plates, **the armored drill hull folded back into Gamer’s backpack and worn boots.** Gamer dropped onto two shaking heels, coughing cavern dust straight into blinding glare—**and squinted straight up into real, open blue sky for the first time.**
+A horn blared. Brakes shrieked across wet macadam.
 
-No milky-gold cloud quilt. No rock ceiling anywhere overhead.
+Gamer’s **Drill-Tank** burst vertical out of torn earth—**Sun-Ore Drill** whining down, steam ripping from both stacks—skidded three jagged tread-lengths sideways across white paint, and slammed dead **four inches shy of the office worker’s coffee cup.**
 
-Just glass towers piercing bright haze, **neon skyscrapers leaning shoulder-to-shoulder against floating medieval wizard keeps**, elevated monorails threading cleanly through glowing crystal arches, and an impossibly huge crimson dragon roaring silently off a curved downtown billboard!
+Hot brown liquid sloshed over his cuffs. Nobody breathed.
+
+Steam vented through cooling brass louvers. Hinges clicked, plates folded, and **the armored drill hull collapsed back into Gamer’s pack and boots.** Heavy steel lifted off their ribs. Cool alien wind hit sweat-soaked wool.
+
+Gamer dropped onto shaking heels, braced soot-streaked palms on warm tar, and coughed cavern ash into blinding daylight.
+
+Then they tilted their chin up.
+
+**Real, open blue sky—for the very first time.**
+
+No milky-gold cloud quilt overhead. No stone ribs. No lantern smoke trapped beneath damp rock.
+
+Just deep, dizzying blue stretching until their neck ached, edged in clouds that drifted without waiting for a furnace draft. Glass skyscrapers stabbed into sunlit haze, **leaning shoulder-to-shoulder against floating medieval wizard keeps** draped in banners. Monorails glided between crystal arches. Above a pulsing intersection, a crimson dragon roared off a curved billboard, eyes blinking cyan over scrolling holographic text.
 
 *Oh.*
 
-A sharp digital *pop* snapped cleanly off Gamer’s chest strap—and **P.I.P.** burst out shaking wildly in mid-air. Its cute brass fairy-lantern disguise rippled, fractured into glowing blue squares, **and vanished completely**—leaving a sleek, humming **blue holographic HUD drone** with a flat glass visor spinning delightedly in clean noon breeze!
+The air didn’t taste of sulfur, slate, or stew pots. It smelled of roasted coffee, burnt rubber, warm pavement, and open space Gamer had no word for yet. Vertigo rolled behind their eyes; the solid road tilted beneath scuffed soles.
 
-“Well gosh—a *real sky*!” P.I.P. sang happily, stretching two crisp emitter fins wide like arms. “Do you have *any* idea how itchy that fairy disguise was? Welcome to **New Babel**, pal—centuries of history and fiction mashed straight into one skyline! Aw geez, try not to stare at the billboard dragon. He’s working very hard!”
+“No ceiling,” Gamer whispered, hoarse, staggering back a step. Their knees forgot how to stand in a room without walls.
 
-“No ceiling,” Gamer breathed—dizzy vertigo rolling slow behind their eyes until sirens wailed past two blocks north, snapping them back to wet asphalt smell, exhaust heat, and coffee soaking dark around the bewildered commuter’s loafers.
+A sharp digital *pop* snapped off Gamer’s chest strap.
 
-“Sorry!” Gamer called hastily, grabbing their scuffed vest straight as the man backed hurriedly away onto the curb.
+**P.I.P.** tumbled out into bright afternoon light. Its brass fairy-lantern shell shivered, cracked into neat blue squares—**and vanished.** Hovering two inches ahead of Gamer’s nose spun a sleek **blue holographic HUD drone** with a flat tinted visor and twin emitter fins.
 
-Two miles past the canyon of glass and towers, over the shimmering green edge of the **Rift-Sea**, hung **a massive faint pulsing shadow**—half sea-serpent, half rusted iron hull breaching briefly through noon mist before dropping cleanly beneath choppy foam.
+“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Aw geez, don’t stare at the billboard dragon. He’s working hard!”
 
-Gamer reached unconsciously for their starter pickaxe handle—stopping dead when a crisp mechanical throat-clear chimed politely at ankle height!
+“Did the whole city just… grow on top of a cave?” Gamer asked, blinking against glare off chrome bumpers and mirrored glass two blocks east.
 
-“Excuse me, citizen,” a serene flat voice chirped.
+“Better not ask *too* loud till we find a map,” P.I.P. chirped, though its visor flicked sideways at the smoking crater behind their boots. “Uh—maybe stand up before that guy calls someone.”
 
-Rolled neatly beside the curb hovered a spotless pale-grey parking automaton wearing a tiny glowing ticket visor: **Meter-Maid Null**.
+Two blocks north, sirens warbled over honking cabs. Gamer scrambled upright, brushing limestone chalk off torn knees, and gave a sheepish wave toward the commuter clutching his soaked cup.
 
-“Vehicle parked illegally inside a pedestrian crosswalk. Please hold still.”
+“Sorry!” Gamer called, tugging their vest straight as the man backed onto the curb, eyes glued to the smoking pit. “Um—the road was softer underneath than it looked!”
+
+“I’m taking the stairs tomorrow,” the commuter muttered, stepping around scorched rebar before hurrying down the shaded sidewalk.
+
+Two miles west, past the canyon of towers and glowing signs, open water shimmered green beyond rusted piers: **the Rift-Sea.**
+
+Gamer shaded their eyes with one soot-darkened palm. Breaching through noon mist hung **a vast pulsing shadow**—too tall for a ship, too straight-edged for a beast. Its half-metal, half-serpent back threw pale spray skyward before sinking beneath white foam. A distant foghorn rolled between glass towers, rattling Gamer’s chest.
+
+*If there’s more road up here…*
+
+Gamer’s right hand drifted over their shoulder toward **Bram’s chipped starter pickaxe**—and froze at a crisp mechanical throat-clear by their knee.
+
+“Excuse me, citizen,” a flat, polite voice chimed.
+
+Off the curb rolled a spotless pale-grey parking automaton with a tiny ticket visor, rubber skirt, and brass chest badge: **Meter-Maid Null**.
+
+“Vehicle parked illegally inside a pedestrian crosswalk,” it said, tilting its lens toward the cooling drill gouges across white paint. “Hazard obstruction. Hold still.”
 
 *Wait—what?*
 
-Gamer blinked—trying instinctively to tap **Chrono-Pause** to step clear—and watched a narrow yellow thermal slip print *straight through the paused air* and slap cleanly down across Gamer’s clay-stained right boot!
+“Oh, come on, we *just* got here!” P.I.P. sputtered. Gamer acted on raw cave reflex—thumb slapping the **Chrono-Pause** switch at their wrist cuff!
+
+Time snapped flat.
+
+Dust motes froze mid-air above the crater. A siren stretched into one silent wire. On the sidewalk, a pigeon hung mid-flap six inches above a newspaper rack.
+
+Gamer exhaled, shifting one boot clear to slip past—
+
+*Zzzzt-clink.*
+
+A narrow yellow thermal strip spat **through the paused air** and slapped flat onto the clay-stained toe of Gamer’s right boot.
 
 **`EXPIRED: SEED 01`**
 
-“Have a compliant afternoon,” Meter-Maid Null hummed cheerfully, gliding smoothly back toward a row of humming street meters.
+Sound roared back. Horns blared. Dust lashed Gamer’s squinting eyes.
 
-Gamer peeled the warm sticky paper off their cracked leather toe, staring wide-eyed at the black ink—while P.I.P. swooped down to scan it, its new flat glass visor dimming half a notch before forcing a brisk little chirp.
+“Have a compliant afternoon,” Meter-Maid Null hummed, tucking its brass dispenser arm inside and gliding down the curb toward a row of humming meters.
 
-“Uh—probably just a weird municipal joke, pal! Come on! Smells like welding sparks and really good noodles straight down that alley—let’s go find someone who knows how to cross that water!”
+Gamer stood still in loud traffic, peeling the warm yellow slip off their leather toe. The black ink felt sharp under a raw thumb—clean, un-smudged, zero crooked letters. Not *unpaid parking*. Not *broken asphalt*.
 
-Gamer folded the `EXPIRED: SEED 01` receipt slowly into their vest pocket beside **Toby’s dry brass button**, glanced once more straight up toward the distant pulsing shadow above the **Rift-Sea**, and followed the blinking neon street signs downtown.
+**`SEED 01.`**
+
+Beside their cheek, P.I.P. dipped down to scan the slip. Its flat blue visor dimmed half a notch—one beat of dead stillness, zero chirp, zero pun—before blinking fast into a forced trill.
+
+“Uh—probably a weird municipal joke, pal!” P.I.P. said a shade too fast, nudging Gamer’s ear with a wing-fin. “City bureaucrats slap numbers on *everything*! Come on—smells like welding sparks and *really* good noodles down that alley! Let’s find someone who knows how to cross that water!”
+
+Gamer didn’t drop the slip down a grate. They folded **`EXPIRED: SEED 01`** along its machine crease and tucked it deep inside their vest pocket—beside **Toby’s dry brass button** and **Saffron’s honey-bun wax paper**.
+
+One last time, they looked up at that blue, ceilingless sky—breathless wonder pinned beside a cold knot under their ribs—and followed the blinking neon signs downtown.
 
 ---
 
 ## Chapter 13 — “Sparks” & The Unwritten Tab
 
-Blue plasma arcs sputtered bright out of a narrow alley bay stamped **“SPARKS” CUSTOMS**.
+Blue plasma arcs sputtered bright out of a narrow alley bay stamped **`“SPARKS” CUSTOMS`**.
 
-**Bridget “Sparks” Vance**—oil-streaked denim overalls, dark hair knotted tight through a heavy wrench, safety goggles shoved up across her brow—kicked a smoking hover-scooter cleanly onto its kickstand and **froze dead the moment her eyes hit Gamer’s dusty wrist rig.**
+The afternoon air down in downtown *New Babel* hung humid and loud—wet steam rising off subway grates, bass thrumming faint behind brick walls, rain clouds thickening purple over neon awnings while streetlamps flickered awake one humming street at a time. Across the alley rim, a small cluster of **Cable-Geckos** clung motionless to a warm welding conduit, amber throats pulsing slow against dark soot.
+
+**Bridget “Sparks” Vance**—oil-streaked denim overalls, dark hair knotted tight through a battered steel wrench, safety goggles shoved up across her forehead—kicked a smoking hover-scooter cleanly onto its kickstand and **froze dead the moment her eyes hit Gamer’s dusty wrist rig.**
 
 “Hold on. Stop right there. Let me see that.”
 
-She stepped across rain-slick concrete, caught Gamer’s forearm briskly in grease-warm fingers, and tilted the folded **Sun-Ore Drill** housing under her shop lamp.
+She stepped across rain-slick concrete, caught Gamer’s forearm briskly in grease-warm fingers, and tilted the folded **Sun-Ore Drill** housing straight underneath her buzzing shop lamp. Her eyes dropped next to the scarred wooden handle of **Bram’s chipped starter pickaxe** jutting over Gamer’s left shoulder.
 
-Her thumb stopped straight across the diagonal bevel—**the exact same split-second hitch Bram had underground.**
+“May I?” she asked, already reaching half an inch—not grabbing, waiting just long enough for Gamer’s nod before lifting the iron tool onto her flat steel work-plate.
 
-“Who forged this frame?” Bridget murmured, brow pulling tight. “That bevel… that’s *old-school* smithing. Really old. Like nobody teaches hands to set an edge at that angle anymore.”
+Bridget squinted down the bevel. Her grease-darkened thumb slid slowly along the cold-iron patch and **hitched cleanly across the crooked diagonal notch—the exact same split-second pause Bram had down under *The Quilt*.**
 
-“Friend down below,” Gamer said simply.
+For two full beats, nobody spoke over the hiss of the cooling radiator.
 
-Bridget let go with a sharp little shrug, shaking the strange stillness out of her shoulders. “Well, dirt drills won’t get you across the **Rift-Sea**. You need ballast. Bring me three **Abyssal Capacitors** out of the **Sunken Subway** downtown, and I’ll bolt a **Hydro-Core** straight onto your boots.” She jerked one oiled thumb toward a humming brass-and-glass side bench bristling with cracked era-dials. “And stay clear of my **Era-Shift Workbench** until you’ve got spare charge—one wrong toggle and the room forgets what century it’s standing in.”
+“Who forged this frame?” Bridget murmured, brow pulling tight while she tapped the spine lightly with her knuckle to hear the dull ring. “That bevel… that’s *old-school* smithing. Really old. Like nobody teaches hands to set an edge at that angle anymore. Half the custom rigs rolling off *Lux* docks snap cold the first time you lean into rock. This iron wants to hold.”
 
-Gamer nodded, backing out into gathering twilight drizzle straight toward glowing amber lanterns swinging above a sizzling street cart stenciled **`GLOW & GO`**.
+“Friend down below,” Gamer said simply, watching her flip the tool carefully across her palm to check its weight before passing it back hilt-first.
 
-Behind the steam, **Safira Chen** flipped glowing skewers effortlessly onto wax paper—rare street-wear jackets and glowing visors swaying neatly off her side rack.
+Bridget let go with a sharp little shrug, shaking the strange stillness out of her shoulders and wiping soot dry down her denim thigh. “Well, dirt drills won’t get you across the **Rift-Sea**—not unless you want to sink straight down into *Turnpike* mud. You need ballast and watertight seals. Bring me three **Abyssal Capacitors** out of **The Sunken Subway** downtown, and I’ll bolt a **Hydro-Core** straight onto your boots.”
 
-“You look like you just dug yourself straight out of a history textbook,” Safira flashed brightly, sliding a steaming bowl of **Neon-Ramen** straight onto the wet ledge. “First bite boosts **Swim Speed** and **Loot Luck**. Eat up before the rain turns your boots into sponge.”
+She jerked one oiled thumb toward a humming brass-and-glass side bench bristling with cracked era-dials, taped wiring looms, and one hand-painted warning strip reading **`LOCAL ONLY`**.
 
-Gamer took one hot slurp—rich salty broth snapping warmth straight back behind their tired shoulders—and raised a grateful thumb.
+“And stay clear of my **Era-Shift Workbench** until you’ve got spare charge,” she added flatly. “One wrong toggle and the alley forgets what century it’s standing in. Last week the dumpster turned into a stone well for forty seconds.”
 
-Behind Safira’s shoulder, taped flat beside her cracked cash box, hung **a greasy slate chalk tally board** packed tight with neat white hash-marks.
+Gamer nodded, backing out into gathering twilight drizzle straight toward glowing amber paper lanterns swinging softly above a sizzling street cart stenciled **`GLOW & GO`**.
 
-Safira squinted suddenly—tongs pausing mid-flip straight over the grill.
+A row of hanging jackets, patched hoodies, and glowing street-wear visors swayed gently along the damp aluminum awning. Beneath the bright window, warm ginger, toasted sesame, and peppery broth hit Gamer’s empty stomach hard enough to make their shoulders slump clean with relief.
 
-“Wait a minute… do I know you?” She blinked hard, gesturing vaguely at the slate tally behind her elbow. “Could’ve sworn neighborhood kids keep adding another hash-mark to my board every time I open the shutters—and you eat *exactly* like someone who owes me a tab.”
+Behind the rising curtain of white steam, **Safira Chen** flipped glowing skewers effortlessly onto wax paper with crisp, practiced wrist-snaps.
 
-“Oh biscuits,” P.I.P. squeaked anxiously beside Gamer’s jaw. “Don’t answer that, pal. Just keep chewing and smile politely!”
+“You look like you just dug yourself straight out of a history textbook,” Safira flashed brightly, sliding a steaming stoneware bowl of **Neon-Ramen** straight onto the wet stainless ledge beside a pair of wooden chopsticks and a folded paper napkin. “Drop onto a stool before the rain turns your boots into sponge. First bowl boosts **Swim Speed** and **Loot Luck**—don’t ask me how the kelp knows which side you’re swimming to, I just boil the broth.”
 
-Gamer handed over clean **Cred-Chips**, stepped around the steam cart, and pushed gently through the rain-beaded timber-and-steel door beside the alley mouth marked **THE NEON FLAGON**.
+Gamer eased gratefully down onto a low damp metal stool under the warm glowing eaves—knees tucked close beneath the counter, wrapping both bruised hands around the blazing hot rim just the way they’d held **Saffron’s** stew bowl down inside *The Amber Flagon*.
 
-The door swung shut—killing siren roar and splashing tires dead flat.
+They lifted the first heavy bite. Rich, salty, faintly glowing broth snapped heat straight across the tight bruised ache between their shoulder blades. Gamer let out one long, unguarded sigh and flashed a grateful thumbs-up.
+
+Safira laughed warm and easy, leaning both elbows along the clean wet counter edge across from them—watching Gamer hunch slightly forward over the steam just like someone who’d walked ten cold miles without asking for help.
+
+Behind Safira’s shoulder, taped flat beside her dented cash box, hung **a greasy slate chalk tally board** packed tight with neat slanted white hash-marks marching row after row across black stone.
+
+Mid-laugh, Safira squinted suddenly—steel tongs pausing flat over the sizzling grill.
+
+“Wait a minute…” she murmured, her brisk grin slowing into genuine puzzled curiosity. “Do I know you?” She tipped her chin vaguely backward toward the slate tally behind her elbow. “Could’ve sworn neighborhood kids keep sneaking another hash-mark onto my board every time I open the shutters—started at nothing last spring, now I’m running out of chalk. And honestly?” She tilted her head, eyes narrowing fondly at Gamer’s elbows resting crooked against the ledge. “You eat *exactly* like someone who owes me a tab.”
+
+A cold little ripple moved lightly down Gamer’s spine despite the hot soup.
+
+“Oh biscuits,” P.I.P. squeaked anxiously beside Gamer’s jaw, flat visor spinning half a turn toward the chalk board. “Don’t answer that, pal. Just keep chewing and smile politely!”
+
+Gamer swallowed, forced a small grateful smile, and counted crisp **Cred-Chips** evenly across the dry steel ledge before sliding off the stool. “Great noodles,” they said softly. “Really.”
+
+“Don’t be a stranger, new boots!” Safira called warmly after them, already turning back to flip a smoking skewer as rain pattered harder along her striped awning.
+
+Step by quiet step, Gamer wandered around the corner past the steaming cart—drawn almost without meaning to toward a heavy rain-beaded timber-and-steel door tucked right beside the alley mouth, lit by a flickering cyan sign reading **`THE NEON FLAGON`**.
+
+They pushed the handle lightly.
+
+The heavy door swung shut behind their heel—killing city siren wail, honking cabs, and tire hiss completely flat.
 
 **Gamer stopped one full step inside the threshold, breath snagging sharp behind their ribs.**
 
 *Counter right.*  
 *Warm hearth-bar left.*  
-*Flickering bounty board dead-center by the frame.*
+*Flickering bounty board nailed dead-center beside the frame.*
 
-A wooden rafter tavern bolted straight onto wet blue steel I-beams—**the exact physical floorplan of *The Amber Flagon*, plank for plank, step for step**—while a cracked lo-fi radio behind the neon taps softly remixed **four familiar patient notes through rain hiss:**
+It was a rough timber-rafter tavern bolted awkwardly straight onto wet blue steel I-beams—**the exact physical floorplan of *The Amber Flagon*, plank for plank, table for table, step for step**—even down to the scarred nail sticking crooked half an inch out beside the water barrel. Behind the glowing blue taps sat a cracked plastic lo-fi radio, gently remixing **four impossibly familiar, unhurried notes straight through steady rain hiss:**
 
-*D4 — A4 — F#4 — E4.*
+*`D4 — A4 — F#4 — E4.`*
 
-“Whoa,” Gamer whispered, fingers tightening cold against the strap holding **Saffron’s chipped clay mug** safe inside their pack.
+“Whoa,” Gamer whispered, fingers tightening cold and white against the leather strap holding **Saffron’s chipped clay mug** tucked safe inside their pack.
 
-“Yeah,” P.I.P. murmured low, flat glass visor glancing uneasily around the rafters without a single pun. “Feels like somebody just painted neon over the exact same box.”
+“Yeah,” P.I.P. murmured low, flat glass visor glancing uneasily across the timber beams without a single joke or squeak. “Feels like somebody just painted neon over the exact same box.”
 
-Outside the big rain-streaked bay window facing the subway trench, **a lit elevated commuter train screamed silently past behind wet glass.**
+Outside the big rain-streaked bay window facing the dark sunken subway trench, warning lights blinked bright crimson—and **a lit elevated commuter train screamed silently past behind wet glass.**
 
-No passengers sat inside the dim amber rear car.
+No commuters sat along the rows of dim amber rear seats. No newspapers rustled under the flickering fluorescent tubes.
 
-Except—for **one razor-sharp breath** reflected clean across the rain-beaded pane—**two thin glowing circles of warm gold light joined by a delicate bridge**, watching steadily straight through the glass at Gamer standing dead still inside the doorway.
+Except—for **one razor-sharp breath** reflected clean across the rain-beaded windowpane straight across from Gamer’s boots—**two thin glowing circles of warm gold light joined by a delicate straight bridge**, watching patiently, steadily straight through the wet glass.
 
-The train roared onward into black tunnel fog.
+Then the rear car whipped away into black tunnel fog.
 
-Nothing sat on the seat. Nothing stood beneath the awning outside.
+Nothing sat on the wet platform bench outside. Nothing stood beneath the dark neon awning across the street. Only rain drumming steady down dark glass while the lo-fi radio softly wrapped around those same four notes again.
 
-Gamer exhaled slow, pressed one knuckle quietly against the ticking brass **Hearth-Spool** on their hip, and stepped back out into neon drizzle—heading straight toward the red walk-up attic sign where **Professor O. Rinn** was supposed to know why the city didn’t match its own map.
+Gamer exhaled slow—hands trembling barely enough to feel against their belt—pressed one thumb quietly against the ticking brass **Hearth-Spool** on their hip, and stepped back out into neon drizzle, turning straight toward the narrow red walk-up attic sign where **Professor O. Rinn** was supposed to know why the city didn’t match its own floorplan.
 
 ---
 
-## Chapter 14 — Rinn's Corkboard Loft
+## Chapter 14 — Rinn’s Corkboard Loft
 
-Three narrow flights of creaking attic stairs above the subway mouth, rain ticked steadily against a dusty skylight.
+Three narrow flights of creaking attic stairs above the subway mouth, evening rain ticked steadily against a slanted, dust-streaked skylight.
 
-**Professor O. Rinn’s** loft glowed warm desk-lamp amber sliced through pale blue CRT glare. Every inch of plaster stood buried beneath yellowed survey prints, blurry pier snapshots, and **miles of frantic red yarn** stapled pin-to-pin across sagging corkboards.
+Each step smelled older—first wet fried scallions drifting up off *Glow & Go*, then stale newspaper ink, then warm ozone and cooling vacuum tubes. At the top landing, a warped pine door hung half-ajar over an amber spill of light.
 
-*Sub-Level B → Under-Bridge.*  
-*Spore-Mire → Canopy-Roofs.*  
-*Glass-Weir buoy → Drowned Turnpike.*
+**Professor O. Rinn’s** loft glowed warm desk-lamp gold sliced diagonally through pale blue CRT glare. Every square inch of peeling plaster stood buried beneath yellowed survey prints, blurry harbor snapshots, grease-stained ledger pages, and **miles of frantic crimson yarn** stretched taut pin-to-pin across three sagging corkboards propped end to end.
 
-Rinn—wild tuft of white hair, thick glowing frames riding crooked down his nose—jabbed a grease pencil straight at a giant red circle painted across the **Rift-Sea**.
+Slowly, stepping around a leaning stack of tin tape-cans and an empty stoneware mug ringed cold with dark coffee, Gamer traced **three separate yarn threads** stretching neatly across the center board:
 
-“They call it a *World Boss*, kid, like it’s just bad weather!” Rinn barked, pacing narrow floorboards with humming tape reels clacking gently beside his hip. “It’s *not*! **Leviathan-09** is sitting straight on top of the **Strato-Core** route up toward the Moon! Oh—and look at *this*—”
+The first red strand pinned a faded charcoal rubbing of a sunken vault marked **`SUB-LEVEL B`** straight upward onto a blue-ink highway schematic labeled **Under-Bridge Drydock**—circled twice in aggressive grease pencil with the scribbled margin note: *same bolt spacing?*
 
-He seized one dusty oilcloth tarp clipped crooked behind a sagging filing cabinet and **yanked it clean down to the boards.**
+The second strand crossed a pressed dried mushroom leaf taped beside **Spore-Mire** straight up into a glossy night photo of neon vines draping **The Canopy-Roofs**—the two stems curling toward each other like twins pulled from one pot.
+
+The third—taut enough to hum if someone plucked it—pinned a cracked blueprint of **Glass-Weir’s sunken bell buoy** straight across to a smudged hydro-sonar printout out of **The Drowned Turnpike**, both stamped with tiny matching four-note bars scrawled in shaking graphite: *`D4 — A4 — F#4 — E4.`*
+
+“You read fast,” said a voice rattling dry as paper behind Gamer’s left elbow.
+
+**Professor O. Rinn**—wild tuft of white hair standing straight out from his collar, thick glowing frames riding crooked halfway down his nose—stepped briskly into the lamp-pool holding two humming brass tape reels clamped beneath one arm. He jabbed a blunt red grease pencil straight at a giant furious circle drawn across the blue expanse of the **Rift-Sea**.
+
+“They call it a *World Boss*, kid, like it’s just a glitch in the weather!” Rinn barked, pacing narrow flexing floorboards while his loose cardigan pocket clinked full of brass thumbtacks. “It’s *not*! **Leviathan-09** is sitting straight on top of the **Strato-Core** lane up toward the Moon! Nobody gets upstairs till somebody pulls the cork out of the harbor! Oh—and look at *this*—”
+
+Before Gamer could ask what the fourth blank corkboard square pinned empty above the Moon chart meant, Rinn seized a dusty grey oilcloth tarp clipped crooked behind a sagging green filing cabinet and **yanked it clean down to the floorboards.**
+
+Dust rolled slow through the pale blue CRT glow.
 
 Gamer didn’t breathe.
 
-Sunk flush between warped attic studs sat **heavy brushed-metal steel** etched smooth with **three interlocking circles**—razor-clean, zero hammer marks, **dead-identical to the sealed stone slab behind Old Man Orin’s parlor.**
+Sunk completely flush between warped attic studs sat **a flat slab of brushed-metal steel** etched razor-smooth with **three interlocking circles**—zero rivets, zero rust, zero hammer marks, **dead-identical to the cold sealed slab waiting behind Old Man Orin’s slate parlor.**
 
-“Locked tight,” Rinn muttered, tapping one restless knuckle lightly against the cold ring. “Needs a key from… *later*. Or *earlier*. Time’s a flat voxel, kid—don’t stare at it too long or it stares back.”
+“Locked tight,” Rinn muttered, tapping one restless knuckle lightly against the center ring. Instead of ringing hollow like sheet steel, it answered back with a tiny dull thud—solid all the way through the wall. “Needs a key from… *later*. Or *earlier*. Time’s a flat voxel, kid—don’t stare at it too long or it stares back.”
 
-Rain ticked sharper across the skylight overhead.
+Overhead across the slanted skylight, the evening rain thickened and ticked sharper against the pane.
 
 *Not neon rain.*
 
-*Just water hitting dark glass.*
+*No yellow glow from a crosswalk sign. No pink billboard humming behind the wet glass.*
+
+*Just cold water hitting dark glass.*
 
 **Gamer’s knees buckled without warning.**
 
-*(A quiet dark room with zero neon signs. Real cold rain drumming steady straight across a real windowpane—no billboards, no traffic hum. Someone standing close behind Gamer’s shoulder, breathing slow and warm in the dark…)*
+*(A quiet dark room. Zero neon anywhere. Real rain drumming steady straight across a plain glass windowpane—no elevated train hum, no roaring dragon billboard, just soft grey dusk cooling a windowsill. Someone standing close behind Gamer’s left shoulder, warm and still, breathing slow and steady in the quiet dark…)*
 
 *CLANG-clink.*
 
-Gamer’s elbow knocked flat off the desk corner—sending the brass **Hearth-Spool** skidding loud across dusty floorboards straight beneath Rinn’s filing cabinet!
+Gamer’s elbow knocked flat off the cluttered oak desk corner—sending the brass **Hearth-Spool** flying hard off the blotter, skidding loud and bright across scarred floorboards straight beneath Rinn’s green filing cabinet!
 
-“—*Pal?*” P.I.P.’s voice cracked frantic right beside Gamer’s ringing ear, drone shell dipping fast enough its blue fins brushed Gamer’s temple. “Hey—hey, Gamer! Breathe, breathe! Your pulse spiked way off the chart—sorry, sorry, didn’t mean to peek, **what did you just see?!**”
+The noise broke the glass room clean in two.
 
-Gamer braced both palms hard against cool oak boards, chest heaving—waiting for the neon buzz and warm copper dust smell of the attic to stitch themselves solidly back around them.
+“—*Pal?*” P.I.P.’s voice cracked frantic right beside Gamer’s ringing ear, sleek blue drone shell dipping fast enough its smooth emitter fin brushed lightly across Gamer’s damp temple. “Hey—hey, Gamer! Breathe, breathe! Your pulse jumped way off the chart—sorry, sorry, didn’t mean to peek, **what did you just see?!**”
 
-“Nothing,” Gamer rasped hoarse, forcing trembling fingers straight down under the metal cabinet to pull back the scuffed **Hearth-Spool**. “Just… thought I remembered rain without signs.”
+For three thick heartbeats, Gamer couldn’t move off both palms braced flat against cold pine boards. Sweat stung icy down the back of their neck; their chest rose and fell hard, dragging the familiar attic smells—dust, coffee grounds, warm copper CRT hum—solidly back down over the memory of dark glass.
 
-Rinn crouched slowly down opposite them, pushing his crooked thick glasses higher—all manic volume softening into one quiet, watchful second.
+*Whose breath was that?*
 
-“First thing the sky tries to teach you up here is that *neon’s normal*,” Rinn murmured softly, holding out a tiny tarnished brass **subway token** marked with a stamped **T**. “Take it. **Turnstile Fare-Gate** down at **The Sunken Subway** eats those old slugs—get **Bridget’s** three capacitors, keep your head down around the train horn, and try not to stare straight through any mirrors that don’t belong to you.”
+Not Vex’s. Not Bridget’s. Too quiet. Too safe. Already slipping between their fingers like spilled water the instant they tried to look back at it.
 
-Gamer curled stiff fingers tight around the cold brass token, rose slowly back onto steady boots, and looked once more at the silent **Tri-Circle Door** hiding beneath Rinn’s hanging tarp.
+“Nothing,” Gamer rasped hoarse, forcing trembling fingers straight down across dusty wood underneath the cabinet lip to hook back the scuffed brass **Hearth-Spool**. The metal felt faintly warm against their palm. “Just… thought I remembered rain without signs.”
+
+Nobody joked. Even P.I.P. stayed quiet, floating low near Gamer’s shoulder with its little visor dimmed amber.
+
+Rinn crouched slowly down opposite them, knees popping once softly beneath baggy corduroy, pushing his crooked thick glasses higher up his nose. Every ounce of frantic conspiracy volume fell cleanly away, leaving one quiet, steady, unexpectedly tender second.
+
+“First thing the sky tries to teach you up here is that *neon’s normal*,” Rinn murmured softly—the exact dry, patient cadence *Orin* used beside a cold slate door. He reached cleanly into his cardigan pocket and pressed one tiny tarnished brass **subway token** stamped neatly with a single **`T`** squarely into Gamer’s bruised palm.
+
+“Take it,” Rinn said. “The **Turnstile Fare-Gate** down at **The Sunken Subway** still eats those old slugs. Grab **Bridget’s** three capacitors, keep your ears sharp around the station horn, and try not to stare straight through any mirrors that don’t belong to you.”
+
+Gamer curled stiff fingers tight around the cold brass edge, exhaled once slowly to steady the hum in their knees, and rose back onto firm boots.
+
+Before pulling the attic door shut behind them, they lingered one final breath looking straight across the sagging board toward the silent **Tri-Circle Door** gleaming cool beneath the slipped oilcloth.
 
 Two doors now. One cave. One attic.
 
-One straight vertical spine waiting underneath the street.
+One straight vertical spine buried underneath the street, waiting patiently for someone to walk down it.
 
 ---
 
-## Chapter 15 — G2-A: The Sunken Subway
+## Chapter 15 — The Sunken Subway
 
-Down cracked ceramic stairs slick with neon street runoff, a rusted **Turnstile Fare-Gate** hummed quietly behind yellow hazard paint.
+Down cracked ceramic stairs slick with neon street runoff, a rusted **Turnstile Fare-Gate** hummed quietly behind peeled yellow hazard paint.
 
-Gamer slipped Rinn’s tarnished brass token cleanly into the slot.
+Every step down smelled stronger of wet rust, old ozone, and sour puddle water. Above Gamer’s boots, faint pale **Tram-Moths** with flat billboard-colored wings fluttered lazily around the one flickering fluorescent strip that hadn’t drowned yet.
+
+Gamer slipped Rinn’s tarnished brass **`T`** token cleanly into the narrow brass slot.
 
 *CLUNK-whir.*
 
-The metal arm unlocked—and spat one crisp paper slip straight onto Gamer’s wet sleeve:
+The heavy steel bar unlocked—and spat one crisp damp slip straight out onto Gamer’s wet sleeve:
 
 **`TRANSIT AXIS 00 — PLATFORM 01`**
 
-“Huh,” P.I.P. buzzed low over Gamer’s shoulder, visor dipping sharply at the thin receipt. “Same stamp as *Maren’s* bridge rivet forty miles straight down in the cave. Guess the builders really liked keeping their train schedules neat.”
+“Huh,” P.I.P. buzzed low over Gamer’s shoulder, flat visor dipping sharply at the faint black stamp. “Same lettering as *Maren’s* bridge rivet forty miles straight down in the cave. Guess the builders really liked keeping their train schedules neat.”
 
-Beyond the gate stretched drowned mosaic tunnels lit by buzzing flickering strips—water ankle-deep across cracked tile, rusted ticket barriers prowling low on wire legs as **Fare-Hounds** lunged out of static fog on every warning bell chime!
+Gamer tucked the thin receipt beside `EXPIRED: SEED 01` and stepped through the rusted arms into **The Sunken Subway**.
 
-Gamer beat the first pack back cleanly with *Bram’s* starter pickaxe and quick rolled footwork—dodging past a snapping manhole **Asphalt Mimic** biting rusted rebar teeth straight out of shallow puddles—before stepping out onto the flooded vault platform of **Line-04**.
+Beyond the gate stretched drowned mosaic vaults swallowed ankle-deep in black mirror water. Cracked green tiles reflected buzzing white light in rippling zigzags. Somewhere deep past the curving bend of dark tunnel, a steel turnstile rattled sharply twice—*clack-clack*—answering nobody.
 
-A phantom station chime echoed deafeningly off curved stone:
+*Stop. Listen.*
 
-*`DING-DONG. STAND CLEAR OF THE DOORS.`*
+From behind two leaning concrete columns lunged **a pack of Fare-Hounds**—lean, wire-framed ticket-barrier constructs built out of rusted steel turnstile arms and glowing orange eye-slits, snapping wildly straight forward every time a distant crossing bell chimed!
 
-From black tunnel water erupted **Line-04, The Commuter Chimera**—a colossal rusted **subway car armored in snarling gargoyle masonry**, yellowed headlights flaring blind across wet tile as grinding iron bogies tore sparks straight up the curved tunnel wall!
+*Ding!*
 
-“Oh biscuits!” P.I.P. barked sharp, whipping upright in bright warning cyan. “Big angry commute! Dive past the third rail when the chime rings—aim straight for the glowing capacitor boxes strapped behind its cab!”
+The lead hound launched flat across shallow water, spray tearing bright past Gamer’s knees. Gamer pivoted tight right behind a wet pillar, letting rusted steel jaws slam empty into concrete, and brought **Bram’s chipped starter pickaxe** cleanly down across its blinking crossbar hinge—splitting the hound into sputtering sparks!
 
-Gamer sprinted sideways along crumbling platform concrete, vaulted clean over an electrified puddle burst, caught **one brutal glancing slam** off the Chimera’s sweeping stone bumper—**shoulder crunching hard against chipped concrete!**
+Two more came racing sideways down the shallow gutter lane on the *ding-ding* cadence. Gamer skidded wide toward the platform edge to flank them—
 
-Breath exploded out of Gamer’s ribs. One quick yank on the brass **Hearth-Spool** (2/3 Winds left) pumped sharp mint air back into their throat just as **Line-04** screeched hard sideways around the curve!
+**And the manhole cover dead under their left boot snapped upward like a bear trap.**
 
-Gamer swung flat in behind the roaring cab—**driving the notched starter pickaxe straight through the glowing copper latch** until the bolted housing snapped clean off into splashing water!
+*CRUNCH!*
 
-One roar of phantom horn echoed down the drowned tunnel—dying cleanly into peaceful trickling groundwater as **three pulsing Abyssal Capacitors** tumbled loose across flooded tile!
+Jagged **rebar teeth** erupted straight out of the flooded walkway—an **Asphalt Mimic** biting fierce and blind through wet foam! Gamer flung their whole weight backward onto one torn heel, missing the snapping iron rim by half an inch, and jammed the flat heel of the pickaxe hard inside the rusted lid hinge until the mimic spat muddy sparks and folded dead shut beneath dark ripples.
 
-By the time Gamer staggered back up the cracked subway stairs toward the street rain—left shoulder swelling stiff beneath bruised denim—**Dispatcher Maren** leaned warmly out of the elevated **Sky-Tram** cab overhead, giving her chipped brass **crossing-bell** one joyful snap:
+The last Fare-Hound lunged straight across Gamer’s ribs; one sweeping horizontal crack knocked it skittering blind back down the tracks into fog.
+
+Panting steam into chilled tunnel air, Gamer splashed carefully forward out onto the long, broken main platform of **Line-04**.
+
+A glowing orange third rail crackled wet blue arcs down inside the flooded pit beside their boots. Broken clock faces hung motionless overhead—every minute hand stopped dead on the exact same blank notch.
+
+Then—far down the pitch-black curve—a phantom station chime echoed deafeningly off curved tiled masonry:
+
+**`DING-DONG. STAND CLEAR OF THE DOORS.`**
+
+The flooded track water shivered.
+
+Out of roaring tunnel dark exploded **Line-04, The Commuter Chimera**—a colossal rusted **subway car armored in snarling gargoyle stonework**, twin yellowed headlights blinding white straight through misty spray as grinding iron bogies tore blue sparks straight up the curved tunnel wall!
+
+“Oh biscuits!” P.I.P. barked sharp, flaring bright warning cyan straight beside Gamer’s cheek. “Big angry commute! Dive off the third rail when the chime rings—and hit the glowing capacitor boxes strapped behind the cab!”
+
+*Round one.*
+
+The rusted front prow screamed straight along the platform lip, shearing wet concrete chips sideways into Gamer’s visor. Gamer flattened hard behind a wide steel bench-post just as stone gargoyle jaws raked inches past their bruised shoulder, showering stinging grit across their collar.
+
+As the long armored flank thundered past—pantographs spitting blinding electric blue straight against the low vault ceiling—Gamer broke sprint alongside the roaring car! They leaped clean across a crackling yellow puddle burst, swung low beneath a snapping stone wing, and caught the edge of a **glowing copper latch** bolted behind the cab window!
+
+**Line-04 whipped violently sideways around the flooded bend.**
+
+Gamer got flung wide—boots skidding helpless off wet marble—and caught **one brutal glancing slam** dead-flat off the Chimera’s sweeping stone bumper!
+
+**Left shoulder crunched hard against chipped platform concrete.**
+
+Air exploded white out of Gamer’s lungs. Stars flashed hot behind their squinting eyes as slick water slapped cold over their ear. Half-drowned, hearing the station bell boom **`DING-DONG`** again from the dark curve behind them, Gamer hooked one shaking hand straight to the brass **Hearth-Spool** at their hip.
+
+*One sharp pull.*
+
+Cold mint vapor roared straight into aching lungs (**`2 / 3` Winds left**), pulling focus razor-clear just in time for Gamer to dive cleanly straight under the sweeping headlights on the Chimera’s second thunderous pass!
+
+*Now.*
+
+As the colossal car ground sideways onto the flooded far rail to swing back, its twin yellowed headlamps briefly flickered dark—and the rusted rear brake-line dragged heavily across an exposed arcing stub of third rail.
+
+Sparks erupted high and blinding white. The whole armored flank stalled crooked half a beat—groaning loud iron agony as the rear doors jammed six inches ajar!
+
+Gamer sprinted wet across knee-deep churn, vaulted hard up onto the stalled stone bumper, and **drove Bram’s chipped starter pickaxe twice straight down through the humming copper bolt holding the capacitor rack!**
+
+*CLANG. CRACK.*
+
+The entire housing tore loose with a roaring hiss of blue steam—tossing Gamer backward into splashing shallow water as one final mournful phantom train-horn echoed miles down the flooded vault, shrinking slowly until nothing remained except quiet trickling groundwater tapping softly against wet tile.
+
+Floating warm and bright across the calm ripples ahead drifted **three pulsing Abyssal Capacitors**—sleek copper cylinders glowing deep sea-green inside cracked glass jackets.
+
+Gamer sat drenched on the bottom concrete step for a full shaking minute, cradling their bruised left shoulder against their chest while P.I.P. gently dimmed its blue beam to keep the dark quiet, before hauling all three heavy cells safely into their canvas pack.
+
+By the time Gamer staggered back up the cracked subway stairs toward evening city drizzle—left shoulder stiff and throbbing hard beneath wet denim—overhead steel cables groaned gently to a smooth stop.
+
+Leaning warmly out the lit brass cab window of the elevated **Sky-Tram**, **Dispatcher Maren** swung her chipped brass **crossing-bell** once out into the neon mist:
 
 *CLANG-clink!*
 
-“Ha! Whatever you just kicked off Line-04 finally let our tram brakes catch smooth!” Maren called down cheerfully into the drizzle. “First ride up to the **Canopy-Roofs** is on the house whenever you stop smelling like tunnel rust!”
+“Ha! Whatever you just kicked off Line-04 finally let our tram brakes catch smooth!” Maren called down cheerfully through wet haze, her calm steady smile echoing *Silt-Cross’s* high bridge down to the faint crease beside her eye. “First ride straight up to **The Canopy-Roofs** is on the house whenever you stop smelling like tunnel rust!”
 
-Back inside **“SPARKS” CUSTOMS**, Bridget bolted the three humming **Abyssal Capacitors** cleanly into Gamer’s **Hydro-Core** frame—grinning fierce until she waved one curious hand toward her humming **Era-Shift Workbench**.
+Gamer lifted their good arm in one tired grateful wave, feeling a tiny stubborn glow soften the ache between their ribs.
 
-“Hold still—let’s run one quick three-second local test before you dive the sea,” Bridget muttered, flipping a tiny brass dial one notch toward **PAST**.
+Back inside **`“SPARKS” CUSTOMS`**, Bridget wasted zero words cheering. She wiped rainwater neatly off the three humming **Abyssal Capacitors** with a dry shop rag, knelt down onto oiled concrete, and welded them cleanly straight into Gamer’s **Hydro-Core** ankle-and-heel frame—blue plasma sparks illuminating grease streaks across her focused cheeks.
+
+When the final weld cooled crisp grey, Bridget wiped one sleeve across her brow—grinning fierce—before glancing sideways toward the humming brass **Era-Shift Workbench** tucked under the alley eave.
+
+“Hold still,” Bridget muttered, flicking one curious oiled thumb toward the dial notch stamped **`PAST`**. “Let’s run one quick three-second local test before you dive the *Rift-Sea*. Just want to see how the old iron handles it.”
 
 *SNAP.*
 
-For **two startling seconds**, neon alley brick peeled cleanly away into candlelit medieval stone—Bridget’s welding lamp briefly flickering into an iron brazier, *Safira’s* rain-soaked ramen glow smelling sharp of woodsmoke!
+For **two breathtaking seconds**, wet neon alley brick peeled cleanly backward into rough candlelit medieval stone. Bridget’s bright blue shop lamp flickered cleanly into a crackling iron brazier; the sour rain smell off the gutter snapped instantly into warm oak woodsmoke drifting sweet off *Safira’s* simmering broth pot.
 
-Then Bridget flipped the dial back—**and a jagged vertical static seam refused to seal across the left cinderblock wall.**
+Then Bridget flipped the dial cleanly back to **`PRESENT`**.
 
-Sparks snapped violently sideways off the frayed hinge—**throwing Gamer backward hard across an oil drum straight onto their already-bruised left shoulder!**
+Most of the alley snapped obediently home—**except for one jagged vertical seam of electric-cyan static that refused to seal straight down the left cinderblock wall.**
 
-Bridget slammed the breaker flat with a crisp curse, rushing forward fast to yank Gamer upright off wet concrete. “Okay—*note to self*, finite **Chrono-Charge** only! Flip too hard inside a wet city and the seam bites right back.”
+*CRACK!*
 
-Gamer rubbed their throbbing shoulder bone, staring warily at that tiny hair-thin blue flicker still trembling quietly along the alley brick—**proof that pushing between centuries actually hurts the wall.**
+Hot blue sparks exploded violently sideways off the frayed hinge—**throwing Gamer backward hard across an empty oil drum straight onto their already-bruised left shoulder!**
+
+Bridget slammed the heavy breaker bar flat with one furious curse, dropping fast across the wet concrete to haul Gamer upright by their good elbow.
+
+“Okay—*note to self*,” she breathed, jaw tight as she glared back at the buzzing blue hair-crack still shivering faintly through painted block. “Finite **Chrono-Charge** only. You push too hard between centuries inside a wet city, and the seam bites straight back.”
+
+Gamer pressed their warm palm flat against their throbbing collarbone, staring uneasily at that thin trembling thread of blue light leaking quiet across ordinary brick—**hard physical proof that twisting the layers apart actually leaves a scar on the wall.**
 
 ---
 
 ## Chapter 16 — The Sky-Gala & The Vance Feud
 
-Above downtown neon fog, floor-to-ceiling windows inside **LUX & SCRAP EMPORIUM** framed rain-slicked billboards leaning cleanly past distant floating wizard keeps.
+High above downtown’s humid neon fog, floor-to-ceiling windows inside **`LUX & SCRAP EMPORIUM`** framed rain-slick billboards leaning past distant floating wizard keeps.
 
-**Vespera Lux**—draped in a razor-cut holographic trench-cape—swirled sparkling water beside a hovering **Cosmetic Holo-Mirror**, fixing Gamer’s bruised shoulder and soot-streaked jacket with one theatrical sigh.
+A warm glass lift whispered shut behind Gamer’s soot-stained boots—leaving a muddy crescent of subway silt across gleaming cream marble. Beside a low velvet settee hovered a ring-lit **Cosmetic Holo-Mirror**, humming against rain streaking down seventy stories of glass.
 
-“Oh, *please* tell me that wasn’t *you* who burst straight out of the asphalt in a dusty dirt-tank,” Vespera gasped—flicking a neat dark-slate **rain-wrap** straight across Gamer’s damp collar with practiced wrist-speed. “*Tragic* entrance, darling—though I *do* admire the dramatic flair.”
+**Vespera Lux**—draped in a razor-cut holo trench-cape that flipped from plum velvet to pale silver as she turned—swirled sparkling water. She took in Gamer’s bruised shoulder, chipped visor, and mud-caked cuff with one theatrical sigh.
 
-She turned one delicate dial—letting the **Era-Shift Wardrobe** preview ripple cleanly from neon street-slicker into gilded knight cloak into sleek white orbital trim across the glass!
+“Oh, *please* tell me that wasn’t *you* who burst out of the asphalt in a dusty dirt-tank,” Vespera gasped, one ringed hand fluttering at her collar as she circled Gamer’s damp jacket. “*Tragic* entrance, darling—half the city thought a sewer main blew. Though I *do* admire the flair.”
 
-“Funny thing,” Vespera murmured softer, fingers lingering half a beat longer than usual along the rough woven border of the cloak—staring momentarily out through cold rain haze toward the dark horizon. “Sometimes I dream in fabrics from places with *no sun at all*. Soft stone-light. Warm lantern dye. …Never mind. Keep that rain-wrap dry, darling. Looks sharper on you than any corporate uniform.”
+P.I.P. hovered up near the recessed track lights, keeping its tiny exhaust off her velvet drapes. “In our defense, ma’am, we were aiming for dirt!”
 
-Gamer nodded quietly—feeling a faint echo of **Lady Vespera’s** velvet booth back down inside *Silt-Cross*—and carried the fresh waterproofed fold straight back down the glass lift to **“SPARKS” CUSTOMS**.
+Vespera blinked, delighted, and snapped her fingers in front of Gamer’s nose. “Wait—don’t move.”
 
-Bridget stood bent silent over her cooling steel bench.
+She pinched the dusty hemp edge of Gamer’s battered cloak between two fingertips, turning the **rough tunnel weave** into the mirror’s halo. “*Hold on.* That cuff dye—where did you get *Silt-Cross* stone-ash? Half my interns burn three hundred credits trying to fake distressing that honest, and here you are tracking quarry grit across my travertine.”
 
-No music playing. Just rain drumming soft against corrugated tin—and Bridget absentmindedly **tapping one heavy brass socket wrench twice straight against the bench edge.**
+Before Gamer could apologize for the print by the lift, Vespera flicked a dark-slate **rain-wrap** off a brass hanger and draped it over their damp collar. The heavy matte cloth settled warm and dry across their bruised shoulder, shedding drizzle on contact.
+
+She tapped a brass dial beside the glass. The **Era-Shift Wardrobe** rippled over Gamer’s silhouette: neon rain-slicker shifting into gilded candlelit knight cloak, then peeling bare into crisp brushed-white orbital trim across the mirror.
+
+“Down here, silhouette tells the street who owns the afternoon,” Vespera said—then paused.
+
+Her fingers lingered on the rough hem of Gamer’s old cape. Her posture dropped an inch. She stared out through cold rain haze toward the black horizon beyond the docks.
+
+“Funny thing,” Vespera murmured, showroom sparkle cooling into something wistful. “Sometimes I dream in fabrics from places with *no sun at all*. Stone-light. Warm lantern dye. Velvet thick enough to block a cavern draft. …Never mind. Keep that rain-wrap dry, darling. Looks sharper on you than any corporate uniform.”
+
+Gamer nodded, catching a faint echo of **Lady Vespera’s** candlelit booth on *Silt-Cross’s* canyon bridge, and carried the dry fold back down into alley drizzle toward **`“SPARKS” CUSTOMS`**.
+
+Bridget stood bent over her cooling steel bench.
+
+No music played in the bay. Just rain on corrugated tin—and Bridget absentmindedly **tapping one heavy brass socket wrench twice against the bench edge.**
 
 *CLINK. CLINK.*
 
-Gamer stopped one pace inside the grease-stained doorway—**recognizing *Kaelen Coal-Hand’s* exact double-tap rhythm clean to the millisecond.**
+Gamer stopped inside the doorway. ***Kaelen Coal-Hand’s* exact double-tap rhythm, down to the beat.**
 
-“How’s the shoulder?” Bridget asked briskly without looking up.
+“How’s the shoulder?” Bridget asked without turning.
 
-“Sore,” Gamer said. “Hydro-Core’s solid. Heard we still need a **Gyro-Piston** before launching off the *Rift-Sea* piers.”
+“Still loud,” Gamer admitted, touching the dry cloth over their bruise. “Hydro-Core’s solid, though. Heard we still need a **Gyro-Piston** before launching anything heavy off the *Rift-Sea* piers.”
 
-Bridget’s jaw tightened cleanly by one millimeter. The brass wrench stopped dead against the iron plate.
+Bridget’s jaw tightened a millimeter. The wrench froze against the iron plate.
 
-“Yeah,” she muttered flatly. “One guy down here keeps spare high-output pistons under his rack. **Under-Bridge Drydock.** My cousin **Kade**.”
+“Yeah,” she muttered. “One guy keeps spare high-output pistons locked under his bench. **Under-Bridge Drydock.** My cousin **Kade**.”
 
-“Why not call him?”
+“Why not radio him?”
 
-“Because I build clean and he builds reckless,” Bridget snapped—too fast, too sharp—rubbing one grease thumb hard across a faint healed white burn mark crossing her left wrist. “Blew out a test bay four years back trying to push torque past redline. Nearly took both of us with it. I stayed upstairs. He crawled under the highway piers clutching *old blueprints* nobody asked him to guard.”
+Bridget didn’t answer at once. She set the wrench parallel to a rusted file, squared her shoulders, and stared at the pale blue static crack still twitching down her left brick wall.
 
-Silence stretched quiet under ticking rain—just the hum of the **Era-Shift** flicker still buzzing low along the cracked cinderblock wall.
+“Because I build clean and he builds reckless,” Bridget snapped—too fast, too sharp. Her grease-stained thumb rubbed a healed white burn curving across her left wrist. “Blew a test bay four years back pushing torque past redline after midnight. Nearly dropped the lift frame with both of us under it.”
 
-Bridget stared silently at the **heavy repaired brass socket wrench** resting beside her knuckles—polished clean, teeth freshly ground, taped tidy around the palm with fresh black grip cloth.
+“Did he apologize?” Gamer asked.
 
-Slowly, stubbornly, she slid it two inches straight across the steel table toward Gamer’s hand.
+Bridget exhaled—half a laugh, all rust. “No. Packed two crates of salvaged valves, told me I was scared to scratch chrome, and crawled under the highway piers clutching *old blueprints* nobody asked him to guard.”
 
-“Don’t tell him I sent it,” Bridget muttered, turning briskly back toward her plasma torch before Gamer could catch the softness cracking tight beneath her scowl. “And don’t tell him I asked if his ribs healed right. Just… drop it on his bench when you go after that piston, yeah? And keep your boots dry past the rear bulkhead.”
+“And you never walked down the ramp to check?”
 
-Gamer tucked the heavy polished wrench safely inside the new rain-wrap pocket—feeling the weight of two cousins’ four-year silence riding cold beside **Bram’s** iron, **Saffron’s** mug, and **Toby’s** button.
+“I’m *busy* keeping the lights on up here,” she fired back—then stopped, eyes dropping to the scar on her wrist. The bristle drained out of her voice. “Doesn’t mean I don’t know the concrete floods every spring tide.”
 
-“I’ll pass it down,” Gamer promised softly.
+Silence stretched under ticking rain, broken only by the dry hum of that scarred seam flickering faint cyan beside the door.
 
-Outside, elevated **Sky-Tram** cables hummed high overhead into humid dusk mist—carrying lanterns straight up +240 meters toward the glowing neon greenhouses of **The Canopy-Roofs**.
+Bridget looked down at **the heavy repaired brass socket wrench** by her knuckles—polished, teeth ground flat, grip wrapped tight in fresh black friction tape.
+
+She slid it two inches across the scarred steel toward Gamer’s hand.
+
+“Don’t tell him I sent it,” Bridget muttered, turning back to her cooling plasma torch before Gamer could spot the crack beneath her scowl. “And don’t tell him I asked if his ribs healed after that barge dropped last winter. Drop it on his bench when you go after that piston, yeah? Keep your boots dry past the rear bulkhead.”
+
+Gamer picked up the wrench—still warm from Bridget’s thumb—and tucked it into the deep dry pocket of Vespera’s rain-wrap. Two cousins’ four-year stubbornness settled cold beside **Bram’s** iron, **Saffron’s** mug, and **Toby’s** button.
+
+“I’ll pass it down,” Gamer promised.
+
+Outside, elevated **Sky-Tram** cables hummed upward through purple dusk—glowing yellow cars climbing two hundred and forty meters through rain toward the hanging greenhouses of **The Canopy-Roofs**.
 
 ---
 
 ## Chapter 17 — The Canopy-Roofs
 
-Above **New Babel’s** smog line, the wind stopped smelling like tires and started smelling like **wet copper and mint soil.**
+Above **New Babel’s** low smog line, the wet city wind finally stopped smelling like tires and exhaust and started smelling like **rain-washed copper and crushed mint soil.**
 
-Gamer crossed +240 meters above glowing downtown alleys along swaying timber **rope-bridges** lashed between skyscraper water towers—neon rain beading off their new *Vespera Lux* **rain-wrap** while iridescent **Tram-Moths** swirled around station lanterns overhead.
+The **Sky-Tram** dropped Gamer gently off onto a swaying steel gantry two hundred and forty meters above the glittering neon canyon floor. Below the slotted metal grate, yellow cab headlights blurred into pale glowing ribbons; wind tugged fierce and cold at the dark-slate hem of *Vespera Lux’s* **rain-wrap**, slapping beaded droplets clean across Gamer’s visor.
 
-Inside a creaking glass-paned rooftop greenhouse lit pink-blue by humming heat lamps, **Dr. Maya Moss**—mud-streaked lab coat over a dark hoodie, bright green **sprout** poking straight out from behind her ear—wiped rain off thick glasses and pointed one gloved finger straight at the slick hydroponic tray.
+Ahead stretched **The Canopy-Roofs**—towering apartment crowns webbed together by sagging timber **rope-bridges**, rusted rain-barrels, hanging tarps, and round glass greenhouses glowing soft magenta and cyan through drifting cloud haze.
 
-“Hey! Mind the vines—they bite if you step on the roots!” Maya grinned brightly. “You’re the one who busted straight up through the asphalt downtown, right?”
+Gamer tested the first timber plank with one cautious boot. The whole span swung six inches sideways with a crisp creak of wet hemp.
 
-“Depends who’s asking,” Gamer said dryly, pulling the damp rain-wrap tighter across their bruised left shoulder.
+*Don’t look straight down.*
 
-Maya laughed, tossing a glowing blue **Byte-Bean** lightly into her palm and pouring two tiny tin cups of sharp dark **Overclock Espresso** (steam smelling crisp enough to snap Gamer’s eyelids wide open—*Chrono-Charge* buzzing warm behind their knuckles) alongside a crisp wrap of **Cloud-Lettuce**.
+They looked straight down anyway—stomach dropping light and cold past two dozen glowing billboards leaning beneath them into swirling fog—before gripping both damp rope rails tight and crossing briskly into the hum of the sky-gardens. Fat iridescent **Roof-Pigeons** scattered lazily off a pile of spilled glowing **Byte-Beans**, ruffling neon-green wing-tips before settling back onto a wet junction box. Down along the warm glass sill of the nearest dome crept tiny **Lantern-Snails**, mossy spiral shells casting pools of gentle amber glow across dark puddles.
 
-“My roof-crops are going haywire,” Maya said, frowning upward through cracked glass toward a buzzing neon billboard towering past the far catwalk. “Every night, a flock of glitched **Robo-Crows** swoops in, snips my brightest spores, and drags them straight up to that relay dish. Chase ’em off and I’ll keep your rig stocked on espresso beans.”
+Stepping through the propped tin door of the main rooftop greenhouse felt like pushing inside a warm humid lung. Rain pattered steadily against cracked curved glass panes. Long aluminum troughs hummed low underneath bright pink-blue grow-lamps, overflowing with thick trailing vines of **Cloud-Lettuce** and glowing cyan mushrooms.
 
-“Whoa,” P.I.P. hummed softly beside Gamer’s jaw, blue HUD scanner glowing straight over the pulsing cyan hydroponic beds. “Hey, pal—these aren’t just roof weeds. **Their cell pattern matches *Spore-Mire’s* bioluminescent caps down to the last pixel.** Somebody’s been gardening across eras.”
+**Dr. Maya Moss**—mud-streaked white lab coat tossed careless over a dark fleece hoodie, one stubborn bright green **sprout** poking straight out from behind her ear—wiped condensation off thick glasses and pointed a dirt-dusted gloved finger straight down at the slick concrete drain channel.
 
-Gamer turned slowly toward a cracked, fogged glass **terrarium** sitting alone on Maya’s potting shelf—holding one tiny, stubborn **Underworld Glow-Cap** glowing warm amber-blue beneath dry potting dirt.
+“Hey! Mind the vines—they bite if you step on the roots!” Maya grinned brightly, squinting once over Gamer’s wet boots and mud-spattered rain-wrap. “Wait—you’re the one who busted straight up through the asphalt downtown, right? Thought the ceiling was supposed to be *below* the foundation, not spitting travelers out by the coffee cart.”
 
-“Where’d that one come from?” Gamer asked quietly.
+“Depends who’s asking,” Gamer said dryly, easing their bruised left shoulder out of the wet doorway draft.
 
-“Funny thing,” Maya shrugged, smiling puzzledly. “Swear that stubborn little cap crawled straight up out of the basement drain pipe last winter. Won’t die. Won’t dry out. Like it’s tethered to something three floors below the street.”
+Maya laughed warm and easy, flicking a glowing blue **Byte-Bean** twice into her palm before reaching over to pour two tiny tin cups off a whistling camp kettle perched beside a solder lamp. The steam hit Gamer’s nose sharp and electric—rich roasted dark **Overclock Espresso**. One cautious hot swallow snapped straight behind Gamer’s tired eyes, waking a crisp pleasant buzz down into both forearms right beside the dormant **Chrono-Charge** dial clipped to their cuff. Maya pressed a crisp foil wrap of salted **Cloud-Lettuce** gently alongside the cup.
 
-Outside the greenhouse pane, **metallic shrieking tore clean through the neon drizzle.**
+“Best rooftop harvest in the sector—at least till midnight,” Maya sighed, her cheerful frown turning sharp as she looked straight up through a patched pane toward a towering neon billboard looming beyond the far catwalk. “My roof-crops are going haywire. Every night, a flock of glitched **Robo-Crows** swoops down through the rain, snips my brightest spores clean at the root, and drags them straight up to that humming relay dish. Chase ’em off and I’ll keep your rig stocked on espresso beans till the moon falls.”
 
-Six jagged black **Robo-Crows**—glowing cyan optical rings flaring sharp—burst straight off the roof eaves clutching bright trailing strands of glowing cyan mycelium in hooked iron talons, banking hard upward toward the pulsing billboard spire framing **G2-B**.
+“Whoa,” P.I.P. hummed softly beside Gamer’s jaw, flat blue HUD scanner throwing crisp translucent grid lines straight across the pulsing cyan hydroponic beds. “Hey, pal—these aren’t just roof weeds. **Their cell pattern matches *Spore-Mire’s* bioluminescent caps down to the last pixel.** Somebody’s been gardening across eras.”
 
-“There they go!” Maya called, slapping one soaked leather glove cleanly against the door latch. “Follow the wet copper wire—and duck before they drop a wrench!”
+Gamer’s gaze drifted past the humming trays toward a small, fogged glass **terrarium** sitting alone on Maya’s sagging wooden potting shelf—far from the loud grow-lights.
 
-Gamer downed the last sharp swallow of espresso, stepped back out onto swaying rain-slick boards above endless neon light, and sprinted straight toward the humming tower.
+Inside, crouched quiet beneath a damp curl of dark loam, sat **one tiny stubborn Underworld *Glow-Cap***—shedding soft amber-blue light across beads of condensation lining the cracked pane.
+
+“Where’d that one come from?” Gamer asked quietly, leaning closer without touching the glass.
+
+Maya softened half a grin, brushing a damp stray vine neatly off the terrarium lid. “Funny thing. Named him *Thumb*. Swear that stubborn little cap crawled straight up out of the basement drain pipe last winter when the heat dropped. Tried repotting him twice—even bought fancy dry rooftop soil—and he sulked flat grey till I shoved him back near the old iron floor-pipe. Won’t die. Won’t dry out. Like he’s still holding onto something humming three floors beneath the street.”
+
+She caught the odd quiet glint in Gamer’s visor, squinted one curious half-second at the pale **moss-stain** peeking faintly off Gamer’s pack buckle, and shook her head lightly. “Almost looks like a drawing my great-great-something-grandma kept inside a soggy cave notebook. Anyway—probably just bad plumbing.”
+
+Before Gamer could answer, **razor metallic shrieking tore cleanly across the wet glass roof.**
+
+Six jagged black **Robo-Crows**—hollow riveted wings clattering hard against neon rain, glowing cyan optical rings flaring sharp—burst straight down past the eaves! One dove hard across a cracked pane, scattering drops of cold water; two more ripped bright trailing strands of glowing cyan mycelium straight out of Maya’s aluminum trough in hooked iron talons, banking furiously upward into dark purple haze toward the buzzing billboard relay framing **The Glass Conservatory**!
+
+“There they go!” Maya yelled, slapping one soaked leather glove cleanly against the tin door latch and gesturing out into swirling cloud mist. “Follow the wet copper wire along the top bridge—and duck before they drop a rusted wrench!”
+
+Gamer downed the last sharp swallow of hot espresso, pulled *Vespera’s* dark rain-wrap tight across their throat, and bolted back out onto swaying rain-slick boards two hundred and forty meters above glowing city streets—sprinting straight toward the humming copper tower vanishing into green steam.
 
 ---
 
-## Chapter 18 — G2-B: The Glass Conservatory
+## Chapter 18 — The Glass Conservatory
 
-On the narrow steel catwalk beneath the towering neon billboard stood an antique **Brass Hygrometer Pedestal**, dial needles trembling inside thick cyan ivy.
+On the rain-slick catwalk beneath the neon billboard stood an antique **Brass Hygrometer Pedestal**. Its tarnished needle trembled inside glowing cyan ivy.
 
-Gamer turned the rusted brass valve one crisp notch. Steam hissed outward—popping the high glass doors of **G2-B: The Glass Conservatory** wide open into roaring humid thunder!
+Wind roared around rusted girders, rattling cracked tin panels overhead while green mist leaked through curved glass. Gamer scraped moss off the valve, gripped it with both bruised hands, and twisted one crisp notch.
 
-Inside rose vaulted iron greenhouse ribs tangled thick with glowing **Spore-Mire** vines, shattered skylight panes dumping silver-blue rain across flooded tile beds, and dozens of humming copper billboard ribs bolted overhead straight into a central **transmission spire**.
+*HISS.*
 
-A harsh *metallic caw* shook loose shards straight down from the steel truss!
+Warm humid steam blew against their cheek. The arched double doors of **The Glass Conservatory** swung open onto roaring indoor rain.
 
-Out of drifting green steam plunged **The Crowned Rook-Mother**—a towering flock-intelligence **Robo-Crow** knitted from scavenged billboard copper, razor cyan optical rings, and pulsing threads of living mycelium!
+Inside rose a cathedral of iron trusses choked with luminous **Spore-Mire** vines. Shattered skylights dumped silver-blue rain across flooded tile beds. Overhead, humming copper billboard ribs bolted into a central **transmission spire** lost in mist.
 
-“Aw geez,” P.I.P. darted sharply around Gamer’s visor, blue light bouncing off shattering panes. “That’s a *lot* of angry crow! Mind the glass—and smash the copper splice boxes holding her nest together!”
+A harsh *metallic caw* shook jagged shards off the truss.
 
-Gamer dropped hard across wet steel grates as sweeping mechanical wings sheared a row of hanging grow-lamps cleanly overhead! Heat blistered their sleeve. They flicked forward on *Overclock Espresso* momentum—rolling smooth beneath diving talons to **drive *Bram’s* notched starter pickaxe clean through the glowing copper nest anchor!**
+Gamer ducked. Glass exploded behind their heel as a row of purple grow-lamps popped dark down the catwalk.
+
+Out of the green steam plunged **The Crowned Rook-Mother**—a towering **Robo-Crow** stitched from billboard copper, razor cyan optical rings, sheet-metal feathers, and braided mycelium sparking behind her wings.
+
+“Aw geez,” P.I.P. darted around Gamer’s visor, blue light bouncing off falling glass. “That’s a *lot* of angry crow! Mind the shards—and smash the copper splice boxes holding her nest together!”
+
+*First pass.*
+
+The Rook-Mother folded her riveted wings and dived silent out of purple mist. Gamer threw themselves flat onto wet grating. Sweeping edges sheared a row of grow-lamps loose—filaments bursting into blue sparks across leaf-muck while hot glass hissed past Gamer’s sleeve.
+
+Fueled by the sharp *Overclock Espresso* buzz down both forearms, Gamer rolled up behind an irrigation pillar. They timed the copper tail’s rebound and **drove Bram’s chipped starter pickaxe through the first glowing nest anchor.**
 
 *CRACK-BOOM!*
 
-Electric-blue sparks showered down through warm greenhouse rain! Twice more Gamer slid through wet leaf-muck—catching one sharp ripping scrape along their wrist off a loose copper feather—before hooking cleanly across the upper catwalk strut and **splitting the central splice ring wide open!**
+Blue sparks rained like broken fireworks. One corner of the nest slumped, dumping glowing vines onto tile.
 
-Shredded billboard copper fell clattering down across wet glass beds. Remaining **Robo-Crows** scattered shrieking wildly outward into dark neon clouds.
+Shrieking through the iron dome, the Rook-Mother banked wide around the spire and loosed three **Robo-Crow** scouts. Blue laser-guides swept wet panes like searchlights. Twice Gamer slid across flooded moss—parrying a steel beak off the scarred shaft, letting the second plow into a rusted water-pipe that burst mist down the aisle. Then **a loose copper feather sliced across Gamer’s right wrist.**
 
-Rain pattered suddenly loud across dead-quiet shattered panes.
+Red mixed with neon rain. Gamer hissed, clamping the **rain-wrap** cuff over the cut to keep their grip dry—then spotted the glowing **central splice ring** blinking blue beneath the spire crown as the Rook-Mother swung wide to turn.
 
-Gamer stepped forward breathing ragged, wiping wet spore-ash clean off their cheek—**and stopped dead still staring upward into the gutted metal core of the nest.**
+*One shot.*
 
-No stolen bird eggs sat inside.
+Gamer sprinted up the shaking ladder along the steel truss, glass ringing like hail off their helmet rim. Wet rungs tried to peel under soaked soles. The Rook-Mother’s draft hammered like a gale on tin. As the bird hurtled back along the beam, Gamer leaped off the railing, jammed **Bram’s starter pickaxe** into the spinning **central splice ring**, and **rode its iron weight down until the copper collar ripped open.**
 
-Thick living **Spore-Mire fungal roots**—glowing faint steady cyan—had been **cleanly spliced straight into a modern 5G parabolic relay dish.**
+*SCREECH-CLANG!*
 
-One thin pulsing green signal beam stabbed silently straight upward past the drifting city clouds—**aimed dead-center at the pale full Moon.**
+Billboard copper, snapped circuit bars, and glowing vines crashed across broken glass beds. Inside the smoking wreck hummed one warm **Bio-Spice Core** beside an iridescent **Relay Feather**. The remaining **Robo-Crows** banked away shrieking through shattered panes into neon cloud.
 
-“…Whoa,” P.I.P. whispered quietly, flat blue visor tilting straight up along the glowing line. “It’s transmitting upward. The whole Overworld isn’t just growing mushrooms, pal. **It’s breathing *into* the Moon.**”
+Then rain pattered loud over dead-quiet glass.
 
-Gamer pressed one gloved knuckle lightly against the cool damp root clinging to the dish rim—catching that same earthy mossy sweetness still tucked inside **Saffron’s chipped clay mug** forty miles straight down underground.
+Gamer rose off soaked knees in the flooded aisle, breathing ragged, wiping spore-ash from their cheek. Their wrist throbbed dull beneath wet wool.
+
+They stepped over twisted copper ribs toward the gutted heart of the nest—**and froze, staring up.**
+
+No bird eggs sat inside the frame. No bottle caps or scrap wire.
+
+Thick living **Spore-Mire fungal roots**—glowing stubborn cyan even torn off the truss—had been **spliced by precision clamps into a modern 5G parabolic relay dish.**
+
+One thin, steady **green signal beam** stabbed upward past wet roof ribs, piercing rain clouds without scattering a single photon—
+
+**Aimed dead-center at the pale full Moon.**
+
+Gamer didn’t speak. P.I.P. didn’t crack a joke.
+
+For two breathless beats, neither moved. Rain dripped cool down Gamer’s visor while that quiet emerald thread climbed into black upper cloud, pulsing rhythmic out of the wet roof into night.
+
+“…Whoa,” P.I.P. whispered, visor tilting up along the beam. “It’s transmitting upward. The whole Overworld isn’t just growing mushrooms, pal. **It’s breathing *into* the Moon.**”
+
+Gamer tucked the **Bio-Spice Core** and **Relay Feather** into their pack. With their good hand, they pressed a gloved knuckle to the damp root clinging to the dish rim. Even through wet cloth rose that impossible **earthy mossy sweetness**—the exact smell inside the hairline crack of **Saffron’s chipped clay mug**, forty miles above the cave floor.
 
 *One living lung.*  
 *Cave to rooftop. Rooftop to Moon.*
 
-Behind the distant fog line low past downtown piers, a muffled **low brass foghorn** echoed flat across dark harbor waves—carrying a distant ghost radio signal waiting down beneath **The Drowned Turnpike**.
+Back on the catwalk, Dr. Maya’s distant roof lantern blinked twice in relief through the mist—never hearing the pulse humming overhead into cloud.
+
+Past the rain-soaked skyline, beneath the mist line swallowing downtown piers, **a deep brass foghorn groaned across dark waves**—carrying a faint ghostly shimmer waiting below **The Drowned Turnpike**.
 
 ---
 
 ## Chapter 19 — The Drowned Turnpike
 
-Fog sat thick and luminous over **The Drowned Turnpike**.
+Fog hung thick and pale over **The Drowned Turnpike**.
 
-Half-submerged six-lane concrete highway piers tilted quietly out of oily bioluminescent tide—rusted roofs of sunken yellow taxis glowing faintly underneath schools of translucent **Puddle-Koi** gliding smooth across submerged crosswalk stripes.
+Past the edge of downtown concrete, traffic noise drained into black tide lapping rusted guardrails. Half-sunk six-lane highway piers tilted out of oily bioluminescent water. Broken green exit signs grazed the surface above the glowing roofs of sunken **yellow taxis**. Translucent **Puddle-Koi** drifted over drowned crosswalk stripes. Along the broken ramp, two **Scrap-Crabs** in license-plate shells froze flat against gravel, polishing lost coins between stubby claws.
 
-Moored beside a sagging overpass ramp bobbed a patched yellow tugboat. On its bow, coiling frayed hemp rope across one shoulder, stood **Captain Tobias**—softly **whistling three slow notes out into the fog:**
+Through the pearly drift groaned a lone **brass foghorn**. The note vibrated low in Gamer’s ribs before dying into dark ripples.
 
-*D4 — A4 — F#4 — __*
+Moored beside a sagging overpass ramp bobbed a patched yellow tugboat, hull scarred brown from years of rebar pilings. On the bow stood **Captain Tobias**, coiling frayed hemp over one shoulder. He stared across the flat black tide and **whistled three slow notes into the fog:**
 
-He stopped dead—**and two hundred yards out beneath dark bay ripples, a muffled metallic buoy gently finished the fourth note back:**
+*`D4 — A4 — F#4 — __`*
 
-*…E4.*
+He stopped. Lips parted, coil resting against his oilskin sleeve.
 
-Gamer froze one foot off the wet concrete lip.
+For two heartbeats, only wet wood creaked against rubber tires.
 
-“Easy on the pier, landlubber,” Tobias called softly without looking surprised, flicking a warm rotating brass spotlight straight over slick algae slabs. “Those edges slip like greased eels. You hear that?”
+**Then—two hundred yards out beneath dark ripples—a muffled harbor buoy finished the fourth note:**
 
-“Yeah,” Gamer said quietly, stepping carefully aboard the warm steel gunwale as a floating jellyfish-like **Fog-Drifter** bumped sparking power cords harmlessly off the insulated bow fender. “The fourth note.”
+*`…E4.`*
 
-“My compass has been spinning wild since dawn,” Tobias sighed—resting both forearms on the wet rail, peering down into dark green tide. “I don’t salvage past midnight anymore. Every time the water drops flat and I hum that old tune—something dead below the interchange **finishes the song**. Feels like an old cave-fisher’s lullaby from before the water rose.”
+Gamer froze one boot off the concrete lip. Hair prickled cold down their neck beneath *Vespera’s* rain-wrap.
 
-Down on the humming deck console beside Tobias’s elbow, **a green phosphor sonar sweep flared bright**—locking dead-straight down below three collapsed highway pylons where a sunken **toll-booth plinth** pulsed steady electric-cyan beneath forty feet of oil-dark water!
+“Easy on the pier, landlubber,” Tobias called, unfazed. He clicked on a warm brass spotlight that cut wide amber across slick algae slabs and sunken taxi aerials. “Those ledges slip like greased eels. You hear that?”
 
-“G2-C: **The Flooded Turnpike Vault**,” P.I.P. read softly off the bouncing sonar ring, blue visor narrowing low. “Exact same steady pulse interval as *Toby’s* buoy back in *Glass-Weir*. Just louder.”
+“Yeah,” Gamer said. They stepped aboard the swaying steel gunwale as a drifting **Fog-Drifter** bumped sparking billboard cords off the tug’s rubber fender. “The fourth note. Right on pitch.”
 
-“Take your **Hydro-Sub** rig down past the flooded signposts,” Tobias said warmly, tossing Gamer a dry coiled tether line. “Shut off whatever’s feeding that ghost static—and I’ll tune your **Hydro-Seal** tight for deep trench pressure. Never know when you’ll need to go deep after *Leviathan-09*.”
+“Been doing it since the water turned warm,” Tobias sighed, leaning weathered forearms on the damp rail. He pulled a cracked brass compass off his belt chain. Its needle shivered between east and nowhere, refusing north.
 
-Gamer glanced briefly out past the misty harbor marker where a colossal curved spine briefly broke neon waves two miles south—**half steel hull, half glowing sea-serpent**—before dropping silently back beneath black chop.
+“Quit trusting noon three summers back,” Tobias murmured, snapping the lid shut. “Every clear Tuesday, shadow dead under my boots, that needle still pulled down toward the drowned toll booths. Haven’t salvaged past midnight since. Every time the tide goes flat and I hum that old tune—something under the interchange **finishes the song**. Feels like a cave-fisher’s lullaby from before the water rose.”
 
-“Appreciate it,” Gamer said, unlatching the **Hydro-Core** clasp strapped heavy along their wet vest and rolling cleanly over the tugboat rail straight into cold glowing harbor water.
+Gamer’s thumb grazed **Toby’s dry brass button** inside their vest pocket. A soaked yellow raincoat rocking on mossy pier stones forty miles down flashed behind their eyes. Even the smell of diesel grease and toasted *kelp* off Tobias’s galley echoed *Glass-Weir’s* damp dock ropes.
 
-*Armor plates snapped smoothly shut.*
+“Funny thing,” Tobias added, tapping a rope coil flush against the bollard with his heel. “My grandfather swore that highway carried ten thousand cars a day before the basin dropped. Now the only traffic is glowing carp and machines that forgot how to stop ringing.”
 
-Legs streamlined tight into twin quiet hydro-jets—visor locking crystal-clean as Gamer dove straight down through drifting amber *Puddle-Koi* toward the glowing cyan toll-booth resting in black silt below.
+In the wheelhouse behind him, **a phosphor sonar sweep flared bright.** It ticked around twice, then locked beneath three collapsed pylons where a sunken **toll-booth plinth** pulsed steady electric-cyan forty feet down.
+
+“**The Flooded Turnpike Vault**,” P.I.P. read off the ring, blue visor narrowing over the dial. “Same pulse interval as *Toby’s* buoy back inside *Glass-Weir*. Just louder—and deeper.”
+
+“Take your **Hydro-Sub** rig past the flooded signposts,” Tobias said, tossing Gamer a coiled tether wrapped in yellow buoy-tape. “Watch the dark lane past Exit Four. Some big bronze koi sleeps behind the girder ribs, and he hates loud engines. Shut off whatever’s feeding that ghost static under the interchange, and I’ll tune your **Hydro-Seal** for trench pressure. Never know when you’ll need to go deep after *Leviathan-09*.”
+
+Gamer looked past the blinking red harbor marker. Two miles south, a colossal curved spine broke the neon waves—**half rusted hull, half glowing sea-serpent**—throwing a pale crescent of spray before sinking back beneath chop. Ten seconds later, its wake rocked iron underfoot and died smooth.
+
+“Appreciate it,” Gamer said. Salt wind stung their sliced wrist. They unlatched the **Hydro-Core** clasp along their vest and rolled backward off the rail into glowing harbor water.
+
+*Armor plates snapped shut.*
+
+Twin hydro-jets hummed along streamlined legs. The helmet rim sealed blue as cold foam swallowed the city light above. Gamer kicked downward through drifting amber *Puddle-Koi* toward the pale cyan toll-booth pulsing in black silt below.
 
 ---
 
-## Chapter 20 — G2-C: Siren-02 & The Broadcast Tape
+## Chapter 20 — Siren-02 & The Broadcast Tape
 
-Headlights sliced pale blue through dark swirling silt forty feet beneath collapsed six-lane concrete.
+Twin headlights sliced pale blue through swirling silt forty feet beneath collapsed six-lane concrete.
 
-Gamer piloted the rough **Hydro-Sub** rig carefully around rusted streetlamp poles—gliding silent past a massive armored **Old Iron-Fins** koi idling like a sunken barge between pillars—down straight onto the **Submerged Toll-Booth Plinth** glowing softly inside the vault mouth of **G2-C**.
+Above vanished the neon shimmer, the foghorn, even the rocking pulse of harbor rain. Down here, pressure sat solid and cold across the **Hydro-Sub’s** alloy ribs. The curved canopy let out tiny *creak-tick* pops every ten feet deeper into the sunken interchange.
 
-One touch of Gamer’s armored palm tripped the rusted pressure gate.
+Gamer feathered twin hydro-jets around rusted streetlamp poles and floating white lane stripes—**breath catching** as a colossal shadow glided across their beams between concrete pillars:
 
-Heavy silt boiled outward into a drowned flooded highway tunnel—where a colossal rusted **naval clock-tower tethered tight to a gleaming titanium tri-circle cable** rose slowly upright out of black mud!
+**Old Iron-Fins.**
+
+An armored **Puddle-Koi** larger than a city bus. Dull bronze scales scarred with barnacles, chipped ferry-bell iron caught in its jaw-fringe. It drifted ten feet past Gamer’s cockpit nose without glancing sideways. One sweep of its tail threw a blind wall of silt over the visor before the giant vanished into green gloom.
+
+“Oh biscuits,” P.I.P. crackled muffled through Gamer’s intercom. “Glad he wasn’t hungry. Hang left past that drowned exit sign—pressure gauge is already leaning yellow.”
+
+Inside a ring of glowing cyan silt stood the **Submerged Toll-Booth Plinth**, its cracked coin-slot pulsing calm blue behind drifting kelp.
+
+Gamer reached out with an armored sub-claw and tapped the rusted pressure gate.
+
+Black mud boiled outward into a drowned highway tunnel where steel guardrails vanished into endless silt—and **a colossal rusted naval clock-tower tethered to a spotless titanium tri-circle cable** rose out of the floor.
 
 **Buoy-Warden “Siren-02.”**
 
 *BOOOOONG.*
 
-A pressure chime slammed straight through the Hydro-Sub’s alloy ribs—ringing Gamer’s bruised teeth sharp inside their ears while red warning seams flickered fast along the cockpit rim!
+The pressure chime bypassed Gamer’s ears and slammed through the sub’s ribs like a sledgehammer wrapped in cold ocean. Teeth rattled shut. Amber-red warning rings flared across the cockpit rim as silt churned blind past both portholes.
 
-“Watch that pressure bell!” P.I.P.’s voice crackled muffled straight through wet intercom speakers. “Cut the barnacled anchor cable right behind its collar when it stops tolling!”
+“Watch that pressure bell!” P.I.P. yelled through static. “Don’t fight the shell—cut the barnacled anchor clamp behind its collar when the ring drops quiet!”
 
-Gamer kicked twin hydro-jets hard sideways around the sweeping titanium cable—weaving past pulsing blue tide-rings while pressure groaned loud along the visor seal, firing tight burst-lines straight across the rusted clamp until **one gleaming steel link tore cleanly free with a violent silent plume of bubbles!**
+Gamer kicked the left jet sideways into crushing current, skimming inches under the sweeping **spotless titanium tri-circle cable**—zero rust, zero algae anywhere along its gleaming white-silver braid forty feet beneath oily sludge.
+
+*Second toll.*
+
+*BOOOOONG.*
+
+A blue tide-ring burst off the clock-face, slamming Gamer’s canopy sideways into a snapped concrete pillar. Glass groaned. One white hairline spidered down the outer seal. Water beaded cold at Gamer’s right sleeve seam while internal alarms beeped urgent red.
+
+Instead of bolting for open air, Gamer remembered *Weir Zero*—*count the hollow breath between chimes.*
+
+Wait for the bronze vibration to drain flat against wet stone.
+
+When **Siren-02’s** rusted lantern dimmed to wind its third draw, Gamer shot full-jet into the dead-calm pocket behind the flooded collar. Twin arc-cutters locked onto the barnacled steel clamp holding the titanium cable. **Gamer held the beam through shaking bubbles until heat boiled white.**
+
+*SNAP.*
+
+One steel link tore free in a silent plume of rushing air and silt.
 
 *THUD.*
 
-**Siren-02** sank heavily sideways into the mud—all red strobe glare softening cleanly down to one weak steady pulse.
+**Siren-02** heeled sideways onto its drowned flange and settled into black mud. Its angry red strobe faded to one slow amber blink.
 
-Right beside its fallen bronze bell grille lay **a colossal rusted broadcast tower tilted sideways in the silt**, waterproof speaker spitting muffled pre-Compression static straight through dark water:
+Beside its fallen bell grille lay **a colossal rusted broadcast tower tilted flat in the silt.** Cracked rivets held its steel cage half-open. Inside glowed a tiny waterproof speaker grille spitting endlessly patient pre-Compression static through dark water:
 
 *`…Simulation Layer Two Nominal. Awaiting Strato-Core Extraction. Loop Check Active…`*
 
-Gamer drifted silent beside the rusted steel grille, breathing slow inside tight cockpit glass while the tape looped cleanly twice more—**exact same voice, exact same pitch, exact same four-note chime interval echoing straight out of *Glass-Weir* forty miles below.**
+Gamer killed the jets. They drifted motionless in cold green gloom, breathing loud against canopy glass, as the haunted tape **looped twice more** out of the mud:
 
-“Okay, yeah,” P.I.P. sighed softly inside Gamer’s helmet—zero pun, zero bounce. “Definitely the same system as the cave buoy. Grab that **broadcast tape reel** and let’s surface before **Leviathan-09** hears the ping.”
+*`…Simulation Layer Two Nominal. Awaiting Strato-Core Extraction. Loop Check Active…`*
 
-Gamer clipped the cold sealed **broadcast spool** tight onto their dive rack, kicked hard upward through dark shimmering neon foam—and breached gasping beside *Tobias’s* yellow tugboat with lungs aching cold, **every suspicion about *New Babel* now confirmed in rusted iron and wet tape.**
+**Same flat voice. Same pitch. Same four-note chime interval echoing up from *Glass-Weir* forty miles below.**
 
-Back on dry pier planks, *Tobias* tightened two heavy brass rings cleanly across Gamer’s **Hydro-Seal**—and pointed one rough thumb straight down toward the booming concrete highway pillars arching back inland past downtown fog.
+“Okay, yeah,” P.I.P. sighed in Gamer’s helmet—zero pun, zero bounce, visor dimmed low. “Same system as the cave buoy. Grab that **broadcast tape reel** and some **Rift-Kelp**—let’s surface before **Leviathan-09** hears the ping.”
 
-“Want the last piece before hitting that sea-monster?” Tobias murmured. “Look underneath the big bridge piers. **Kade ‘Torque’ Vance** keeps the only **Gyro-Piston** left worth bolting into that sub. Tell him *old Tobias* sent ya—and duck if he throws a wrench.”
+Gamer eased one trembling claw forward, snapping a pale clump of **Rift-Kelp** free alongside the cold sealed **broadcast spool**, and locked both onto the exterior dive rack.
+
+Before firing ballast, Gamer swept their headlamps across the silt where the **spotless titanium tri-circle cable** pierced downward into pitch-black bedrock. Not one barnacle clung to its braid. Not one scratch marred its silver curve—running smooth and terrifyingly unbroken beneath *New Babel*.
+
+Gamer shivered inside dry glass, fired both jets upward, and shot through swirling silt toward green neon foam.
+
+Breaking through oil-lit waves felt like gasping alive again.
+
+Gamer rolled onto wet planks beside *Tobias’s* tugboat. Hull plates folded back into bruised shoulders and cold denim as they coughed raw salt mist into foghorn drizzle—**every unease about *New Babel* now sealed cold inside a wet metal tape reel.**
+
+Tobias stepped over without asking what Gamer saw down in the mud. Kneeling beside Gamer’s damp boot-rig, he cranked **two heavy brass reinforcement rings** tight over Gamer’s **Hydro-Seal**, tapped the clasp once, and jerked a rough thumb inland toward booming highway arches in the fog.
+
+“Want the last piece before hitting that sea-monster?” Tobias murmured, eyes flicking back toward the four-note buoy under the mist. “Look under the big bridge piers. **Kade ‘Torque’ Vance** keeps the only **Gyro-Piston** left worth bolting into that sub. Tell him *old Tobias* sent ya—and duck if he throws a wrench.”
 
 ---
 
 ## Chapter 21 — Under-Bridge Drydock
 
-Heavy cargo trams thundered constantly overhead—raining concrete dust and ozone glare straight down across the colossal piers hiding **UNDER-BRIDGE DRYDOCK**.
+Heavy cargo trams thundered constantly overhead—rattling wet iron girders, raining grey concrete grit and hot electric ozone glare straight down across the colossal highway piers hiding **`UNDER-BRIDGE DRYDOCK`**.
 
-Welding arcs flared blinding blue against rusted shipping hulls. Two slouching **Rivet-Golems** swung girder fists clumsily near the chain-link bay mouth until Gamer knocked them back into sparking scrap heaps with two tight pickaxe hooks and a quick side-roll out of flying slag.
+Every corner underneath the bridge smelled like scorched weld-flux, river mud, and old diesel oil. Warm amber **Cable-Geckos** flattened motionless beside humming welding conduits while flickering neon garage signs threw long bruised shadows across damp cinderblock ramps leading down to the flooded barge slip.
 
-Inside the bay, wiping black grease slowly across broad forearms beside a hydraulic boat lift, stood **Kade “Torque” Vance**—and absentmindedly **tapping one heavy brass wrench twice straight against a steel oil drum:**
+Welding arcs flared blinding blue against rusted shipping hulls ahead.
+
+Guarding the sagging chain-link bay mouth lumbered **two slouching Rivet-Golems**—thick concrete-and-girder brutes hauling tangled loops of rusted rebar across wide slab shoulders, glowing slag joints dripping bright orange sparks into shallow rainwater puddles.
+
+“Heads up—heavy metal ahead!” P.I.P. warned bright, flaring clear of the falling grit as the nearest golem raised one massive girder fist and slammed it straight down into wet concrete!
+
+Cracked stone sprayed sharp against Gamer’s calves. They rolled sideways tight around the chain-link post—ignoring the wild flying slag stinging their rain-wrap collar—and hooked **Bram’s chipped starter pickaxe** squarely beneath the lead golem’s hot glowing knee-pin!
+
+*SNAP.*
+
+Hydraulic grease burst wide across wet stone; the heavy hulk toppled flat sideways into the puddle with a booming clang, sending the second brute stumbling crooked over its partner’s steel forearm. One tight upward strike straight into the exposed collar bolt dropped the second golem dead quiet into cooling steam before its girder arm could even clear the doorframe.
+
+Breathing hard under the echo of another cargo tram roaring overhead, Gamer stepped gingerly over a bent steel crate painted crudely with a flaking chalk warning—**`SPLICER “REBAR” — HANDS OFF`**—shoved open the rusted inner chain-link gate, and stepped straight inside the bright spark-lit bay.
+
+Tools hung obsessively neat along a scarred pegboard right beside yellowed, water-curled architectural prints pinned flat beneath heavy hex-nuts—old tunnel layouts showing **vertical steel elevator shafts plunging straight below concrete street-grade.**
+
+Leaning beside a massive half-assembled hover-boat hydraulic lift, slowly wiping thick black grease across broad scarred forearms, stood **Kade “Torque” Vance**—heavy welding visor tilted up over tired sharp eyes, worn flannel sleeves rolled tight past his elbows.
+
+Absentmindedly, staring down at an old blueprint edge weighted by a bolt, Kade **tapped one heavy brass wrench twice straight against a steel oil drum:**
 
 *CLINK. CLINK.*
 
 **Exact same double-tap beat as *Bridget* upstairs. Exact same beat as *Kaelen Coal-Hand* forty miles below in *Cinder-Shelf*.**
 
-“Let me guess,” Kade grunted dryly over roaring traffic overhead. “My cousin **Bridget** sent you down here looking for real horsepower.”
+“Let me guess,” Kade grunted dryly over the booming rattle of highway girders overhead. “My cousin **Bridget** sent you down here looking for real horsepower.”
 
-“She didn’t say hello,” Gamer said simply. “She did say to drop *this* on your bench.”
+“She didn’t say hello,” Gamer said simply, stepping carefully past a dripping barge ramp toward his scarred steel bench. “She did say to drop *this* on your bench.”
 
-Gamer pulled **Bridget’s repaired brass socket wrench** out of their rain-wrap pocket and laid it flat on the scratched steel plate between them—polished teeth gleaming bright, fresh black cloth taped neat around the grip.
+Gamer slid **Bridget’s repaired brass socket wrench** out of their dry rain-wrap pocket and laid it flat straight across the scratched steel plate between them—teeth freshly ground gleaming bright, **clean black friction tape wrapped tight and neat around the handle.**
 
 Kade froze dead silent.
 
-For three long seconds, he didn’t move—only stared down at the fresh tape wrapped cleanly over the exact crack where his old test bay had blown out four years back.
+For three long seconds, even the tram rattle above seemed far away.
 
-“…Stubborn as rusted iron,” Kade muttered hoarsely—one rough grease-stained thumb brushing softly across the clean cloth wrap before setting it carefully inside his top chest tray right beside his own wrench. “She build that Hydro-Core clean?”
+He didn’t reach for it right away. His shoulders stayed wide and guarded—only his tired eyes dropping straight down to the tidy fresh tape wrapped cleanly over the exact crack where his test bay had blown apart four years back.
+
+Then, slowly, one rough grease-stained thumb reached down and **brushed lightly across the fresh black cloth wrap**—testing the ground-flat edge of the brass teeth the way a machinist tests a blade built for someone else’s hands. He lifted it carefully, weighed it once in silence, and laid it flat inside his top steel chest tray right beside his own scuffed wrench—not hidden away in a junk drawer, right on top where daylight hit it.
+
+“…Stubborn as rusted iron,” Kade muttered hoarsely, clearing soot out of his throat without looking straight up. “She still tape handles three wraps short of the collar?”
+
+“Looks tight from here,” Gamer said gently.
+
+Kade exhaled through his nose—one hard, four-year knot loosening half an inch behind his jaw. “She build that **Hydro-Core** clean?”
 
 “Clean enough to dive the Turnpike.”
 
-“Heh. Figures,” Kade exhaled softly—some hard old knot loosening half an inch behind his jaw. “Well, fair trade’s fair trade. The **Gyro-Piston** you need is sitting right behind that rear bulkhead—and I’m afraid you’ve got company. **Capt. Vex** just kicked straight through the back alley fence twenty minutes ahead of you, bragging about stealing it first.”
+“Heh. Figures,” Kade murmured, almost smiling around the corner of his mouth before snapping his posture brisk again—slapping one heavy palm against his hip belt. “Well, fair trade’s fair trade—and I suppose family debt buys a warning too. The **Gyro-Piston** you need is sitting right behind that rear bulkhead—and I’m afraid you’ve got company. **Capt. Vex** just kicked straight through the back alley fence twenty minutes ahead of you, bragging about stealing it first.”
 
-Kade crossed quickly toward the rusted heavy steel latch bolted between two concrete bridge piers, hauling the lever upright with a booming grind of gears!
+Kade crossed quickly across oil-stained stone toward the rusted, heavy steel latch bolted deep between two colossal concrete bridge piers, braced one boot hard against the seam, and hauled the lever upright with a booming iron grind of old gears!
 
-Behind the parted bulkhead stretched cold dark grated catwalks humming dimly under one dead amber bulb.
+Behind the parted bulkhead stretched cold, dark grated catwalks humming faintly beneath one dim amber cage bulb—smelling starkly of cool dry steel dust instead of river mud.
 
-Gamer tightened the strap on their scarred **starter pickaxe** and stepped up to the damp rim.
+Gamer tightened the strap on their scarred **starter pickaxe** over their bruised left shoulder and stepped carefully up to the damp steel rim.
 
-Behind them, Kade tapped his heavy brass wrench twice against the rusted steel girder:
+Behind them, Kade stepped half a pace forward beneath the buzzing lamp and tapped his heavy brass wrench twice sharply against the rusted girder frame:
 
 *CLINK. CLINK.*
 
 “**Don’t touch the pressure lock unless you fancy swimming**,” Kade warned dryly over the roar of another tram thundering overhead. “**Auto-containment trips wet.**”
 
-Gamer nodded once—leaving Kade quietly gripping the corner of his cousin’s polished wrench—and squeezed sideways through the unlatched rear bulkhead straight down into **`SECTOR 01 — SUB-LEVEL A`**.
+Gamer nodded once—leaving Kade standing quietly by his tool chest, fingers resting lightly along the corner of his cousin’s polished brass wrench—and squeezed sideways through the unlatched rear bulkhead straight down into **`SECTOR 01 — SUB-LEVEL A`**.
 
 ---
 
@@ -1769,7 +2504,7 @@ A bright white charge gathered inside the sea-serpent’s rusted jaw. Not flame.
 
 Gamer fired the twin starboard bolts straight into the third link—*snap!*—then whipped right to sever the fourth just as the sonar beam boiled the surface beside them into blinding scalding steam.
 
-The heat slammed Gamer’s canopy hard enough to spider-web the corner glass beside their earlier Act I crack.
+The heat slammed Gamer’s canopy hard enough to spider-web the corner glass beside their earlier Underworld crack.
 
 Free of all four tow-chains, Leviathan-09 didn’t flee across the horizon.
 
@@ -2142,7 +2877,7 @@ Gamer raised their gloved hand once—watching fine silver ash cling motionless 
 
 Half a mile down the curving slope rose **The Seed Engine**.
 
-It was bigger up close than any canyon spire in Act I or glass tower in Act II. A colossal obsidian monolith hanging suspended off the crater floor without a single support strut, split top-to-bottom by pulsing **golden voxel veins**. Around its lower third, thick crusts of **crimson glitch-frost** crept upward—slow, silent, eating sharp notches straight out of matte black stone.
+It was bigger up close than any canyon spire in the Underworld or glass tower in New Babel. A colossal obsidian monolith hanging suspended off the crater floor without a single support strut, split top-to-bottom by pulsing **golden voxel veins**. Around its lower third, thick crusts of **crimson glitch-frost** crept upward—slow, silent, eating sharp notches straight out of matte black stone.
 
 Where the red crust met gold light, individual bricks shuddered out of alignment for half a frame before snapping back wrong.
 
@@ -2312,7 +3047,7 @@ Gamer felt the air go thin in their throat. “Migrated means moved.”
 
 “No,” Zero whispered—no softening, no cruel edge, just plain grief echoing through hollow glass. “It means copied forward into blank dirt. Everything built below—every bridge, every tavern, every shop, every person who fed you and welded your boots—**must be left behind** when the Migration Timer begins, so humanity can wake inside a fresh frame.”
 
-Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Aw geez… no, wait—there’s gotta be a patch! A bypass! We cleared *G-C*! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
+Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Aw geez… no, wait—there’s gotta be a patch! A bypass! We cleared the trench! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
 
 “The Living Cooling Circuit is already failing,” Zero answered softly, turning toward three dim amber sector beacons ringing the chamber floor. “*The Hydro-Dome* is losing oxygen pressure. *Launch-Deck Zero* is locked behind automated orbital clamps. *The Sea of Static* is out of phase with the master clock.”
 
@@ -2330,9 +3065,9 @@ Archivist Zero didn’t answer.
 
 Instead, the three amber beacons flared bright white, lighting three exit corridors curving away around the crater rim:
 
-*`G3-A — THE HYDRO-DOME (COOLANT VAULT ANNEX)`*  
-*`G3-B — LAUNCH-DECK ZERO (ORBITAL CAP)`*  
-*`G3-C — THE SEA OF STATIC (MASTER BUOY TERMINAL)`*
+*`SECTOR 01 — THE HYDRO-DOME (COOLANT VAULT ANNEX)`*  
+*`SECTOR 02 — LAUNCH-DECK ZERO (ORBITAL CAP)`*  
+*`SECTOR 03 — THE SEA OF STATIC (MASTER BUOY TERMINAL)`*
 
 “Calibrate all three,” Archivist Zero murmured as the giant hologram began dimming slowly back into pale cyan frost. “Build your **Starfighter Core**. And prepare your pack before the crimson reaches the crown of the monolith—for there is someone waiting on the perimeter who already refused to let go once before.”
 
@@ -2380,7 +3115,7 @@ Each pipe ran straight down into the dark lunar deck beneath their boots—and a
 
 Hanging upside down beside Gamer’s cheek, P.I.P. squinted hard at the frosted glass pipe—watching a pale cyan ribbon drift down past a crisp steel label reading **`INTAKE 02 — CANOPY-ROOFS / SUB-SPORE`**.
 
-“Wait…” P.I.P. said slowly. “So the glowing mushrooms back in Act I weren’t fantasy magic at all? They were just biological radiator fluid?”
+“Wait…” P.I.P. said slowly. “So the glowing mushrooms down in the Underworld weren’t fantasy magic at all? They were just biological radiator fluid?”
 
 M.Y.R.A.-04 clapped both hands straight over her mouth, giggling bright through tiny pixels. “**Pretty radiator fluid!**”
 
@@ -2391,7 +3126,7 @@ No rock blocked the view. Just endless pulsing **cyan veins** braided around mat
 Then Gamer’s eyes snagged on the tiny digital pressure strip climbing the side of the glass:
 
 `DOME O2 RESERVE: 41% — BLEEDING FAST.`  
-`MANUAL ISOLATION: COOLANT VAULT ANNEX [G3-A]`
+`MANUAL ISOLATION: COOLANT VAULT ANNEX`
 
 Cold dread nudged Gamer’s ribs. If *this* dome suffocated, everything stacked beneath it choked too.
 
@@ -2415,11 +3150,11 @@ Gamer stepped straight up to the **Frosted Pressure Wheel**, gripped cold ice-sl
 
 Ice cracked crisp off the spokes.
 
-With a low hydraulic groan that trembled straight up Gamer’s forearms, the **Coolant Vault Annex (G3-A)** slid open—spilling glowing green spores, drifting drops of cold coolant, and a deep angry bass pulse straight out into the bright dome behind them.
+With a low hydraulic groan that trembled straight up Gamer’s forearms, the **Coolant Vault Annex** slid open—spilling glowing green spores, drifting drops of cold coolant, and a deep angry bass pulse straight out into the bright dome behind them.
 
 ---
 
-## Chapter 31 — G3-A: Mycelium-09
+## Chapter 31 — Mycelium-09
 
 Inside the **Coolant Vault Annex**, gravity didn’t even pretend to exist.
 
@@ -2607,11 +3342,11 @@ From the upper dispatch booth overlooking the deck, a crisp double metallic clan
 
 Up behind reinforced glass stood **Relay-Keeper M.R.N.-09**—slim, brushed-brass courier shell holding a **chipped brass double-bell** that matched Maren Silt-Weaver’s crossing bell down to the exact dent in the lip.
 
-“*`RAIL-CHECK LOCK RELEASED,`*” M.R.N.-09 chimed brightly over the deck speaker. “*`SECTOR 01 — ORBITAL CAP [G3-B] OPEN. Mind the crane cables, traveler!`*”
+“*`RAIL-CHECK LOCK RELEASED,`*” M.R.N.-09 chimed brightly over the deck speaker. “*`ORBITAL CAP — RAIL-CHECK SHAFT OPEN. Mind the crane cables, traveler!`*”
 
 Right at the far end of the launch bay, the scarred octagonal bulkhead gave a heavy shudder—its glowing lock panel shifting crisp white:
 
-**`SECTOR 01 — ORBITAL CAP · RAIL-CHECK SHAFT [G3-B]`**  
+**`SECTOR 02 — ORBITAL CAP · RAIL-CHECK SHAFT`**  
 **`WARNING: SUB-LEVEL A LINK ACTIVE`**
 
 Vance stepped back beside her workbench and hooked one heavy canvas rig harness—wide, reinforced **Subspace Straps** threaded with shimmering thin gold weave—straight out across the steel bench, along with a sleek translucent **Mk. III Quantum Cube** chassis waiting empty inside its cradle.
@@ -2622,13 +3357,13 @@ Gamer snapped their visor down until the green lock blinked steady across their 
 
 *Two Winds left on the Hearth-Spool.* One gate left after this.
 
-They stepped across the cold glowing threshold into **G3-B**.
+They stepped across the cold glowing threshold into **the Orbital Cap shaft**.
 
 ---
 
-## Chapter 33 — G3-B: Orbital Cap
+## Chapter 33 — Orbital Cap
 
-The air inside **Rail-Check Shaft G3-B** felt colder than the hangar—dead dry, metallic, ringing subtly like an empty elevator well twenty stories tall.
+The air inside the **Rail-Check Shaft** felt colder than the hangar—dead dry, metallic, ringing subtly like an empty elevator well twenty stories tall.
 
 Thick twin **vertical titanium rails** plunged straight down from Gamer’s boots past a gleaming circular glass floor seal thirty meters below, ringed with warning amber beacons blinking steady in silence.
 
@@ -2726,11 +3461,11 @@ She didn’t ask about the bruising on Gamer’s ribs. She simply pulled the gle
 
 “Look after yourself down on the crystal sea, rookie,” Vance said quietly. “**Nav-Bot T0-B1’s** been humming waiting on that final buoy for cycles. Finish the clock… and your **Space Form** flies clean against whatever’s sitting on that monolith.”
 
-Gamer nodded once—ribs aching steady, **one *Hearth-Spool* Wind left**, port visor cracked sharp, two gates green (**G3-A**, **G3-B**)—and stepped back out toward the shimmering silver glow of **The Sea of Static**.
+Gamer nodded once—ribs aching steady, **one *Hearth-Spool* Wind left**, port visor cracked sharp, two seals green (**Coolant Vault**, **Orbital Cap**)—and stepped back out toward the shimmering silver glow of **The Sea of Static**.
 
 ---
 
-## Chapter 34 — The Sea of Static & G3-C
+## Chapter 34 — The Sea of Static
 
 Down below Crater-01’s outer rim, the basin floor looked like liquid mercury stretched tight across dead server racks.
 
@@ -2750,7 +3485,7 @@ Then a tiny, scratched **yellow spherical beacon drone** bobbed gently up out of
 
 P.I.P. drifted softly down beside the yellow sphere—cyan fins flickering quiet recognition. “Hold on…” P.I.P. murmured. “I know that song. That’s the exact tune Toby was humming by the underground lake… and Captain Tobias out on the flooded highway.”
 
-T0-B1 tilted its scuffed yellow casing happily toward the silver basin, where three dimmed **relay pylons** drifted slowly out past a jagged cluster of sunken server towers. Behind them, hovering upright inside a glass cage suspended over the center of the crystal sea, swung a huge **Floating Brass Sonar Bell**—silent and cold: **G3-C — Master Buoy Terminal**.
+T0-B1 tilted its scuffed yellow casing happily toward the silver basin, where three dimmed **relay pylons** drifted slowly out past a jagged cluster of sunken server towers. Behind them, hovering upright inside a glass cage suspended over the center of the crystal sea, swung a huge **Floating Brass Sonar Bell**—silent and cold: the **Master Buoy Terminal**.
 
 Right above it orbited **three broken satellite shells**—matte white and scorched gold, spinning out of phase around each other—each one screeching one **fractured, off-key slice** of the four-note melody straight across the basin.
 
@@ -2822,7 +3557,7 @@ T0-B1 spun twice happily in zero-G beside Gamer’s cracked visor—projecting, 
 
 “*`PRIORITY FRIEND DETECTED.`* Thank you for remembering the song, fisher. Safe flight lane unlocked. Catch you on the next tide!”
 
-Gamer stood quiet on the calm glass rim for three slow breaths—feeling the **Quantum Relay Charm** settle warm against their chest pouch beside **Toby’s dry brass button**. All three Act III gates (**G3-A**, **G3-B**, **G3-C**) stood glowing green around the crater horizon.
+Gamer stood quiet on the calm glass rim for three slow breaths—feeling the **Quantum Relay Charm** settle warm against their chest pouch beside **Toby’s dry brass button**. All three **Crater-01** seals stood glowing green around the crater horizon.
 
 Behind them, up the smooth silver promenade inside **Crater-01 Outpost**, warm amber filament lights blinked invitingly behind the curved glass airlock of **Zero-G Flagon**.
 
@@ -3085,105 +3820,113 @@ Gamer slid their visor down hard over both eyes until the air-seal clicked solid
 
 ## Chapter 37 — Echo-Vex: Perimeter Lock
 
-The launch rail threw Gamer straight out of Bay-88 into silent crimson strobe-light.
+The launch rail threw Gamer out of Bay-88 into silent crimson strobe-light.
 
-No airlock ramp. No cautious low-G walk. Red frost had swallowed the entire lower half of **The Seed Engine**—crawling upward across matte obsidian stone in ragged glowing veins while dead dust drifted off broken crater spires.
+No airlock ramp. No careful low-G walk. Red frost choked the lower half of **The Seed Engine**, crawling up matte obsidian in ragged glowing veins while dead dust drifted off broken crater spires.
 
-Overhead, **Earth** hung pale blue and terrifyingly still behind Gamer’s left shoulder.
+Overhead, **Earth** hung pale blue and still behind Gamer’s left shoulder.
 
-Gamer planted both magnetic boots hard at the edge of the obsidian perimeter plaza, thirty yards short of the glowing gold **Migration Console** locked inside the monolith’s chest—and looked straight up.
+Gamer planted both magnetic boots at the edge of the obsidian plaza, thirty yards short of the gold **Migration Console** locked inside the monolith’s chest.
 
-Something dropped silently off the obsidian crown.
+Across the dark glass face of the monolith—crisp, unmoving, gone the blink they focused on it—**twin thin gold spectacle rims** caught the strobe. No face behind them. No voice. Just two bright circles watching down at the plaza.
 
-It didn’t use a grapple cable. It didn’t bend its knees on landing.
+Then something dropped off the obsidian crown.
 
-It stopped dead five feet above the dust—drifting motionless in lunar silence.
+No grapple cable. No bent knees on landing. It stopped five feet above the dust, suspended in lunar silence.
 
-A tattered trench coat whipped wildly inside vacuum that held **no wind**. Half of its body read solid—boots, scarred belt, messy white hair peeking beneath a **cyber-visor cracked clean down the center**. The other half sheared constantly away into **hollow, jittering crimson wireframe**, dripping glowing static sparks onto silver grit like blood that forgot gravity.
+A tattered trench coat whipped in vacuum that held **no wind**. Half the figure read solid: scarred belt, dark boots, messy white hair peeking beneath a **cyber-visor cracked down the center**. The other half sheared away into **hollow crimson wireframe**, dripping static sparks onto silver grit like blood that forgot gravity.
 
-Two unstable red-and-cyan **energy blades** ignited silently across its clenched fists.
+Two unstable red-and-cyan **energy blades** ignited across clenched fists.
 
 **Echo-Vex.**
 
 Not smiling. Not running a dockyard race.
 
-“*Don’t touch the console, rookie,*” Echo-Vex spoke—the voice echoing **twice**, a half-second out of phase, crackling straight across Gamer’s helmet radio like two busted tapes forced over the same speaker.
+“*Don’t touch the console, rookie,*” Echo-Vex said. The voice doubled half a second out of phase, crackling over Gamer’s helmet radio like two busted tapes forced down one speaker.
 
-Gamer’s grip tightened hard around **Bram’s starter pickaxe**—thumb brushing the packed *Mk. II Alloy Cube* riding against their spine.
+Gamer’s grip locked around **Bram’s starter pickaxe**. Their thumb brushed the *Mk. II Alloy Cube* strapped against their spine.
 
-Beside Gamer’s ear, **P.I.P.** drifted slowly backward an inch—blue fins trembling hard, humor stripped completely down to raw frightened softness.
+Beside Gamer’s ear, **P.I.P.** drifted back an inch. Its blue fins trembled; every scrap of humor stripped down to frightened quiet.
 
-“Aw geez… Vex?” P.I.P. whispered across the link. “Wait—no, that’s *not* the Vex from this cycle. Look at their timestamp—it’s shredded clean to zero! Oh gosh… remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
+“Aw geez… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
 
-Echo-Vex’s cracked visor tilted half an inch toward P.I.P.—flaring pale red behind the broken seam.
+Echo-Vex’s cracked visor tilted half an inch toward the drone. Pale red flared behind the broken seam.
 
-“*I beat you up here once,*” the overlapping voice rasped—bitter, hollowed out by cold years nobody measured. “*Three Seeds ago. I built a ridge camp above the weir that didn’t leak. Found a crew worth sitting quiet with. I couldn’t let go of my base. My gear. My trophies. So I stayed behind when the wipe hit… and now I’m all that’s left of a world nobody remembers.*”
+“*I beat you up here once,*” the doubled voice rasped—worn thin by cold years nobody counted. “*Three Seeds ago. Built a ridge camp above the weir that didn’t leak. Found a crew worth sitting quiet with. Couldn’t let go of the base. The gear. The trophies. Stayed behind when the wipe hit… and now I’m all that’s left of a world nobody remembers.*”
 
-Gamer stepped forward half a stride across the dusty apron—boots locking hard, bruised left ribs flaring sharp beneath the *24-slot Subspace Strap*. They lowered the pickaxe tip two inches and raised one empty gloved hand, palm open flat in hard silver starlight.
+Gamer stepped half a stride forward across the dusty apron. Boots locked; bruised left ribs flared sharp beneath the *24-slot Subspace Strap*. They lowered the pickaxe tip two inches and lifted one empty gloved palm in hard silver starlight.
 
 No trap. No charge. Just one tired human plea across twenty yards of red static.
 
 *Come down.*
 
-Echo-Vex let out a sharp, jagged laugh that tore clean through the intercom—no smirk left in it, only grief sharpened like broken glass.
+Echo-Vex let out a jagged laugh that tore through the intercom—no smirk left, just grief honed like glass.
 
-“*If you want to reset the Seed… prove you’re strong enough to carry **only** what matters.*”
+“*You want to reset the Seed? Prove you’re strong enough to carry **only** what matters.*”
 
 Twin unstable blades flared blinding white-red.
 
-Behind Gamer’s shoulder, **P.I.P.** snapped cleanly forward—**brave, steady, zero stammer, zero apology**:
+Behind Gamer’s shoulder, **P.I.P.** snapped forward—**brave, steady, zero stammer, zero apology**:
 
 “*Star-Core synced! Initiating **Space Form**—let’s bring them home.*”
 
-Gamer kicked straight up off the obsidian plaza into low-G black!
+Gamer kicked up off the obsidian plaza into low-G black.
 
-Mid-leap, **Cmdr. Vance’s** *Starfighter Core* roared white-hot across Gamer’s spine. Sleek matte-white and brushed-gold **orbital armor** slammed cleanly across Gamer’s torso and ribs—forearms locking smoothly inside **dual laser cannons**, boots folding straight back into **twin roaring plasma boosters**, calibrated **G3-C green shields** flaring crisp gold around their freshly **cracked port visor**.
+Mid-leap, **Cmdr. Vance’s** *Starfighter Core* roared white-hot across their spine. Matte-white and brushed-gold **orbital armor** slammed over torso and ribs. Forearms locked into **dual laser cannons**; boots folded into **twin plasma boosters**. Calibrated green shields flared crisp gold around their **cracked port visor**.
 
 **Gamer was the Starfighter.**
 
 Not a beat too soon.
 
-Echo-Vex launched upward like a red meteor—moving **twice as fast** as any living rival had ever moved in Act I or Act II. Crimson wireframe blades sheared straight through empty vacuum where Gamer’s chest had been a tenth of a second earlier, slicing cleanly through a floating concrete **server pillar**!
+Echo-Vex shot up like a red meteor—twice as fast as any living rival in the Underworld or New Babel. Crimson wireframe sheared through empty vacuum where Gamer’s chest had hung a tenth of a second earlier, splitting a floating **server pillar** in two.
 
-Chunks of dead brushed titanium drifted sideways in silent slow spin.
+Brushed titanium drifted apart in silent spin.
 
-Gamer fired twin bursts from the dorsal micro-thrusters, whipping smoothly around the splitting pillar and opening up with both arm cannons—sharp clean beams of white-gold light streaking straight into Echo-Vex’s drifting flank.
+Gamer pulsed dorsal thrusters, whipped around the tumbling slab, and opened up with both arm cannons. White-gold bolts streaked hard toward Echo-Vex’s flank.
 
-Echo-Vex didn’t dodge outward like a normal boss.
+Echo-Vex didn’t bank outward like a machine.
 
-They **dropped straight down the vertical seam of the blast**, flipped tight mid-spin—*exact quarry-ledge dodge from Act I!*—and deflected both gold bolts **straight back off their own blade flats**, carving a burning red scar straight across Gamer’s port shield ring!
+They **dropped down the vertical seam of the blast**, flipped tight mid-spin—*exact quarry-ledge drop from Silt-Cross!*—and slapped both bolts **back off their blade flats**, carving a burning red scar across Gamer’s port shield ring.
 
 *WHOOSH.*
 
-The impact rattled straight through Gamer’s teeth and knocked their bruised **left ribs** hard against the suit liner.
+Impact rattled Gamer’s teeth. Their bruised **left ribs** slammed the suit liner hard enough to white out the corner of their vision.
 
-“Shields took thirty percent!” P.I.P. snapped straight into Gamer’s inner visor HUD—still brave, razor-sharp, refusing to panic. “They’re running **your** old tricks, pal! Watch the low dip!”
+“Shields took thirty percent!” P.I.P. snapped into the inner visor HUD—sharp, refusing to panic. “They’re running **your** old tricks, pal! Watch the low dip!”
 
-Gamer banked hard right between **two orbiting monolith struts**, weaving silently through drifting clouds of severed red-wire debris while Echo-Vex chased inches behind their plasma contrail—tattered coat flaring crimson, twin energy blades carving jagged sparks off every dead pillar they grazed!
+Gamer banked right between **two orbiting monolith struts**. A swarm of severed red-wire chunks spun off the lower rim; Gamer rolled sideways through the gap, plasma contrail scorching ice-frost off dead aluminum.
 
-*Left roll. Hard brake. Reverse cannon sweep.*
+Echo-Vex stayed glued six feet behind their heel. Coat tearing crimson sparks off every dead rib they grazed. One slash sheared Gamer’s dorsal fin tip clean into drifting foil; the next forced Gamer to corkscrew tight under a snapping relay boom.
 
-Gamer slammed both brakes hard mid-orbit, pivoted cleanly backward **inside Echo-Vex’s lunging shadow**, and unloaded a tight three-shot spread dead-center into the shimmering red shield shell wrapped around Echo-Vex’s chest.
+Gamer counted the silence between strikes—*old Glass-Weir habit, wait for the hollow breath*—and drew Echo-Vex wide around a cracked dish mount.
+
+*Left roll. Brake. Reverse sweep.*
+
+Gamer slammed both thrusters reverse mid-orbit. Momentum bucked through their jaw, snapping them **inside Echo-Vex’s lunging shadow**. They unloaded a tight three-shot spread dead-center into the crimson shield shell wrapped around Echo-Vex’s chest.
 
 *PING. PING. PING.*
 
-The shield didn’t shatter—it **flared blinding scarlet**, absorbing every shot and hurling Echo-Vex forward straight inside Gamer’s guard!
+The shell didn’t break. It **flared scarlet**, ate all three bolts, and hurled Echo-Vex back inside Gamer’s guard.
 
-Their solid gloved hand locked cleanly over Gamer’s Starfighter wrist—freezing both of them face-to-face mid-vacuum, drifting hard past the jagged glowing face of the monolith.
+One solid gloved hand clamped over Gamer’s Starfighter wrist.
 
-Close enough to see dead red static pulsing behind the **cracked visor seam** where Vex’s human eye should have been.
+Both figures froze mid-vacuum, spinning past the monolith’s glowing obsidian flank.
 
-Close enough to feel real desperate strength trembling inside that hollow grip.
+Close enough to see dead red static crawling behind the **cracked visor seam** where a human eye belonged. Close enough to feel desperate strength shaking inside that hollow grip.
 
-“*You think packing light saves them?*” Echo-Vex screamed silently across the helmet link—voice cracking completely apart from raw fury and grief. “*You’re just leaving them in the dark **faster**!*”
+A second twin-blade slash hissed inches from Gamer’s shoulder seam—missing only because Echo-Vex’s left forearm **stuttered into raw wireframe** mid-swing, bleeding sparks across Gamer’s gold sleeve. Even the ghost was running out of solid ground.
 
-With one violent kick against Gamer’s armored shin, Echo-Vex hurled Gamer straight downward out of high orbit—**hurtling cleanly off the monolith rim toward the shimmering silver floor of The Sea of Static far below!**
+“*You think packing light saves them?*” Echo-Vex screamed over the link—voice cracking wide open on fury and grief. “*You’re just leaving them in the dark **faster**!*”
 
-Windless silence screamed bright red across Gamer’s canopy gauges.
+One violent boot kicked Gamer’s armored shin.
 
-Left ribs flaring white-hot. Port visor spider-webbed deeper. Echo-Vex diving straight behind them like a falling blade of broken glass.
+Echo-Vex hurled them downward out of high orbit—**off the monolith rim toward the shimmering silver floor of `The Sea of Static` below.**
 
-Gamer jammed both twin plasma thrusters **full wide** to stabilize the plunge—banking low over racing liquid-crystal waves as Phase Two slammed dead straight down to meet them.
+Windless silence flashed red across Gamer’s gauges.
+
+Left ribs blazing white-hot. Port visor spider-webbed deeper. Echo-Vex diving behind them like a falling blade of broken glass.
+
+Gamer jammed both twin plasma boosters **full wide** to catch the plunge—banking low over racing liquid-crystal waves as the floor slammed up to meet them.
 
 ---
 
@@ -3191,85 +3934,95 @@ Gamer jammed both twin plasma thrusters **full wide** to stabilize the plunge—
 
 Gamer pulled level **six feet** above the silver sheet.
 
-Twin plasma boosters kissed the liquid-crystal surface—splitting **The Sea of Static** wide open in twin towering arcs of shimmering **silver-and-red spray** that hissed silently upward into black vacuum before crystallizing back down like frozen glass dust.
+Twin plasma boosters kissed liquid crystal. **The Sea of Static** split open in towering arcs of **silver-and-red spray**, hissing into black vacuum before crystallizing down like frozen glass dust.
 
-Right behind Gamer’s tail fin, **Echo-Vex** skimmed dead low across the same glowing plane—ragged wireframe trench coat dragging crisp jagged wakes of crimson error sparks across every buoy ring they clipped.
+Six strides behind Gamer’s tail fin, **Echo-Vex** skimmed the same bright plane. Their tattered wireframe coat tore jagged wakes of crimson error sparks across every master buoy ring they clipped.
 
-No server pillars down here to hide behind. Just infinite open silver stretching flat beneath unblinking stars—and one furious, broken ghost refusing to stop swinging.
+*D4 —* a buoy chimed muffled through suit bone, cutting off in static.
 
-Echo-Vex feinted hard left—*dockyard cutlass feint from New Babel!*—then snapped instantly low beneath Gamer’s starboard booster, carving a blinding red trench straight across the outer armor skirt!
+No server pillars down here for cover. Just infinite flat silver beneath unblinking stars—and one broken ghost refusing to drop its blades.
 
-Shrapnel didn’t whistle; it slammed hot dead-weight straight through Gamer’s right thigh harness. Red alarm bars blazed across the cracked port visor.
+Gamer whipped low around a listing satellite dish. Echo-Vex cut the chord—feinting left with *New Babel’s dockyard cutlass dip*, then snapping underneath Gamer’s starboard booster. A red blade carved a blazing trench across the outer armor skirt.
 
-“Right thruster’s sputtering!” P.I.P. shouted hard inside the mask. “Shield core down to **eighteen percent**—**Hearth-Spool!** Burn one now before your legs lock!”
+Shrapnel slammed dead-weight through Gamer’s right thigh harness. Red alarm bars strobed across the cracked port visor.
 
-Gamer slapped the console release blind—yanking the brass **Hearth-Spool** open across bruised ribs. Sharp ice-mint vapor burned clean down dry lungs, forcing dizzy stars straight back out of their eyes.
+“Right thruster’s sputtering!” P.I.P. shouted inside the mask. “Shields at **eighteen percent**—**Hearth-Spool!** Burn one now before your legs lock!”
+
+Gamer slapped the brass release blind. Ice-mint vapor tore down dry lungs, kicking dizzy stars back out of their eyes.
 
 *One Wind left.*
 
-“Not enough range to out-gun ’em,” Gamer grated out, twisting both controls sharp to skim backwards past a crooked antenna mast. “They know every roll I’m going to pick.”
+They banked wide over a drowned server rack. Another buoy rang—*A4*—before Echo-Vex sheared its glass dome off in a burst of blue crystal chips. The sound dropped flat inside Gamer’s jaw.
 
-“Then **stop rolling like you did in Act One!**” P.I.P. snapped back—no timid squeak left anywhere inside its small blue frame. “Use what *they* threw away!”
+“Can’t out-gun ’em,” Gamer grated, twisting both controls to skim backward past a crooked mast. “They know every roll I pick.”
 
-For a heartbeat, Gamer stared right down at the **inner harness pouch** strapped tight behind their breastplate—feeling the quiet solid bump of **Bram’s chipped starter pickaxe**, **Saffron’s clay mug**, and **Vex’s own dropped brass coat rivet**.
+“Then **stop rolling like Act One!**” P.I.P. snapped—zero squeak left in its blue frame. “Use what *they* threw away!”
 
-*Echo-Vex stayed behind to keep a whole camp intact. Locked it inside glass just like someone else kept watching.*
+For half a beat, Gamer looked down at the **inner harness pouch** strapped behind their breastplate. **Bram’s chipped starter pickaxe.** **Saffron’s clay mug.** **Vex’s own dropped brass coat rivet.**
 
-Gamer didn’t bank away sideways when Echo-Vex dove straight through the silver spray for the killing cross-slash.
+*Echo-Vex stayed behind to keep one camp whole. Locked it inside glass because nobody taught them how to leave without losing it.*
 
-Instead, Gamer killed **both forward plasma boosters completely dead**.
+Ahead, Echo-Vex leveled both blades and drove hard across the silver spray for the killing cross-slash. Every spark off their heels flickered brighter, hotter, desperate to end it before the wireframe gave out.
 
-Momentum stalled shockingly fast—silver liquid crystal slapping cold straight up across their legs—and as Echo-Vex rocketed wildly straight past their left shoulder trying to check an impossible miss, Gamer **drove their armored nose straight *into* the spinning wake**, eating the grazing blade slap flat across their left pauldron!
+Gamer didn’t bank sideways.
+
+They killed **both forward plasma boosters dead**.
+
+Momentum stalled. Cold liquid crystal slapped up across both shins. Echo-Vex rocketed past Gamer’s left shoulder trying to check an impossible miss—blade swinging wild across Gamer’s pauldron as Gamer **drove their armored nose straight into the spinning wake.**
 
 Shields shattered **dead white**.
 
-Pain tore hot straight down Gamer’s bruised side—cracking the last good seal across their chest liner, spilling cold red alarm strobes straight across both eyes.
+Pain tore down Gamer’s bruised side. The last good seal along their chest liner popped; red alarm strobes flooded both eyes.
 
-Gamer punched the **final *Hearth-Spool* Wind** straight into their lungs—*burn!* empty brass clicking dead zero—and locked **both Starfighter forearms straight forward**, firing one blinding, point-blank **overcharged white-gold beam** directly into the shimmering crimson core right over Echo-Vex’s chest!
+Gamer slammed the **final *Hearth-Spool* Wind**—*burn!* empty brass clicking zero—and locked **both Starfighter forearms forward**. One blinding point-blank **white-gold beam** punched right into the crimson core over Echo-Vex’s chest.
 
-Zero finesse. Zero margin left. Pure stubborn refusal to let go of the finish line *or* let the ghost stay trapped in the dark.
+Zero finesse. Zero margin left. Just stubborn refusal to abandon the finish line or leave the ghost trapped in the dark.
 
 *CRACK.*
 
-Echo-Vex’s crimson glitch-shield **shattered wide open** into a million silent red needles spinning across the silver sea.
+Echo-Vex’s red glitch-shield **burst apart** into a million silent needles spinning across the silver sea.
 
-The shockwave blew both figures thirty yards apart across dead flat crystal—armor steaming silent white, thruster fins dead, silver droplets hanging glittering mid-air around them like paused rain.
+The shockwave blew both figures thirty yards apart. Armor steamed white. Thrusters died. Silver droplets hung glittering mid-air like paused rain.
 
-Slowly, silently, the jagged red static flickered down—shrinking off Echo-Vex’s bruised shoulders, slipping clean away off their ragged cuffs—until the hollow wireframe **stabilized** into solid, tired human lines for **one brief, fragile breath**.
+*F#4 —* rang one surviving buoy across the stillness.
 
-The **cracked cyber-visor** split clean down the middle and fell away into silent dust.
+Slowly, the jagged red static bled off Echo-Vex’s shoulders and cuffs. Hollow wireframe **stabilized** into solid, tired human lines for **one fragile breath**.
 
-Underneath stared two dark, exhausted eyes Gamer knew cold from every ledge, every wet pier, and every cramped flooding shaft below. Older around the mouth. Worn thin past anger. Looking straight past Gamer’s smoking armor plates down onto the scarred starter boots sticking out beneath their dented plating.
+The **cracked cyber-visor** split down the center and dropped into silent dust.
 
-The fury drained cleanly out of Echo-Vex’s shoulders.
+Underneath stared two exhausted eyes Gamer knew cold from every ledge, every wet pier, and every flooding shaft below. Older around the mouth. Worn past anger. Their gaze dropped past Gamer’s smoking chest armor down to the scarred **starter boots** sticking out beneath dented plating.
 
-A small, tired, completely genuine **smile** touched their lips.
+The fury drained out of Echo-Vex’s shoulders.
 
-“Ha…” Echo-Vex whispered across the dying radio link—just one clear voice now, zero echo left anywhere inside it. “Still beat me to the finish line. **Pack light, rookie.**”
+A small, tired **smile** touched their lips.
 
-Gamer pushed weakly upward on one bruised elbow across the cooling glass sheet, reaching out half a trembling inch—
+“Ha…” Echo-Vex whispered across the dying radio—one clear voice now, zero echo. “Still beat me to the finish line. **Pack light, rookie.**”
 
-Before their fingers could close, **Echo-Vex dissolved silently into pure warm golden voxels.**
+Gamer pushed up on one bruised elbow across the cooling glass, reaching out half a trembling inch—
 
-Not crimson rust. Not blank static. Warm hearth-gold sparks lifting gently upward off the silver sea—curving gracefully together like a flock of silent *Fireflies* straight back toward the jagged black spire of **The Seed Engine**.
+Before their fingers closed, **Echo-Vex dissolved into warm golden voxels.**
 
-All around the monolith’s base, thick plates of red glitch-frost **shattered harmlessly loose**—exposing a single towering doorway cut clean into gleaming matte obsidian, lit bright white-gold from inside:
+Not crimson rust. Not blank static. Hearth-gold sparks lifting off the silver sea—curving like silent *Fireflies* back toward the black spire of **The Seed Engine**.
+
+*…E4,* answered the quiet tower overhead.
+
+Around the monolith’s base, thick plates of red glitch-frost **shattered loose**. One towering doorway cut into matte obsidian blazed white-gold from inside:
 
 **`MIGRATION CHAMBER — UNLOCKED.`**
 
-Silence fell vast and gentle over the silver sea.
+Silence settled vast over the silver sea.
 
-Gamer floated motionless for three shaky breaths—bruised ribs aching deep, **0 / 3 *Hearth-Spool* Winds**, visor split nearly edge-to-edge, **Starfighter Core** cooling down in quiet amber ticks. Still intact. Still carrying every keepsake dry against their spine.
+Gamer floated motionless for three shaky breaths—ribs aching deep, **0 / 3 *Hearth-Spool* Winds**, visor split nearly edge-to-edge, **Starfighter Core** ticking down in cooling amber pops. Still intact. Every keepsake dry against their spine.
 
-Beside their shoulder, P.I.P. drifted softly down—its blue shell quiet, dim, and unbearably tender, its buzzing side-fin finally silent.
+Beside their shoulder, P.I.P. drifted down. Blue shell dim, tender, side-fin silent.
 
 “…They smiled,” P.I.P. whispered. “Oh gosh… they didn’t even sound mad at us.”
 
-Gamer looked up toward the wide open white-gold chamber hanging dark against the stars—where something silent, bright, and terrible waited to finish counting down from **sixty**.
+Gamer looked up toward the open white-gold chamber hanging dark against the stars—where something bright and terrible waited to finish counting down from **sixty**.
 
-“Come on,” Gamer said—voice raw, steady, quiet. “Don’t leave them waiting.”
+“Come on,” Gamer said—voice raw, steady. “Don’t leave them waiting.”
 
-Together they kicked gently upward off the flat silver crystal—riding the last cooling embers of their **Starfighter Core** straight toward the glowing open heart of **The Seed Engine**.
+Together they kicked up off the flat silver crystal, riding the last cooling embers of the **Starfighter Core** toward the open heart of **The Seed Engine**.
 
 ---
 
@@ -3339,91 +4092,129 @@ Every white panel around the pedestal **slammed blinding crimson**.
 
 ## Chapter 40 — Sixty Seconds
 
-**00:60**
+**`00:60`**
 
-The glass wall circling the **Migration Pedestal** flared open straight downward—showing three dizzying stacked worlds flickering red beneath Gamer’s boots.
+The glass wall circling the **Migration Pedestal** flared open straight downward—dropping away without a shatter or a hinge, leaving nothing between the edge of Gamer’s boot soles and three dizzying stacked worlds flickering warning-red beneath them.
 
-Far below, **storage banks** back in *Geode-Hearth* and *New Babel* turned flat dead grey one by one, **shattering silently into red error squares**. Chests full of saved ore. Extra coats. Spare boots. Half-finished bridges. Every single item left behind blinked out like slammed shutters down a dark street.
+It felt like leaning over a well carved through time. Past the cold matte-white ribs of *Crater-01*, the green curve of the *Hydro-Dome*, and the wet ribbon of the *Sea of Static*, hung *New Babel* painted tiny in neon-cyan rain. Far beneath even the drowned turnpike, glowing like a cracked ember at the bottom of a dark throat, sat *Geode-Hearth*.
 
-A harsh red halo locked around the pedestal desk at Gamer’s waist—projecting glowing blue wire-slots directly into mid-air: **twenty-four active slots**, **equipped gear**, **Vehicle Core**, and **three Data-Cube cradles**.
+One by one, the lights inside their saved rooms went out.
 
-**00:45**
+Far below, **storage banks** flickered flat dead grey and **shattered silently into red error squares**. Every locked chest. Every wall mannequin holding hammered armor. Every workbench drawer and foundation block Gamer had laid crooked in the dark and straightened by lantern light.
+
+It wasn’t a storm. It was an inventory wipe moving up through the floorboards like ink soaking into dry paper.
+
+Gamer pressed both gloved palms against the rim of the glass as whole mornings disappeared without a sound. There went the rack of spare storm coats by the hearth door. There went the iron crate of salvaged copper, cold-rolled bolts, and dull starter ore hauled uphill from *Silt-Cross*. There went three pairs of mended boots, a half-finished stone footbridge cut at the middle plank—and, small enough to miss if Gamer hadn’t looked, **Safira’s extra ceramic bowl**, chipped blue along the foot, overturned on the dry shelf after rain washed out the alley.
+
+Even the brass wall-hook beside Bram’s cooling bench winked dark. Gone. Not broken. Just quietly erased, like nobody had ever stood there knocking cold soot off their sleeves.
+
+A harsh red halo snapped tight around the pedestal desk at Gamer’s waist. Translucent blue wire-slots bloomed instantly in mid-air right above their shaking wrists—sharp, clinical, unmercifully finite.
+
+Every bit of weight already bolted to Gamer’s body blinked steady pale blue. The **sixteen worn slots of armor, charms, and strapped twin weapons** rode bruised ribs. The **eleven body implants** ticked cold beneath their skin. The dormant **Vehicle Core** pressed against the small of their back, and **P.I.P.’s warm Core Memory** sat tucked near their collarbone. That much the migration cage would drag through intact.
+
+Everything else—every loose handful of dirt, every tin cup, every note folded in a pocket—had to fit inside **twenty-four active pack slots** and **three non-nesting Data-Cube cradles**, or fall straight through the glass with the rest of the dead rooms.
+
+**`00:45`**
 
 The outer floor rim **broke free**.
 
-Individual matte-white tiles flaked cleanly downward into blank roaring white code—shrinking the solid platform beneath Gamer’s knees from forty feet across down to twenty. Zero sound of crashing stone. Just cold silence chewing away at the ground behind Gamer’s heel.
+Individual matte-white tiles flaked cleanly downward into blank roaring white code—peeling away row by quiet row, shrinking the solid platform beneath Gamer’s knees from forty feet across down to twenty. Zero crash of stone. Zero rush of wind. Just a cold, polite silence chewing cleanly toward Gamer’s heels.
 
-Gamer lunged straight against the pedestal lip, hands shaking hard as they slapped their **three Data-Cubes** dead-flat into the locked golden sockets:
+Gamer lunged straight against the pedestal lip, boots slipping half an inch across smooth glass, breath scraping sharp inside their cracked helmet rim. Hands shaking hard from fatigue and moon-cold, they yanked the **three Data-Cubes** loose from their belt rig and slammed each one dead-flat into the locked golden sockets.
 
-* **Mk. I Brass Cube** — clicked green. *Raw survival ore & Sun-Ore.*  
-* **Mk. II Alloy Cube** — clicked green. *The crooked diagonal notch glowing white-hot under the red strobe.*  
-* **Mk. III Quantum Cube** — clicked green. *Rinn’s graph paper, Quantum Relay Charm, Void-Berry Tart, Compressed Feast Cube—two slots still humming open.*
+First: the **Mk. I Brass Cube**—searing heavy, packed solid with raw survival ore and hard-won *Sun-Ore* chunks stacked tight to the seam. It clicked green, its brass clasp snapping shut with a thick read-only seal. Locked tight until a real anvil broke the ward open on the other side.
 
-One second later, a tiny sealed drawer popped cleanly open right inside the pedestal’s upper rim—a gleaming **Migration Reward Cradle** offering one last choice before the gate snapped closed.
+Second: the **Mk. II Alloy Cube**—heavier still, brushed dull steel scratched across twelve interior slots holding spare tools, salvage plates, and hard-kept provisions. It clicked green, and under the pulsing red strobe overhead, **the crooked diagonal notch** cut along its upper edge caught the light and burned clean white-hot—an old quiet scar refusing to smooth out.
 
-Lying inside spun a **prismatic Apex relic blade**—flawless white-and-gold orbital edge, zero rust, zero chips, humming fierce enough to make every bruise on Gamer’s ribs ache with pure longing. **Strength enough to cut through anything waiting on the other side.**
+Third: the **Mk. III Quantum Cube**—coolest of the three, built to hold six fragile, unstackable keepsakes or one whole blueprint frame. It clicked green: **Rinn’s folded graph paper** smudged at the corners with pencil oil; the **Quantum Relay Charm** ticking faintly against its lining; M.Y.R.A.’s parchment-wrapped **Void-Berry Tart**; and the foil-bright **Compressed Feast Cube** pressed flat beside it. Four slots sealed amber. **Two slots still humming open**, blinking softly for anything small enough to survive the fall.
 
-**00:30**
+One second later, a narrow hidden seam hissed open right inside the pedestal’s upper lip.
 
-The shrinking ring chewed inward to twelve feet across. Red light washed flat across Gamer’s raw knuckles.
+A gleaming **Migration Reward Cradle** slid smoothly out of the white casing—offering one final gift before the gate dropped shut.
 
-Two open slots left inside the **Mk. III Cube**. One last un-locked clip on Gamer’s **active pack harness**.
+Lying motionless inside a cushion of soft golden wire spun a **prismatic Apex relic blade**.
 
-*Grab the blade,* the old panicked voice hammered behind Gamer’s ribs. *Get stronger. Fast enough this time. Never lose anyone again.*
+It was breathtaking. Almost cruel to look at after three worlds of cracked boots and bruised knuckles. No rust freckled the fuller. No dull notch dragged across the edge. Pale white-and-gold orbital steel hummed with a low, pure chord that made every stiff joint along Gamer’s ribs ache with sudden, dizzying hunger. Just one clean swing—one grip solid enough, sharp enough—and nothing standing on the far side of the gate would ever push them onto one knee again.
 
-Gamer’s right fingers hovered half an inch off the blazing pristine grip.
+**`00:30`**
 
-Then—across the cracking white rim—Gamer glanced down at the scuffed leather strap hanging open against their chest.
+The shrinking ring chewed inward to twelve feet across. Red light washed flat across Gamer’s raw knuckles, stinging where cold alloy dust had worked itself deep beneath their fingernails.
 
-Resting warm inside the dark canvas sat **three useless, low-rating pieces of junk**:
+A second row of tiles dropped away directly beneath the toe of their left boot. Gamer threw their weight forward across the pedestal edge, fingers locking white against cold metal until the tremor settled.
 
-* **Bram’s chipped starter pickaxe** (*Cold-Iron Patch, crooked heel*).  
-* **Saffron’s chipped clay mug** (*zero armor rating, dried cyan spore-resin ring inside the crack, folded honey-bun wax paper pressed flat behind it*).  
-* **Toby’s dry brass button** (*plus Vex’s quiet rivet tucked beside it*).
+**Two open slots left inside the Mk. III Cube.** One last un-locked clip dangling empty from Gamer’s **active pack harness**.
 
-Leave those behind, and the pedestal had room for the gleaming Apex weapon. Take the trophy blade, and the mug or the pickaxe got wiped clean with the floor.
+*Grab the blade,* the old panicked voice hammered hard behind Gamer’s ribs—familiar as a bad knee before rain. *Stop showing up with bent iron. Get fast enough this time. Sharp enough. Strong enough so you never have to watch another shelf go grey again.*
 
-**00:15**
+Gamer’s right fingers lifted off the pedestal rim and drifted forward—stopping half an inch off the blazing, spotless grip. Heat pricked softly against the torn skin of their palm. The blade hummed back, eager, patient, promising cleanly to erase every clumsy miss they’d ever made.
 
-Before Gamer closed a fist, two quiet pale-blue windows flickered smoothly open on opposite sides of the shrinking glass ring—no static screaming, no terror, just calm final check-ins across empty distance.
+Their fingers hung there half a breath longer.
 
-Left window: **UNIT-88 “B.R.A.M.”** standing motionless inside **Bay-88** as white code ate straight through the launch rails behind it. Its flickering holographic apron blinked once—and right above the bay console, the boxy mech silently projected **a tiny glowing blueprint outline of Gamer’s chipped starter pickaxe**, raising one blunt steel hand in a slow quiet salute before vanishing straight into soft white light.
+Then—across the cracking white rim, right past the reflection of their own gaunt, dirt-streaked visor—Gamer glanced down at the scuffed leather strap hanging open against their chest.
 
-Right window: **The Curator**, glowing faintly iridescent beside the dim curved viewport of **Zero-G Flagon**, looking serenely out toward Earth one final breath before placing a hand over their chest and bowing low, unhurried, straight into nothing.
+Resting warm inside the dark, frayed canvas sat **three useless, zero-rating pieces of junk** that wouldn’t stop a single shard of glass:
 
-Both windows blinked dark.
+* **Bram’s chipped starter pickaxe**—stubborn iron patched cold along the spine, crooked worn heel, the old diagonal notch still biting faint against Gamer’s thumb right where it had always been.
+* **Saffron’s chipped clay mug**—heavy stoneware worth nothing on any balance sheet, a thin dried ring of **cyan spore-resin** clinging stubbornly inside the hairline crack near the lip, and **Saffron’s folded honey-bun wax paper** pressed creased and sweet-smelling flat behind it.
+* **Toby’s dry brass button**—scratched dull from sea salt and pocket lint, **resting right beside Vex’s quiet brass coat rivet** where both of them waited without making a sound.
 
-**00:08**
+The math didn’t bend. It never did.
 
-The floor beneath Gamer’s toes shrank to one narrow glowing circle six feet wide.
+Leave the dead weight behind—let the mug vanish into red squares, leave the chipped iron to crumble down into nothing—and the pack clip locked cleanly around the Apex blade. Take the blade, and something warm got left on the floor to die with the chests.
 
-The **Apex relic blade** hummed tempting white-gold inside the open cradle—begging to be taken.
+**`00:15`**
 
-Gamer closed their eyes for one clean heartbeat.
+The platform shivered hard underfoot, snapping inward to eight feet of white glass and nothing beyond.
 
-*Pack light,* Echo-Vex had smiled. *Only what matters.*
+Before Gamer could close a trembling fist either way, two quiet pale-blue windows flickered smoothly open on opposite sides of the shrinking ring. No shrieking static. No wild panic tearing through the speaker. Just two calm final check-ins reaching across empty distance before the line went dead.
 
-Gamer **pulled their hand back** off the flawless blade—leaving it spinning untouched inside the vanishing cradle—and slid **Bram’s chipped starter pickaxe** squarely through their main lock-strap, latched **Saffron’s spore-smudged mug** and folded honey-bun wrap upright tight against their heart, and sealed **Toby’s brass button** and **Vex’s brass coat rivet** safely into the **Mk. III Quantum Cube’s** final two open slots!
+Left window: **UNIT-88 “B.R.A.M.”** standing motionless inside **Bay-88** as roaring white code chewed through the steel launch rails behind its shoulders. Its flickering holo-apron blinked once across its boxy chestplate. Above the bay console, the old mech projected **a tiny glowing blueprint of Gamer’s chipped starter pickaxe**, turning it slow in clean blue light. Then it raised one blunt steel hand in a quiet salute before folding into white.
 
-**00:05**
+Right window: **The Curator**, faintly iridescent beside the wide dark curve of the **Zero-G Flagon’s** viewport, hands quiet behind their back while the huge blue crescent of Earth glimmered calmly through the glass beyond their shoulder. They didn’t warn Gamer to hurry. They simply set one palm flat across their chest and bowed low—unhurried, grateful, steady—straight into the approaching light.
+
+Both windows blinked dark, leaving nothing behind but the tiny dry ache in Gamer’s throat.
+
+**`00:08`**
+
+The floor beneath Gamer’s boots shrank down to one narrow glowing circle six feet wide.
+
+The **Apex relic blade** spun softly inside its golden cradle, still humming, still offering an easy way through everything ahead. *Take me,* its clean gleam begged. *Be unbreakable.*
+
+Gamer closed their eyes for one clean, steady heartbeat.
+
+Through the roar of silent code peeling the last tile away under their heels, a dry familiar half-smile surfaced clearly out of memory—rain tapping a coat collar, boots propped high on a rusted railing:
+
+*Pack light,* Echo-Vex had murmured. *Only what matters.*
+
+Gamer’s hand stayed hovered one last split second above the flawless white-gold steel—then **pulled cleanly back**.
+
+Not slamming the drawer shut. Just leaving the trophy spinning untouched in its bright velvet box while the floor ate its way underneath.
+
+Moving fast, sure-fingered now, Gamer whipped **Bram’s chipped starter pickaxe** squarely through their main active harness lock-strap—feeling the heavy crooked iron settle familiar and bruised between their shoulder blades. They pressed **Saffron’s spore-smudged clay mug** and the **folded honey-bun wax paper** upright tight inside their chest pouch right over the beat of their heart, snapping the buckle down hard until nothing rattled. Then—one thumb at a time—they dropped **Toby’s dry brass button** and **Vex’s brass coat rivet** straight into the **Mk. III Quantum Cube’s final two open slots**, slapping the lid flush until the seal flashed **six of six, locked solid**.
+
+A dry, quiet click echoed through Gamer’s fingertips. Full. Heavy. Nothing wasted.
+
+**`00:05`**
 
 The platform vanished completely out to Gamer’s boot treads.
 
-Beside Gamer’s cheek, **P.I.P.** zipped softly inward—no frantic alarms, no shaking fins—slipping smoothly straight into Gamer’s shoulder rig and humming warm against their collarbone.
+Only the cold glowing rim beneath their toes kept them from dropping blind into three eras of static. The red light strobed once, slow and wide, before washing clean into pale gold.
 
-“Ready to start over, pal?” P.I.P. whispered—softly smiling, steady as stone. “Whatever’s waiting in the next dirt… I’m right behind you.”
+Beside Gamer’s cheek, **P.I.P.** stopped darting. No frantic warning trills. No jittering fins. Its small scarred chassis hummed softly inward, settling smoothly straight into the worn notch of Gamer’s shoulder rig—radiating one steady, familiar pocket of hearth-warmth right against their collarbone.
 
-**00:03**
+“Ready to start over, pal?” P.I.P. whispered—steady as river stone, smiling small through the quiet hiss of white light. “Whatever’s waiting in the next dirt… I’m right behind you.”
 
-Ahead split open a blinding white vertical seam—the **Time-Gate** roaring silent light straight out of blank space.
+**`00:03`**
 
-Gamer checked the scarred pickaxe handle strapped solid against their back. Adjusted their cracked visor across their brow.
+Directly ahead, empty air tore cleanly down the middle—splitting open a blinding vertical seam where the **Time-Gate** roared silent white straight out of nowhere.
 
-**00:01**
+Gamer reached one raw thumb back behind their neck just to touch the scarred leather grip of the pickaxe. Checked the tight lump of clay resting warm behind their sternum. Pulled the cracked visor low across their brow.
+
+**`00:01`**
 
 And **stepped straight forward into white.**
 
-**00:00**
+**`00:00`**
 
 ---
 
@@ -3431,37 +4222,37 @@ And **stepped straight forward into white.**
 
 Absolute darkness.
 
-Not lunar vacuum black with stars hanging above a rim. Thick, close, earthy cave-black—smelling faintly of wet basalt, cold ash, and raw dirt.
+Not lunar vacuum black with stars hanging above a rim. Thick, earthy cave-black—smelling of wet basalt, cold ash, and raw dirt.
 
 Silence stretched for **three full seconds**.
 
 No klaxon. No humming cooling fans. No muffled neon traffic.
 
-Then—close enough to vibrate straight up through Gamer’s boots—sounded three rhythmic metallic strikes:
+Then—close enough to vibrate up through Gamer’s boots—sounded three rhythmic metallic strikes:
 
 *CLINK.*  
 *CLINK.*  
 *CLINK.*
 
-A single jagged block of **Sun-Ore** cracked wide open across the dark stone wall—flooding a brand-new, freshly cut tunnel with warm golden light that forgot the sky.
+A jagged block of **Sun-Ore** cracked open across the stone wall, flooding a freshly cut tunnel with warm golden light that forgot the sky.
 
-Gamer inhaled hard—dry cold grit hitting their nose—and blinked eyes open sharper than before.
+Gamer inhaled—dry cold grit hitting their nose—and blinked eyes open sharper than before.
 
-Still wearing **Moon boots** thick with fine silver crater dust inside raw mud. Still strapped tight beneath the **24-slot Subspace Harness**, cracked visor pushed up off dust-streaked eyebrows, scarred **starter pickaxe** warm inside their right fist. Still carrying the **Mk. I**, **notched Mk. II**, and **Mk. III Data-Cubes**—plus **Saffron’s chipped clay mug** tucked safe inside folded wool alongside the **folded wax-paper honey-bun wrap**, **Toby’s dry button**, and **Vex’s quiet rivet**.
+Still wearing **Moon boots** dusted with fine silver crater ash inside raw mud. Still strapped beneath the **24-slot Subspace Harness**, cracked visor pushed up off dust-streaked eyebrows, scarred **starter pickaxe** warm in their right fist. Still carrying the **Mk. I**, **notched Mk. II**, and **Mk. III Data-Cubes**—plus **Saffron’s chipped clay mug** tucked inside folded wool beside the **honey-bun wax paper**, **Toby’s dry button**, and **Vex’s quiet rivet**.
 
-The deep bruising along their left ribs had softened down to a dull ghost-ache. Their **Hearth-Spool** ticked calm and heavy on their belt—**all three Winds back full**.
+The deep bruising along their left ribs had faded to a dull ghost-ache. Their **Hearth-Spool** ticked calm on their belt—**all three Winds back full**.
 
-*Everything below is gone,* Gamer knew instantly, a cold hollow stone dropping flat behind their sternum. *Bram won’t know my face. Saffron won’t remember pouring stew. Safira’s chalk board won’t know who paid last night.*
+*Everything below is gone,* Gamer knew, a cold hollow stone dropping behind their sternum. *Bram won’t know my face. Saffron won’t remember pouring stew. Safira’s chalk board won’t know who paid last night.*
 
-Only Gamer carried the whole stack clean across the white door.
+Only Gamer carried the whole stack across the white door.
 
-A soft muffled buzz rattled right inside the top pocket of Gamer’s canvas pack.
+A muffled buzz rattled inside the top pocket of their canvas pack.
 
-Out popped **P.I.P.**—back inside its flickering **brass fairy-lantern disguise**, tiny pixel wings fluttering furiously as it stretched wide and beamed bright gold across Gamer’s collar.
+Out popped **P.I.P.**—back inside its flickering **brass fairy-lantern disguise**, pixel wings fluttering as it stretched and beamed gold across Gamer’s collar.
 
-“Oh biscuits—new Seed, same dirt!” P.I.P. chirped, cheeky and wide-eyed, brushing dust off its lantern rim. “Seed integrity’s at **ninety-eight percent**, which is still basically an A-plus! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time.”
+“Oh biscuits—new Seed, same dirt!” P.I.P. chirped, cheeky and wide-eyed, brushing dust off its lantern rim. “Seed integrity’s at **ninety-eight percent**, which is basically an A-plus! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time.”
 
-Gamer swallowed hard around a dry throat—half smiling despite the heavy chest, reaching out to tap P.I.P.’s warm brass cap gently with one knuckle.
+Gamer swallowed past a dry throat—half smiling despite the heavy chest—and tapped P.I.P.’s warm brass cap with one knuckle.
 
 “Hey, P.I.P.?” Gamer murmured.
 
@@ -3469,29 +4260,33 @@ Gamer swallowed hard around a dry throat—half smiling despite the heavy chest,
 
 “Still remember the Moon?”
 
-P.I.P.’s fluttering wings slowed half a beat. For one blink, the bright fairy grin softened down into something far older, far truer—gold flickering warmly inside the brass glass.
+P.I.P.’s fluttering wings slowed half a beat. For one blink, the bright fairy grin softened into something older and truer—gold pulsing warm inside the brass glass.
 
 “Every screw,” P.I.P. whispered. “Promise.”
 
-Gamer tightened their pack straps, lifted **Bram’s chipped pickaxe** onto their shoulder, and turned up the rough new stone slope pointing straight toward *Geode-Hearth’s* hidden daylight bridge—already knowing which three planks would sit loose across the center span.
+For ten quiet breaths, Gamer stood still in the unfamiliar cave and took stock by touch alone. The strap of the *24-slot harness* bit the exact ridge of bruised bone left by *Echo-Vex*. Inside the **Mk. II Cube**, something faintly heavier shifted—cold silver edges bumping the chipped clay mug. Nothing else waited behind their eyelids. No storm coats on a peg. No spare footbridge cut at the middle plank.
+
+Gamer reached down, scraped a pinch of fresh dry basalt dust between thumb and forefinger, and let it fall. *Brand-new dirt. Same old weight.*
+
+They tightened their straps, slung **Bram’s chipped pickaxe** across one shoulder, and turned up the new stone slope toward *Geode-Hearth’s* hidden bridge—already knowing which three planks would sit loose across the center span.
 
 Before they took one full step—
 
 *Plip.*
 
-Something **warm and wet** slapped straight off the rough dry cave ceiling dead onto Gamer’s exposed collarbone.
+Something **warm and wet** slapped off the dry cave ceiling onto Gamer’s collarbone.
 
-Gamer froze flat.
+Gamer froze.
 
 Not cold spring seep. Not dusty mineral drip.
 
-Gamer wiped one gloved fingertip across the wet streak along their collar and lifted it close beneath the glowing **Sun-Ore** light.
+They wiped one gloved fingertip across the wet streak and held it under the glowing **Sun-Ore**.
 
-Hot. Salty-fresh. **Smelling unmistakably of warm tropical rain.**
+Hot. Salty-fresh. **Smelling of warm tropical rain.**
 
-High overhead, across miles of solid dry bedrock with zero sky and zero ocean above it, **a low faint rumble rolled sideways through raw stone.**
+High overhead, across miles of dry bedrock with zero sky and zero ocean above it, **a low rumble rolled sideways through solid stone.**
 
-*The floor cracked,* Gamer realized—cold wonder racing straight down their spine. *Carrying it all back broke the ceiling.*
+*The floor cracked,* Gamer realized, cold wonder running down their spine. *Carrying it all back broke the ceiling.*
 
 ## **SEED-WALKER**
 *(**`SEED #002` — GENERATED**)*
@@ -3532,97 +4327,99 @@ I logged the variance twice before locking the pen down flat beside my ledger.
 
 ## Chapter 42 — Monsoon Underground
 
-By the time Gamer stepped out onto the grand bridge overlooking **Geode-Hearth**, the dry canyon was pouring like a summer dock.
+By the time Gamer reached the grand bridge overlooking **Geode-Hearth**, the dry canyon was pouring like a summer dock.
 
-**Misplaced Monsoon.** Warm, heavy tropical rain slammed straight down out of the milk-gold cloud strata—turning flat volcanic flagstones into roaring ankle-deep streams, boiling steam off forge chimneys, and drumming violently off canvas awning roofs that had never been built to shed water.
+**Misplaced Monsoon.** Warm tropical rain hammered down out of the milk-gold cloud strata. Flat volcanic flagstones turned into ankle-deep streams. Canvas awnings sagged and slapped under water they were never stitched to shed. Every forge chimney spat thick white clouds of sweet, blistering steam straight up into the cave roof.
 
-No thunder from rockslides. Fat, sweet-smelling sky thunder echoing right inside a sealed cavern ceiling forty miles underground.
+No rockslide rumble. Fat, ozone-sweet sky thunder echoed inside sealed bedrock forty miles underground.
 
-Near the bridge curb, a tiny frightened **Spore-Hopper** mushroom creature huddled crookedly under an overturned slate tile, blinking wet pale spots straight up at the storm. Gamer stopped for three quiet beats—ignoring P.I.P.’s anxious little wing-buzz—dropped half a dry ration crumb beside its cap, and smiled once as it snatched the piece straight under its brim before hopping clear into the drain.
+Near the curb, a tiny **Spore-Hopper** huddled under an overturned slate tile, blinking pale spots at the deluge. Gamer stopped for three beats—ignoring P.I.P.’s anxious wing-buzz—dropped half a dry ration crumb beside its cap, and watched it tuck the piece under its brim before hopping into the drain.
 
-Right at the third plank across the bridge—*left heel dips half an inch, always the third*—Gamer moved automatically onto the solid beam without breaking stride.
+At the third plank—*left heel dips half an inch, always the third*—Gamer shifted onto solid oak without breaking stride.
 
-Inside **Geode-Hearth**, the forge lane hummed with wet hiss.
+Down Forge Lane, iron hissed loud as rain hit hot stone.
 
-Before the awning directly overhead even began dripping, **Bram** stood calmly up on a crate stretching a square of oiled brown tarp over his glowing anvil.
+Before the awning overhead even leaked, **Bram** stood on a crate tying oiled brown tarp over his glowing anvil. Rain streaked soot down his forearms; hot water popped off the coals in fragrant bursts of wet sulfur.
 
-He paused mid-knot as Gamer stepped beneath the eaves, squinting down at the fine **silver lunar ash** still crusted faintly along the seams of Gamer’s boots—then straight up to the scarred starter pickaxe hanging ready at Gamer’s belt.
+He paused mid-knot as Gamer ducked under the eaves. His eyes dropped to the **silver lunar ash** crusted inside their boot seams—then rose to the scarred starter pickaxe at their belt.
 
-“Funny,” Bram muttered, rubbing rain off his soot-stained brow. “Hanged this tarp ten minutes before the first drop hit. Just *felt* damp coming.” His thumb paused near Gamer’s shoulder. “And stop staring at me like you buried me once, New Boot. Pickaxe bevel looks right—better’n brand-new steel, if you ask me. Cold-Iron holds.”
+“Funny,” Bram muttered, wiping rain from his brow. “Hung this tarp ten minutes before the first drop hit. Just *felt* damp coming.” His thumb paused near Gamer’s shoulder. “And quit staring like you buried me once, New Boot. Pickaxe bevel looks right—better’n brand-new steel, ask me. Cold-Iron holds.”
 
-Gamer nodded once—throat tight, saying nothing—and ducked through the heavy oak door of **The Amber Flagon**.
+Gamer nodded once, throat tight, and pushed through the oak door of **The Amber Flagon**.
 
-Noise snapped shut into steam, hearth smoke, and the gentle corner lute playing *D. A. F-sharp. E.*—except even the wooden rafters groaned faintly overhead under pounding warm rain.
+Noise snapped into steam, hearth smoke, and the corner lute playing *D. A. F-sharp. E.* Overhead, dry rafters groaned under pounding warm rain.
 
-Before Gamer even slid onto the stool, **Saffron** slid a chipped ceramic bowl of steaming spiced *Glow-Cap Stew* cleanly across the counter right under their thumb.
+Before Gamer sat down, **Saffron** slid a chipped bowl of steaming *Glow-Cap Stew* across the counter right under their thumb.
 
-“Pulled every burnt mushroom cap out of the pot,” Saffron said briskly, wiping wet strands back from her smiling forehead. Then she stopped dead—wooden ladle hovering two inches off the kettle rim. “Wait. Why’d I do that? You haven’t even told me your name yet.”
+“Pulled every burnt cap out of the pot,” Saffron said, pushing wet hair off her forehead. Then she stopped—wooden ladle hovering two inches above the kettle. “Wait. Why’d I do that? You haven’t even told me your name.”
 
-Gamer wrapped both hands warm around the bowl—never mentioning the chipped twin mug riding safely dry inside their own pack right against their heart.
+Gamer wrapped both hands around the warm clay. Never mentioning the chipped twin mug riding dry inside their pack against their heart.
 
-“Thanks, Saffron,” Gamer said quietly. “It’s right how I like it.”
+“Thanks, Saffron,” Gamer said. “It’s right how I like it.”
 
-She blinked once, shivered lightly across her shoulders like a cold draft stepped across the hearth, and forced a warm shrug. “Well—eat fast. Storm’s acting wrong tonight. Even Old Man Orin’s wall started humming.”
+She blinked, shivered as if a cold draft crossed the hearth, and forced a shrug. “Eat fast. Storm’s acting wrong tonight. Even Old Man Orin’s wall started humming.”
 
-Gamer ate half the bowl fast, left double Sun-Marks neat beneath the rim, and cut straight out through the alley rain toward **Slate Parlor**—already knowing the shortcut under the iron awning.
+Gamer ate half the bowl, left double Sun-Marks under the rim, and cut out into alley rain toward **Slate Parlor**—already knowing the dry shortcut under the iron awning.
 
-Halfway down the flooded cobbles, a grappling hook bit crisp steel right above Gamer’s ear.
+Halfway down the flooded cobbles, a grapple hook bit steel above Gamer’s ear.
 
-Down dropped **Vex**—ragged **crimson scarf** drenched darker red, **empty brass compass** clicking inside their wet palm, twin cyan daggers spinning tight off their wrists right across the **left stone trapdoor** leading down into the lower drain.
+Down dropped **Vex**—**crimson scarf** soaked dark, **empty brass compass** clicking inside one wet palm, twin cyan daggers spinning off both wrists right over the **left stone trapdoor** to the lower drain.
 
-Except Gamer didn’t even glance left.
+Gamer didn’t glance left.
 
-Gamer vaulted smoothly **straight over the right-side barrel**, kicked clear of the trapdoor lip before Vex even popped the latch, and landed lightly three yards closer to Orin’s heavy door!
+They vaulted **over the right-side barrel**, cleared the trapdoor lip before Vex popped the latch, and landed three yards closer to Orin’s door.
 
-Vex froze—rain pouring straight off their jaw—eyes widening sharp beneath wet hair.
+Vex froze—rain pouring off their jaw—eyes widening under wet white hair.
 
-“*Whoa!*” Vex snapped, blades dropping an inch. “Hold on. How’d you know the left latch was rigged?”
+“*Whoa!*” Vex snapped, blades dropping an inch. “How’d you know the left latch was rigged?”
 
-Gamer turned calmly back in the drumming tropical downpour—looking straight at the **empty needleless compass** resting tight in Vex’s scarred grip.
+Gamer turned in the drumming downpour, gaze dropping to the **empty needleless compass** in Vex’s scarred grip.
 
-*Still watching,* Gamer realized—cold ache rising clean through their ribs.
+*Still watching,* Gamer realized. Cold ache pressed against their ribs.
 
-“You used the exact same wire last time,” Gamer said quietly.
+“You used the same wire last time,” Gamer said.
 
 Vex laughed—short, clipped, spooked beneath the swagger. “*Last time?* We haven’t met, mole-rat! Who’s keeping the stopwatch on you?”
 
-“Aw geez,” P.I.P. blurted inside Gamer’s wet lantern cage, flapping soaked brass wings fast. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
+“Aw geez,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
 
-Vex didn’t smile back. Their sharp eyes swept Gamer’s battered **24-slot Subspace Strap**, the scarred visor, and the calm dead-steady certainty in Gamer’s shoulders—and for one heartbeat, **Vex looked rattled enough to drop the smirk entirely**.
+Vex didn’t smile. Their eyes swept Gamer’s battered **24-slot Subspace Strap**, the cracked visor, the calm certainty across Gamer’s shoulders. They stepped half a pace sideways onto dry cobble, testing the angle as if waiting for Gamer to flinch. Gamer didn’t.
 
-Before Vex could throw a second question, a sharp **cyan glow** bled straight out beneath the sealed stone crack of **Old Man Orin’s door** behind Gamer’s shoulder.
+“What are you carrying under that coat?” Vex asked—lower, sharper, bravado peeling thin. “You smell like high altitude and cold steel. Nobody comes down that tunnel smelling like storm glass.”
+
+Before Gamer answered, **pale cyan light** bled out beneath the sealed stone crack of **Old Man Orin’s door**.
 
 The **Tri-Circle Door**.
 
-Not dead grey rock this time. Thin shimmering lines of pale cyan pulsed alive along all **three interlocking golden rings**—vibrating softly straight into the bottom of Gamer’s teeth!
+Not dead grey rock this time. Thin shimmering lines pulsed alive along all **three interlocking golden rings**—vibrating right into the base of Gamer’s teeth.
 
-Just beside the stone plinth, dry beneath the dripping overhang, someone had written four crisp words in **pale cyan chalk**:
+Beside the plinth, dry under the dripping overhang, sat four crisp words in **pale cyan chalk**:
 
 **`NOT YET. — M.`**
 
-Gamer crouched fast—heart hammering loud over pouring monsoon rain—and wedged two fingers clean behind the loose slab directly beneath Orin’s humming lintel, where a tiny white-framed alcove had popped open half an inch.
+Gamer crouched, heart hammering over monsoon rain, and wedged two fingers behind the loose slab under Orin’s lintel where a white-framed alcove had popped open half an inch.
 
-Cold brushed Gamer’s knuckles. Out slid **CHRONO-KEY — FRAGMENT 01**: a sharp beveled triangle of matte brushed gold humming steady warm resonance against their wet palm.
+Cold brushed their knuckles. Out slid **`CHRONO-KEY — FRAGMENT 01`**: a beveled triangle of brushed gold humming steady warmth against their wet palm.
 
-“Hey!” Vex barked, taking two fast strides forward—cutlass gleaming blue through warm mist. “What’s inside that—”
+“Hey!” Vex barked, taking two fast strides forward—dagger gleaming blue through warm mist. “What’s inside that—”
 
 *Chime.*
 
-One crisp, polite **glass chime** sounded **directly behind Gamer’s left ear**.
+One crisp, polite **glass chime** rang **right behind Gamer’s left ear**.
 
-Closer than the cave. Closer than any canopy glass. Right inside the wet air beside their collar.
+Closer than the cave. Closer than any canopy glass. Right inside wet air beside their collar.
 
-Rain didn’t just fall—for one razor frame, **every falling drop froze solid mid-air** around Gamer, Vex, and P.I.P., catching warm gold light off two tiny unseen circles hovering cleanly inside the storm mist behind the door.
+For one razor frame, **every falling drop froze mid-air** around Gamer, Vex, and P.I.P.—catching warm gold off two unseen circles hovering inside storm mist behind the door.
 
-Then gravity slammed back on.
+Gravity slammed back on.
 
-Rain exploded downward again—and when Gamer whipped around, the narrow alley behind Orin’s wall stood **dead empty**, chalk fading thin beneath pouring warm sheets of monsoon water.
+Rain exploded downward. When Gamer whipped around, the narrow alley behind Orin’s wall stood empty, chalk bleeding thin under warm sheets of water.
 
-“Back off the door, rookie,” Vex breathed—suddenly pale beneath the scarf, knuckles white on both dagger hilts. “We’re not staying down here.”
+“Back off the door, rookie,” Vex breathed—pale beneath the scarf, knuckles white on both hilts. “We’re not staying down here.”
 
-“Not planning on it,” Gamer answered, tucking **Fragment 01** straight beside the notched *Mk. II Cube*—and unlatching the **Quantum Relay Charm**, **Toby’s dry button**, and **Vex’s brass rivet** from the *Mk. III* back into their chest pouch where a hand could find them blind. “Next fragment’s in *New Babel*.”
+“Not planning on it,” Gamer said. They tucked **Fragment 01** beside the notched *Mk. II Cube*, unlatching the **Quantum Relay Charm**, **Toby’s dry button**, and **Vex’s brass rivet** back into their chest pouch where a hand could find them blind. “Next fragment’s in *New Babel*.”
 
-Gamer sprinted straight back down the flooded forge lane toward the hidden **Drill-Tank** ramp—leaving Vex staring hard at the **empty needleless compass** trembling faint cyan right inside their palm.
+Gamer sprinted down the flooded forge lane toward the hidden **Drill-Tank** ramp—leaving Vex staring at the **empty needleless compass** pulsing faint cyan in their palm.
 
 ---
 
@@ -3630,165 +4427,173 @@ Gamer sprinted straight back down the flooded forge lane toward the hidden **Dri
 
 The ceiling broke ugly this time.
 
-Gamer tore straight up through the cracked asphalt intersection in **Drill-Tank** steel—shedding mud, rainwater, and scorching chunks of wet clay straight across the crosswalk—and snapped out onto **New Babel’s** rain-lashed pavement under a sky ripped raw with **Static Tempest**.
+Gamer tore up through cracked asphalt in **Drill-Tank** steel—throwing mud, rainwater, and wet clay over the crosswalk—and stepped onto **New Babel’s** pavement under a sky ripped raw with **Static Tempest**.
 
-No warm orange haze. No peaceful neon drizzle.
+No warm orange haze. No neon drizzle.
 
-Rolling banks of heavy violet cloud boiled directly overhead, splitting every five seconds with crackling horizontal arcs of **amber-and-cyan lightning** that bounced crazily off floating medieval stone spires and buzzing billboard screens. *Robo-Crows* tumbled sideways mid-flight, wings stuttering briefly into hollow wireframe before slamming down behind wet rooftop fences.
+Violet clouds boiled overhead, splitting every five seconds with horizontal arcs of **amber-and-cyan lightning** that bounced off floating wizard spires and buzzing billboards. *Robo-Crows* tumbled sideways mid-flight, wings stuttering into hollow wireframe before crashing behind wet rooftop fences.
 
-P.I.P. popped straight off Gamer’s chest plate—ditching its soggy fairy wings for its sleek **HUD drone** shell, blinking furiously against sideways sleet.
+P.I.P. popped off Gamer’s chest plate—ditching soggy fairy wings for its sleek **HUD drone** shell, blinking hard against sideways sleet.
 
-“Oh biscuits—that sky is *shouting!*” P.I.P. yelled over a sharp crackle of overhead voltage. “Seed integrity’s rattling straight down to ninety-two percent! Keep your visor sealed, pal!”
+“Oh biscuits—that sky is *shouting!*” P.I.P. yelled over crackling voltage. “Seed integrity’s rattling down to ninety-two percent! Keep your visor sealed, pal!”
 
-Gamer sprinted hard down the flooded subway boulevard toward **Rinn’s Corkboard Loft**—skidding right past a pair of gleaming, spotless **white-framed supply chests** bolted cleanly beside the crosswalk railing where trash bins used to sit.
+Gamer sprinted down the flooded boulevard toward **Rinn’s Corkboard Loft**—and skidded dead short beside two spotless **white-framed supply chests** bolted to the crosswalk railing where trash bins used to sit.
 
-Gamer skidded dead short.
+Not rusted dock salvage. Not cracked subway loot. **Pearl-white frames trimmed in glowing gold**, both brass clasps stamped with **twin round rims of Golden Spectacles**.
 
-Not rusted dock salvage. Not cracked subway loot. **Pearl-white brushed frames trimmed in delicate glowing gold**—and stamped clean right across both brass clasp plates glinted **two crisp round rims of Golden Spectacles**.
-
-One latch lay unsealed. Gamer kicked the lid open half an inch—no weapon inside, just a folded white receipt printed cleanly in tiny black ink:
+One latch sat unsealed. Gamer popped the lid half an inch. No weapon inside—only a folded white receipt printed in crisp black ink:
 
 `LOOP 01 LOGGED — SUBWAY CLEAR: 11m 04s.`  
 `PREFERRED TOOL: OBSOLETE IRON.`  
 `GRADE: VARIANT.`
 
-Cold anger tightened straight down Gamer’s spine. *He didn’t just watch,* Gamer realized, slamming the lid hard back down under driving neon rain. *He graded every turn.*
+Cold anger ran down Gamer’s spine. Their thumb slid across the stamped spectacle bridge on the lid—dry, un-scratched, immune to rain—then touched the scarred iron bevel of **Bram’s pickaxe** at their hip. *He didn’t just watch,* Gamer thought, slamming the chest shut. *He graded every turn.*
 
-Across the flooded intersection glowed the humming awning of **The Neon Flagon**—and right as amber lightning forked low above the street, the glowing ramen sign **glitched blinding white for half a second**, bleeding an old erased ghost-tag straight across wet brick:
+Across the intersection glowed the awning of **The Neon Flagon**. Amber lightning forked low above the street, and the ramen sign **glitched blinding white for half a second**, bleeding an erased ghost-tag across wet brick:
 
 **`SEED #001`**
 
-Before snapping instantly back to *OPEN — HOT RAMEN*.
+Then it snapped back to *OPEN — HOT RAMEN*.
 
-Beneath the striped awning, **Safira Chen** slammed a steaming bowl straight down onto her damp counter—glancing up sideways as Gamer jogged past the curb—and immediately froze.
+Beneath the striped awning, **Safira Chen** slammed a steaming bowl onto her counter, looked up as Gamer jogged past—and froze.
 
-Gamer reached straight into their pocket and dropped **three exact Sun-Marks and two copper chips** neatly onto her wet mat *before* she opened her mouth to name a price.
+Gamer dropped **three exact Sun-Marks and two copper chips** onto her wet mat *before* she opened her mouth to name a price.
 
-Safira stared down at the coins, then straight up at Gamer’s greasy, scarred visor, then instinctively glanced behind her shoulder at the **greasy chalk tally** scribbled on her cart wall—where one fresh extra hash-mark stared brightly back beside twelve old ones.
+Safira stared at the coins, then at Gamer’s scarred visor, then over her shoulder at the **greasy chalk tally** scribbled on her cart wall—where one fresh extra mark sat bright beside twelve old ones.
 
-“Wait…” Safira whispered, spatula slipping flat against the grill. “Hey! How’d you know the exact—no, seriously, do you owe me a tab or did *I* forget one?”
+“Wait…” Safira whispered, spatula slipping flat on the grill. “Hey! How’d you know the exact—did *you* forget a tab, or did *I*?”
 
-“Call us even,” Gamer called softly through pounding storm rain—and cut hard right up the narrow dripping stairwell above the flooded subway mouth straight into **Rinn’s Corkboard Loft**.
+“Call us even,” Gamer called through pounding rain—and took the dripping stairwell above the flooded subway mouth up to **Rinn’s Corkboard Loft**.
 
-Blue CRT light washed warm over soaking tweed coats and drumming skylights.
+Blue CRT light washed soaking tweed coats and drumming skylights.
 
-**Professor O. Rinn** didn’t even shout when Gamer shoved the attic door wide open.
+**Professor O. Rinn** didn’t shout when Gamer shoved the door open.
 
-He stood frozen dead center beside his corkboard wall—wild white hair glowing faintly under crackling roof static, thick glasses reflecting the **second Tri-Circle Door** humming bright cyan straight behind his pulled-back tarp.
+He stood frozen beside his corkboard—wild white hair lit faint by roof static, thick glasses reflecting the **second Tri-Circle Door** humming cyan behind his pulled-back tarp.
 
-Every single red yarn string across the giant wall—hundreds of knotted threads leading from *Spore-Mire*, *Cinder-Shelf*, *Glass-Weir*, *Canopy-Roofs*, and *Crater-01*—converged dead-straight onto **one pinned rectangular plastic square**:
+“Watch this,” Rinn muttered before Gamer even spoke. One trembling finger traced a single taut red thread from the pinned charcoal rubbing of **`SUB-LEVEL B`** up past a blue schematic of **Under-Bridge Drydock**, then jumped diagonally to a wet lunar blueprint stamped **`ORBITAL CAP`**. Another thread ran from a pressed *Spore-Mire* leaf through *Canopy-Roofs* into a circled dome above the stars.
+
+Every knotted line across the giant wall converged on **one pinned plastic rectangle**:
 
 **Gamer’s *Drift-Pod Suites* room keycard.**
 
-“Kid,” Rinn breathed—voice stripped of every usual manic bark, dead flat with stunned awe. “Tell me how a keycard I’ve never printed ended up at the center of my whole map before you even walked up my stairs.”
+“Kid,” Rinn breathed—manic bark gone, voice flat with awe. “Tell me how a keycard I’ve never printed ended up at the center of my whole map before you walked up my stairs.”
 
-Gamer walked straight past the board, pulled the tarp wide open, and pressed the humming edge of **CHRONO-KEY — FRAGMENT 01** gently against the pulsing cyan alcove cut beneath the second **Tri-Circle Door**.
+Gamer crossed to the humming door and pressed **`CHRONO-KEY — FRAGMENT 01`** against the cyan alcove cut beneath the arch.
 
-One crisp magnetic *click* popped open the matching side seal—releasing **CHRONO-KEY — FRAGMENT 02** straight into Gamer’s waiting palm!
+A crisp magnetic *click* popped open the matching seal—dropping **`CHRONO-KEY — FRAGMENT 02`** into Gamer’s waiting palm.
 
-Two thirds of the key burned steady warm gold inside Gamer’s fist.
+Two thirds of the key burned steady gold inside their fist.
 
-“He’s upstairs,” Gamer told Rinn—turning back toward the dripping skylight just as a blinding horizontal fork of **amber-cyan lightning** exploded right across the rooftop glass, killing every blue CRT monitor in the loft dead black! “Stay away from the white doors till this blows over.”
+“He’s upstairs,” Gamer told Rinn. Outside, a horizontal fork of **amber-cyan lightning** cracked across the skylight glass, killing every blue CRT monitor black. “Stay away from the white doors till this blows over.”
 
-Rinn swallowed hard—clutching his trembling red yarn tight against his vest. “And if it doesn’t?”
+Rinn swallowed, clutching trembling red yarn against his vest. “And if it doesn’t?”
 
-“Then don’t let go of the string,” Gamer said quietly—and took the wooden stairwell **three steps at a time** straight back out into the howling storm toward **The Neon Flagon**.
+“Don’t let go of the string,” Gamer said—and took the wooden stairwell **three steps at a time** back out into the howling storm toward **The Neon Flagon**.
 
 Not to eat. Not to hide.
 
-Because right through the rain-blurred bay window across the street—dry and calm behind warm paper lanterns—**the back booth was occupied.**
+Through the rain-blurred bay window across the street—dry and calm behind warm paper lanterns—**the back booth was occupied.**
 
 ---
 
 ## Chapter 44 — The Man in the Back Booth
 
-The moment Gamer pushed through the heavy glass door of **The Neon Flagon**, the roaring storm dropped to dead velvet mute.
+The moment Gamer pushed through the glass door of **The Neon Flagon**, the roaring storm dropped to dead mute.
 
-Not muffled tavern jazz. Not sizzling broth.
+No tavern jazz. No sizzling broth.
 
 **Nothing.**
 
-Rain hung frozen halfway down the wide bay window like clear wax beads. Amber paper lanterns burned utterly still without swaying an inch. Even the lo-fi radio behind Safira’s bar hung dead silent mid-chord—*D. A. F-sharp.*—holding the room’s breath waiting for permission to exhale.
+Rain hung frozen halfway down the bay window like clear wax beads. Amber paper lanterns burned still. Even the lo-fi radio behind Safira’s bar froze mid-chord—*D. A. F-sharp.*—waiting for permission to exhale.
 
-Gamer dropped straight onto one balanced boot, right hand locking tight around **Bram’s chipped starter pickaxe**.
+Gamer dropped onto one balanced boot, right hand locking around **Bram’s chipped starter pickaxe**.
 
-Beside Gamer’s ear, **P.I.P.’s** bright cyan HUD shell **slammed completely rigid**—fins pinned straight, light stuttering pale gold around its visor seam, zero voice coming out of its speaker.
+Beside Gamer’s ear, **P.I.P.’s** cyan HUD shell **locked rigid**—fins pinned, light stuttering pale gold along its visor seam, zero sound coming out of its speaker.
 
-“*P.I.P.*,” Gamer breathed softly.
+“*P.I.P.*,” Gamer breathed.
 
-No answer. Just a tiny terrified buzz vibrating straight through Gamer’s collar seam.
+No answer. Just a tiny terrified buzz vibrating through their collar seam.
 
-Out of the pale drifting steam curling softly over the back corner booth—untouched by neon drizzle, utterly dry down to his hems—stepped **Calder Vail**.
+Out of the drifting steam over the back booth—untouched by drizzle, dry to his hems—stepped **Calder Vail**.
 
-No towering armor. No billowing shadow cloak. Just a tall, calm, unhurried man wearing a **tailored pearl-white sleeveless vest** over a **rolled-sleeve charcoal shirt**, cropped slate trousers, light dry boots—and thin, luminous **Golden Spectacles** gleaming softly across level, unblinking eyes.
+No towering armor. No billowing cloak. Just a tall, unhurried man in a **tailored pearl-white sleeveless vest** over a **rolled-sleeve charcoal shirt**, cropped slate trousers, light dry boots—and thin, luminous **Golden Spectacles** over level, unblinking eyes.
 
-Between his relaxed fingers turned a small floating brass **tri-circle astrolabe**—slow, spotless, silent.
+Between his relaxed fingers turned a floating brass **tri-circle astrolabe**—slow, spotless, silent.
 
-“Please,” Vail said gently—voice dry as turned parchment, polite as an archivist straightening a misplaced bookmark. “Do sit down. Your left sleeve is dripping onto the rubber mat.”
+“Please,” Vail said—voice dry as turned parchment, polite as an archivist straightening a bookmark. “Do sit down. Your left sleeve is dripping onto the mat.”
 
-Gamer didn’t drop the pickaxe. Didn’t move toward the stool either.
+Gamer didn’t drop the pickaxe. Didn’t move toward the stool.
 
 “You’re *M.*” Gamer said flatly.
 
-“An early shorthand,” Vail replied, easing smoothly back down onto the dry vinyl booth cushion and crossing one ankle neatly over the other. “*The Margin.* Though I suppose **Calder Vail** is tidier now that you have cracked the lower floor open.” His calm golden lenses shifted half an inch directly behind Gamer’s bruised shoulder—resting quietly onto the rigid, silent blue drone trembling beside Gamer’s cheek.
+“An early shorthand,” Vail replied, easing onto the dry vinyl cushion and crossing one ankle over the other. “*The Margin.* Though **Calder Vail** is tidier now that you’ve cracked the lower floor.” His golden lenses shifted half an inch behind Gamer’s shoulder, resting on the rigid drone beside their cheek.
 
-“Hello, little backup,” Vail murmured softly—no sneer, just clinical mild regret. “You still haven’t cleaned out that empathy buffer. Truly inefficient.”
+“Hello, little backup,” Vail murmured—no sneer, just clinical regret. “Still haven’t cleaned out that empathy buffer. Truly inefficient.”
 
-Gamer stepped half an inch **straight in front of P.I.P.**, blocking Vail’s clean line of sight with their wet shoulder.
+Gamer stepped half an inch **in front of P.I.P.**, blocking Vail’s line of sight with their wet shoulder.
 
-“Touch it and I swing,” Gamer said—voice low, dead steady.
+“Touch it and I swing,” Gamer said—low, steady.
 
-Vail didn’t smile wide. A faint, tired crease touched the corner of his mouth—almost fond, almost grieving. “You broke through stone, ocean, and vacuum carrying **dead weight**, Seed-Walker. Why?” His eyes lowered gracefully straight onto the damp cloth strap crossing Gamer’s chest—right where the crack of **Saffron’s chipped clay mug** peeked faintly dry above folded wool.
+Vail didn’t smile wide. A faint crease touched the corner of his mouth—almost fond, almost grieving. “You broke through stone, ocean, and vacuum carrying **dead weight**, Seed-Walker. Why?” His eyes lowered to the damp strap across Gamer’s chest, where the cracked rim of **Saffron’s chipped clay mug** peeked above folded wool.
 
-“Why keep the chipped mug?” Vail asked genuinely, head tilting two millimeters. “Why repair rusted iron instead of accepting the clean orbital blade I set beside your fingers? My glasses measure every swing, every pause, every draw from that brass tin on your hip. Do you know what that ceramic grants you inside this storm?”
+“Why keep the chipped mug?” Vail asked, tilting his head two millimeters. “Why repair rusted iron instead of taking the clean orbital blade I set beside your fingers? My glasses measure every swing, every pause, every draw from that brass tin on your hip. Do you know what that ceramic grants you in this storm?”
 
-A crisp tiny line of pale gold light flickered gently off his spectacle bridge—projecting neat small numbers briefly into dry air: **`+0.04% SURVIVABILITY.`**
+A crisp line of pale gold flickered off his spectacle bridge, projecting tiny numbers into dry air: **`+0.04% SURVIVABILITY.`**
 
-“Virtually zero,” Vail said softly. “Yet you risked tearing the floor of two cities just to keep it dry. I still cannot solve the margin between *optimal* and *alive*.”
+“Virtually zero,” Vail said. “Yet you risked tearing the floor of two cities to keep it dry. I still cannot solve the margin between *optimal* and *alive*.”
 
-Gamer’s free hand closed warm right over the cracked rim of **Saffron’s mug**—remembering the dried cyan spore-resin keeping an entire server bunker breathing up inside the **Hydro-Dome**.
+Gamer’s free hand closed warm over the cracked rim of **Saffron’s mug**—remembering the dried cyan spore-resin keeping an entire server bunker breathing inside the **Hydro-Dome**.
 
-*He doesn’t even know what’s holding his own walls up,* Gamer thought—a cold sharp clarity slicing straight through every drop of dread.
+*He doesn’t even know what’s holding his own walls up.*
 
-“You think locking everyone behind glass saves them,” Gamer said quietly.
+“You think locking everyone behind glass saves them,” Gamer said.
 
-“I watched what happened when the doors stayed open once,” Vail answered—every trace of warmth thinning briefly down into ancient, tired iron. “I built a clean frame so nothing hurts them again. Please do not mistake permanence for cruelty.”
+“I watched what happened when the doors stayed open once,” Vail answered—every trace of warmth thinning to tired iron. “I built a clean frame so nothing hurts them again. Please do not mistake permanence for cruelty.”
 
-His brass astrolabe clicked **once**—a crisp, polite **glass chime** that froze the frozen air a shade tighter!
+“Take away the bruises,” Gamer said, holding his golden stare without blinking, “and nobody remembers why the chair stayed empty when someone left. You didn’t save *Geode-Hearth*, Vail. You just put a lid over a fire and called the ash *tidy*.”
 
-“Now,” Vail said smoothly, rising unhurried back onto dry boots. “I have an upper sector to tidy before your weather cracks the orbital deck. Thank you for the baseline data.”
+For one silent beat, the astrolabe stopped turning between Vail’s fingers. Only the faint tick of a cooling lantern hung between them.
 
-He stepped calmly backward straight into the pale steam floating over the corner table—and **dissolved silently into dry golden light**, leaving zero wet footprint on the floor.
+“Sentiment does not keep hulls sealed,” Vail said—softer, thinner, closer to a man reciting an old rule he needed to believe. “Ask *Echo-Vex* how well longing endures.”
 
-The amber lanterns swung violently back into motion!
+“I did,” Gamer replied. “They smiled when they dropped the blades.”
 
-Storm wind hammered **The Neon Flagon’s** glass walls hard enough to bend neon signs flat—*E4!* boomed late off the lo-fi radio!—and P.I.P. gasped loudly beside Gamer’s cheek, dropping two inches straight down into trembling flight.
+His brass astrolabe clicked **once**—a crisp, polite **glass chime** that pulled the frozen air tighter.
 
-“*Oh biscuits—oh gosh—*that was him!” P.I.P. stammered, frantic and white-pale around its visor rim. “I couldn’t even move my fins, pal! His code locked straight over mine!”
+“Now,” Vail said, rising onto dry boots. “I have an upper sector to tidy before your weather cracks the orbital deck. Thank you for the baseline data.”
 
-Gamer didn’t step back out toward the counter.
+He stepped backward into the pale steam over the corner table—and **dissolved into dry golden light**, leaving zero wet footprint behind.
 
-Because hanging straight across the suddenly roaring tavern—pulsing faint and razor-thin straight out of **the empty back booth** where Vail had just been standing—stretched a **single glowing golden thread.**
+Amber lanterns swung back into motion.
 
-No bigger than a hair. Completely invisible to normal eyes. Shining crisp gold **only** because the *Quantum Relay Charm* tucked tight inside Gamer’s chest burned hot against their ribs!
+Storm wind hammered **The Neon Flagon’s** glass hard enough to bend neon flat—*E4!* boomed late off the lo-fi radio—and P.I.P. gasped beside Gamer’s cheek, dropping two inches in trembling flight.
 
-Gamer followed the razor-thin golden string fast—pushing straight back out through the glass tavern door into howling neon lightning!
+“*Oh biscuits—oh gosh—*that was him!” P.I.P. stammered, visor rim pale white. “I couldn’t move my fins, pal! His code locked right over mine!”
 
-Across the flooded boulevard, up along the wet steel girder of the skywalk, **a familiar silhouette stood braced against the roaring storm**—rain-slick trench coat snapping flat, cracked cyber-visor glowing sharp cyan, clutching a bruised shoulder where they’d just scrambled up from the alley below.
+Gamer didn’t turn toward the counter.
+
+Hanging across the roaring tavern—pulsing faint and razor-thin out of **the empty back booth**—stretched a **single glowing golden thread.**
+
+No thicker than a hair. Invisible to normal eyes. Shining gold **only** because the *Quantum Relay Charm* burned hot against Gamer’s ribs.
+
+Gamer followed the string back out through the glass door into howling neon lightning.
+
+Across the flooded boulevard, up along the wet steel skywalk girder, **a familiar silhouette stood braced in the storm**—rain-slick coat snapping flat, cracked cyber-visor glowing cyan, clutching a bruised shoulder from the alley climb.
 
 **Capt. Vex.**
 
-And plugged clean, tight, glowing faintly warm straight into the center of **Vex’s chest**—anchoring every impossible leap, every dry landing, every ounce of Vex’s unbroken speed straight back to **Calder Vail’s empty back booth**—
+And plugged tight into the center of **Vex’s chest**—anchoring every impossible leap, every dry landing, every ounce of Vex’s unbroken speed back to **Calder Vail’s empty back booth**—
 
 ran **the glowing golden thread.**
 
-Vex looked up dead-straight through driving rain—eyes narrowing furiously as Gamer froze staring hard at their chest.
+Vex looked up through driving rain, eyes narrowing as Gamer froze staring hard at their chest.
 
-“What?” Vex yelled over tearing thunder, shifting sideways defensively. “Quit staring like that, mole-rat! Are we racing to the Moon or are you going to drown down here?”
+“What?” Vex yelled over tearing thunder, shifting sideways. “Quit staring, mole-rat! Are we racing to the Moon or are you going to drown down here?”
 
-Gamer didn’t answer—chest dropping ice-cold beneath pounding amber lightning.
+Gamer didn’t answer—chest dropping cold under pounding amber lightning.
 
-*Vex didn’t jump the layers on their own,* Gamer realized. *He’s been holding the string the whole time.*
+*Vex didn’t jump the layers on their own. He’s been holding the string the whole time.*
 
 ---
 
@@ -3796,204 +4601,212 @@ Gamer didn’t answer—chest dropping ice-cold beneath pounding amber lightning
 
 Gamer didn’t wait for New Babel’s dock lights to clear.
 
-No ten-second pier farewell this time. With **Calder Vail’s** golden thread vanishing upward through the roaring violet clouds behind **Capt. Vex’s** rocket trail, Gamer slammed the **Strato-Core** live off the rain-soaked asphalt crosswalk, kicked **Jet Form** straight up into horizontal amber lightning, and blasted dead-vertical through the howling **Static Tempest**.
+No ten-second pier farewell this time. With **Calder Vail’s** golden thread vanishing up through violet cloud behind **Capt. Vex’s** rocket trail, Gamer slammed the **Strato-Core** live off the rain-soaked asphalt crosswalk. **Jet Form** kicked vertical into horizontal amber lightning and punched straight through the howling **Static Tempest**.
 
 Clouds sheared black. Sound died.
 
-Five breathless minutes later, Gamer slammed hard onto the silver apron outside **Crater-01’s** rim—and felt a shock even stranger than vacuum waiting inside the pressurized corridors beyond the airlock.
+Five breathless minutes later, Gamer slammed onto the silver apron outside **Crater-01’s** rim—and hit a shock stranger than vacuum beyond the airlock.
 
 **Humid Drift.**
 
-Warm, sweet-smelling **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim—dripping loud *plink… plink…* into shallow puddles pooling right beside moon-dust boot prints! Overhead, even *The Sea of Static* outside the curved windows cracked wildly with **amber-and-cyan mirror lightning**.
+Warm **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim, dripping *plink… plink…* into puddles pooling beside moon-dust boot prints. Outside the curved viewport, *The Sea of Static* cracked with **amber-and-cyan mirror lightning**.
 
-“Aw geez,” P.I.P. gasped, spinning inside humid lunar air, visor fogging briefly. “He’s trying to seal the deck before your weather cracks the whole dome! Look—red security doors everywhere!”
+“Aw geez,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
 
-Across **Launch-Deck Zero**, crimson strobe strips flickered violently over every bulkhead.
+Across **Launch-Deck Zero**, crimson strobe strips flashed over every bulkhead.
 
-And rising silently straight off the floor rails between Gamer and **Bay-88** stood **three “Corrected” Champions**—tall, razor-clean silhouettes spun entirely out of shimmering **gold-and-cyan wireframe**, completely empty of mud, rust, or hesitation. One wore the sweeping iron coil of a **Core-Wyrm**; one dragged the rusted jaw-beams of **Leviathan-09**; one held twin clean curved blades echoing **Echo-Vex**.
+Rising off the floor rails between Gamer and **Bay-88** stood **three “Corrected” Champions**—tall silhouettes spun from shimmering **gold-and-cyan wireframe**, empty of mud, rust, or hesitation. One wore the armored iron coil of a **Core-Wyrm**; one dragged the hinged jaw-beams of **Leviathan-09**; one raised twin curved blades echoing **Echo-Vex**.
 
-Zero roaring. Just smooth, polite precision turning straight toward Gamer’s cracked visor.
+Zero roaring. Just smooth, polite precision locking onto Gamer’s cracked visor.
 
-“Not today,” Gamer grated—dropping low beneath a whistling gold wire-sweep, sliding across a wet puddle on brushed steel, and bringing **Bram’s chipped starter pickaxe** up hard to catch a clean downward blade strike!
+The **Core-Wyrm** ghost struck first—whipping its blazing coil across six rail-widths without a single loose rattle or creak. Gamer threw themselves flat across a puddle on brushed steel; the wire-edge sheared the top off a tool locker three inches above their shoulder.
 
-The shock nearly popped Gamer’s shoulder out. **Corrected** steel hit harder than raw rust—no wasted windup, no sloppy hesitation. Gamer tumbled sideways hard across wet gold floor grates, bruised left ribs flaring sharp again, dodging a second razor lunge straight into the shadow of **Bay-88’s** locked cargo door!
+Before Gamer gained one knee, the **Echo-Vex** shadow dropped off the overhead rail—*zero footfall, exact Quarry-Ledge hook*—and drove twin clean blades down toward their ribs. Gamer hauled **Bram’s chipped starter pickaxe** up in both hands and caught the impact dead-center.
 
-Before the gold **Leviathan** phantom could shear straight through Gamer’s ribs—
+The shock rattled down to their heels. **Corrected** steel carried no sloppy windup, no human breath to read. Gamer skidded backward on wet gold grating, bruised left ribs flaring sharp again, tumbling into the shadow of **Bay-88’s** locked cargo door.
+
+Then **Leviathan-09’s** wireframe jaw-beams unhinged wide—blue furnace glow flaring white inside a silent throat, pulling air into a crushing clamp aimed straight at Gamer’s chest—
 
 **`MEMORY_LEAK_DETECTED.`**
 
-The heavy side maintenance hatch beside Gamer’s elbow **popped silently wide open**.
+The side maintenance hatch beside Gamer’s elbow **popped wide open.**
 
-Inside stood **UNIT-88 “B.R.A.M.”**—flickering golden blacksmith apron stuttering madly over scuffed chest armor, single round optic glowing stubborn amber against flashing crimson override strips!
+Inside stood **UNIT-88 “B.R.A.M.”**—flickering gold blacksmith apron stuttering over scuffed armor, single round optic glowing stubborn amber against crimson override strips.
 
-“*Go,*” UNIT-88 rattled quietly—one blunt hydraulic hand slamming the **manual emergency latch** dead shut straight between Gamer and the three rushing wireframe phantoms, buying ten precious screaming seconds as white-gold sparks sprayed violently off the door seam! “Don’t ask me why I left the bypass live! Must be solar flares! **Get to the Sanctum!**”
+“*Go,*” UNIT-88 rattled. One blunt hydraulic hand slammed the **manual emergency latch** shut between Gamer and all three rushing phantoms. The Leviathan jaw slammed the steel seam outside; white-gold sparks sprayed hard down the door frame while the hinges groaned inward a half-inch. “Don’t ask why I left the bypass live! Must be solar flares! **Get to the Sanctum!**”
 
-Gamer didn’t waste half a breath. They vaulted cleanly up the open cargo chute behind **Bay-88**, kicking fast straight along the dripping back service corridor straight into **Archivist Zero’s Sanctum**.
+Gamer wasted zero breath. They vaulted up the cargo chute behind **Bay-88** and sprinted down the dripping service corridor into **Archivist Zero’s Sanctum**.
 
 No polite cyan introduction this time.
 
-The moment Gamer’s wet boots skidded across the mirrored floor, the towering translucent voxel head of **Archivist Zero** turned smoothly downward—eyes glowing quiet, steady pale blue beneath crackling roof static.
+The moment Gamer’s wet boots skidded across the mirrored floor, the towering translucent voxel head of **Archivist Zero** tilted down—eyes glowing pale blue under crackling roof static.
 
-“*Session recognized,*” Archivist Zero murmured softly—zero registration prompt, pure haunting phantom recognition. “*Welcome back to Hardware.*”
+“*Session recognized,*” Archivist Zero murmured—no registration prompt, pure phantom recognition. “*Welcome back to Hardware.*”
 
-Right beside the towering **Tri-Circle Door**—blazing blinding gold now with tiny warning seals sliding shut along the rim—Zero gently tilted a translucent palm, **sliding aside a concealed white-framed panel** straight beneath its own glowing lectern!
+Beside the towering **Tri-Circle Door**—blazing gold now as warning seals slid tight along its rim—Zero lifted one translucent palm. A concealed white-framed panel slid open under its glowing lectern.
 
-Out drifted **CHRONO-KEY — FRAGMENT 03**—locking instantly flat onto Gamer’s palm beside **Fragments 01 and 02**.
+Out drifted **`CHRONO-KEY — FRAGMENT 03`**, locking flat onto Gamer’s palm beside **Fragments 01 and 02**.
 
-All three golden triangles snapped together with one deep, clean ringing click—forging the complete, humming **CHRONO-KEY**!
+All three golden triangles snapped together with one deep, ringing click—forging the complete, humming **`CHRONO-KEY`**.
 
-“Override sweep arrives in forty seconds,” Archivist Zero warned gently, edges beginning to crack slightly under Vail’s pressure. “**Vex** just entered the **Orbital Cap** shaft ahead of you—still carrying the anchor signal. If you align all three doors while that string remains active…”
+“Override sweep arrives in forty seconds,” Archivist Zero warned, voxel edges cracking faint under Vail’s pressure. “**Vex** entered the **Orbital Cap** shaft ahead of you—still carrying the anchor signal. If you align all three doors while that string stays live…”
 
-Zero didn’t need to finish the sentence. *Vail would pull Vex like a lock pin.*
+Zero didn’t finish. *Vail would pull Vex like a lock pin.*
 
 “I’ll cut it first,” Gamer promised flatly.
 
-Archivist Zero bowed its vast translucent head once—hiding a quiet, proud smile deep inside pale cyan light. “Then hurry, Seed-Walker. Go wake your rival.”
+Archivist Zero bowed its vast translucent head once—hiding a proud, quiet smile inside pale cyan light. “Then hurry, Seed-Walker. Go wake your rival.”
 
-Behind Gamer, two golden **Corrected** shadows hit the Sanctum doorway screaming steel sparks—just as Gamer vaulted smoothly straight into the dripping **Rail-Check Shaft (ORBITAL CAP)** where **Capt. Vex** waited alone at the edge of the open drop.
+Behind Gamer, two golden **Corrected** shadows hit the Sanctum doorway screaming steel sparks—just as Gamer vaulted down into the dripping **Rail-Check Shaft (`ORBITAL CAP`)**, where **Capt. Vex** waited alone at the edge of the open drop.
 
 ---
 
 ## Chapter 46 — Strings
 
-Cold humid mist clung thick along the gleaming vertical rails of **ORBITAL CAP**.
+Cold humid mist clung along the vertical rails of **`ORBITAL CAP`**.
 
-Standing dead center across the closed circular shaft rim—trench coat drenched, twin cyan energy blades hum-low in both fists—waited **Capt. Vex**. Looking straight down at Gamer’s **complete humming Chrono-Key**, then flicking sharp eyes sideways toward the echoing clatter of **Corrected** silhouettes closing down the outer bay behind Gamer’s boot heels.
+Standing center-frame on the circular shaft rim—coat drenched, twin cyan blades humming low—waited **Capt. Vex**. Their gaze locked onto Gamer’s humming **`Chrono-Key`**, then flicked toward the clatter of **Corrected** silhouettes closing down the outer bay behind Gamer’s heels.
 
-Right out of the middle of Vex’s chest, invisible to Vex’s own eyes yet glaring bright gold beneath the warmth of Gamer’s *Quantum Relay Charm*, **Calder Vail’s razor-thin golden thread** rose dead-straight upward past the steel roof beams toward an unseen sky.
+Out of Vex’s chest, invisible to their own eyes yet glaring bright under Gamer’s *Quantum Relay Charm*, **Calder Vail’s golden thread** rose taut through the steel roof beams toward an unseen sky.
 
-“Late again,” Vex snapped—voice tight, fast, pushed a half-step louder than normal to drown out shaking nerves. “Hand over the key, mole-rat. You’ve got no clue what’s waiting past that door.”
+“Late again,” Vex snapped—voice fast, pushed loud to drown out shaking nerves. “Hand over the key, mole-rat. You’ve got no clue what waits past that door.”
 
-“Neither do you,” Gamer said quietly, stopping ten feet short—leaving **Bram’s chipped pickaxe** hanging low at their side. “Not really. Vex… stop moving for ten seconds.”
+“Neither do you,” Gamer said, stopping ten feet short—leaving **Bram’s chipped pickaxe** hanging low at their side. “Not yet. Vex… stop moving for ten seconds.”
 
-“I don’t stop for *anyone*!” Vex’s left hand twitched hard against the **empty brass compass** buried deep inside their pocket. “You beat me in *Geode-Hearth*. You beat me off the pier. Every time I turn around you’re two paces ahead carrying old junk—and I’m **still** supposed to let you open the finish line?”
+“I don’t stop for *anyone*!” Vex’s left hand twitched against the **empty brass compass** buried in their pocket. “You beat me in *Geode-Hearth*. You beat me off the pier. Every time I turn around you’re two paces ahead carrying old junk—and I’m *still* supposed to let you crack the finish line?”
 
-“It isn’t a race anymore,” Gamer said flatly. “**Calder Vail** is standing over your shoulder holding a string.”
+“It isn’t a race,” Gamer said flatly. “**Calder Vail** is standing over your shoulder holding a string.”
 
-Vex’s laugh cut dry and ugly through the humming shaft air. “Cute trick. Try keeping my edge straight in a basement shaft without falling flat on your—”
+Vex’s laugh cut dry through humid air. “Cute trick. Keep my edge in a basement shaft without falling flat on your—”
 
-“*Your edge isn’t yours,*” Gamer cut in—not cruel, just dead honest—and took one firm step forward.
+“*Your edge isn’t yours,*” Gamer cut in—steady, un-cruel—and took one firm step forward.
 
-Something snapped straight behind Vex’s eyes—not anger alone, pure humiliated **terror**.
+Vex’s breath hitched. Their eyes flicked wildly between Gamer’s scarred visor and the empty air over their own shoulders. “Shut up. You don’t know what I gave up to stay fast.”
 
-*If the speed isn’t mine, what’s left?*
+“Then explain why Orin never heard your boots touch down,” Gamer pressed. “Explain why you fell twenty feet onto hollow timber without kicking a pebble. You never even looked down.”
 
-Vex lunged!
+“Because I’m *good*, mole-rat!” Vex’s voice cracked raw on the last syllable—blades trembling an inch higher, white knuckles choking both hilts. “If the speed isn’t mine—if the jump isn’t mine—then *what’s left?* Tell me I didn’t earn a single rung up this well!”
 
-No sly grin. No clean playful feint. **Pure bitter desperation.** Twin cyan blades whipped forward fast enough to sing clean through humid lunar air—catching Gamer off-balance before they raised the pickaxe neck!
+Before Gamer finished opening their mouth, terror snapped Vex forward.
 
-Gamer twisted sideways fast—eating a vicious spinning **elbow slam** dead flat across the **cracked port visor**.
+No sly grin. No playful feint. **Just desperate pride.** Twin cyan blades sang through wet lunar air—catching Gamer before they raised the pickaxe neck.
+
+Gamer twisted hard—eating a spinning **elbow slam** flat across the **cracked port visor**.
 
 *CRACK!*
 
-Glass exploded across Gamer’s cheek. Warm salt blood beaded straight down along their jawbone as Gamer slammed hard back-shoulder against the slick titanium rail post—breath knocking short, left ribs flaring bright orange!
+Glass exploded across Gamer’s cheek. Warm blood ran down their jawbone as Gamer slammed back against the slick titanium rail—breath knocked short, left ribs flaring bright orange.
 
-“*Gamer!*” P.I.P. shrieked sharply—nearly darting straight at Vex’s collar before Gamer threw one steady hand up to hold the drone back.
+“*Gamer!*” P.I.P. shrieked, nearly darting at Vex’s collar until Gamer lifted one hand to hold the drone back.
 
-“Wait!” Gamer spat blood clean onto the wet gold grate—breathing hard, staring dead-straight up into Vex’s furious, panting face hovering two feet away with both blades quivering wildly at Gamer’s throat.
+“Wait!” Gamer spat blood onto the wet gold grate. Panting hard, staring up into Vex’s furious face two feet away, both blades shaking at Gamer’s throat.
 
 Gamer didn’t raise the pickaxe. Didn’t pull a **Hearth-Spool** Wind.
 
-With one steady, trembling gloved hand, Gamer reached into their chest pouch and lifted **two small things straight up between Vex’s blades**:
+With one steady gloved hand, they reached into their chest pouch and lifted **two small things between Vex’s blades**:
 
-First: **the dull brass coat rivet** torn from Vex’s trench coat down in `SUB-LEVEL A`.  
-Second: **the glowing Quantum Relay Charm**.
+First: **the dull brass coat rivet** torn from Vex’s coat in `SUB-LEVEL A`.  
+Second: **the glowing `Quantum Relay Charm`**.
 
-Right as the charm’s pale cyan shimmer kissed the brass rivet’s face—
+The moment the charm’s pale cyan shimmer kissed the brass rivet—
 
-**The rivet lit blazing gold.**
+**The rivet blazed gold.**
 
-Not faint. Not maybe. It **pulsed**—*thump… thump… thump…*—in exact razor-sync with the quiet polite **glass chime** rippling softly down straight through the vertical shaft ceiling!
+Not faint. Not maybe. It **pulsed**—*thump… thump… thump…*—in exact sync with the polite **glass chime** rippling down through the shaft ceiling.
 
 *Chime.*
 
-And right underneath the glowing charm’s arc, catching the wet brushed-gold reflection along the smooth bulkhead mirror directly beside Vex’s left shoulder—
+And inside the charm’s arc, catching the wet brushed-gold reflection on the bulkhead mirror beside Vex’s shoulder—
 
-**the glowing golden thread snapped visible straight out of Vex’s chest.**
+**the golden thread snapped visible out of Vex’s chest.**
 
-Stretching thin and tight up past the curved rim. Anchored straight onto **two twin glowing golden spectacle rims** gleaming calm, level, and spotless in the glass above their own reflection.
+Stretching thin and taut past the curved rim. Anchored onto **two twin glowing golden spectacle rims** gleaming calm, level, and spotless above their own reflection.
 
-Vex froze dead still.
+Vex froze.
 
-Every drop of color drained clean out of their jaw. Both cyan blades trembled violently downward an inch, dimming low toward pale dying sparks.
+Every drop of color drained off their jaw. Both cyan blades trembled downward an inch, dimming to dying sparks.
 
-“…No,” Vex whispered—barely a breath, every bit of swagger shattered instantly down to bare bone. “No—that’s—*my grapple.* My jumps. I trained—I beat the quarry—I survived the pier—”
+“…No,” Vex whispered—bravado stripped down to bare bone. “No—that’s—*my grapple.* My jumps. I trained—I beat the quarry—I survived the pier—”
 
-“You survived the pier because you’re stubborn,” Gamer said quietly—blood trickling warm down their chin, voice completely gentle. “He didn’t make you brave. He just tied his stopwatch onto your coat so he could measure me against you.”
+“You survived the pier because you’re stubborn,” Gamer said—blood trickling warm down their chin, voice quiet. “He didn’t make you brave. He tied his stopwatch to your coat to measure me against you.”
 
-Vex staggered one clumsy step backward—boot catching awkwardly against the raised seam rail for the **very first time since Act I**. Their hand jerked blindly down to yank **the empty needleless compass** straight out of their trench-coat pocket.
+Vex staggered one clumsy step back—boot catching awkwardly on the raised seam rail for the **first time since the Underworld**. Their hand jerked down to yank **the empty needleless compass** from their coat pocket.
 
-Under the charm’s pale light, the hollow brass glass pulsed faint **cyan-gold**—**pointing dead straight at Gamer’s bruised sternum**, shifting smoothly left and right whenever Gamer breathed!
+Under the charm’s pale light, the hollow brass glass pulsed **cyan-gold**—**pointing at Gamer’s bruised sternum**, shifting left and right whenever Gamer breathed.
 
 Not north. Never north.
 
 *Gamer.*
 
-“*Bastard,*” Vex breathed—voice cracking clean through on pure raw hurt and shame, eyes shining bright and furious behind wet messy white hair. “He used my own compass to chase you?”
+“*Bastard,*” Vex breathed—voice cracking on raw hurt and shame, eyes shining furious under wet white hair. “He used my own compass to chase you?”
 
-“Yeah,” Gamer said softly, resting their scarred palm lightly over the edge of Vex’s shaking wrist. Real pulse hammering wildly beneath dry skin. “Just like he locked the whole world behind glass to stop himself from losing anyone.”
+“Yeah,” Gamer said, resting their scarred palm lightly over Vex’s shaking wrist. A real pulse hammered beneath dry skin. “Same way he locked the world behind glass to stop himself from losing anyone.”
 
-For two long quiet seconds, neither of them looked away. Zero race. Zero wall left between them.
+For two long seconds, neither looked away. Zero race. Zero wall left between them.
 
-Then—outside the main **ORBITAL CAP** blast doors—**heavy steel slammed loud** as **Vail’s override klaxons** drowned the shaft crimson and white-gold wireframe claws began tearing straight through the sealed lock!
+Outside **`ORBITAL CAP`**, **heavy steel slammed**. **Vail’s override klaxons** drowned the shaft crimson as white-gold wireframe claws tore into the sealed lock.
 
 ---
 
 ## Chapter 47 — Breaking the Tether
 
-Steel shrieked down the outer doorway as a **Corrected** hound wedged both gleaming gold-and-cyan wireframe claws three inches straight through the closing blast shutter!
+Steel shrieked down the outer doorway. A **Corrected** hound wedged both gleaming gold-and-cyan wireframe claws three inches through the closing blast shutter.
 
-Above **`SECTOR 01 — ORBITAL CAP`**, **Calder Vail’s** polite override chime boomed down the vertical shaft—soft, steady, unhurried even while smashing the doors shut:
+Above **`SECTOR 01 — ORBITAL CAP`**, **Calder Vail’s** polite override chime boomed down the shaft—unhurried even while crushing the doors shut:
 
 *`OVERRIDE ENGAGED. BENCHMARK SUBJECT: RETRIEVAL INITIATED.`*
 
-The golden thread humming straight out of **Vex’s chest** snapped **taut like a fishing line**—yanking Vex brutally two feet upward off their boots!
+The golden thread humming out of **Vex’s chest** snapped **taut like a fishing line**—yanking Vex two feet off their boots.
 
-“*Vex!*” Gamer yelled, lunging forward blindly—
+“*Vex!*” Gamer yelled, lunging forward—
 
 No magic blade. No cheat code.
 
-Mid-yank, feet kicking empty humid air, **Vex didn’t reach for Gamer’s help to save their own race.** They dropped both glowing cutlasses flat on the steel grate, wrapped **both bare scarred hands** straight around the blazing **golden tether** pulsing off their own sternum—and **yanked sideways with everything left in their bones!**
+Mid-yank, boots kicking empty humid air, **Vex didn’t reach for Gamer’s help to save their own race.** They dropped both glowing cutlasses flat on the steel grate. Both bare scarred hands wrapped around the blazing **golden tether** pulsing off their sternum.
 
-*“Not—yours—!”* Vex snarled raw.
+It bit back like heated wire. Smell of scorched skin cut sharp through humid drift. Vex’s teeth locked; jaw cords jumped white under bruised skin.
 
-Gold light scorched blinding white straight across Vex’s palms! Sparks screamed upward like snapping guitar wire!
+*“Not—yours—!”* Vex snarled raw, boots digging blind until one heel caught a pipe flange—and **yanked sideways with everything left in their bones.**
+
+Gold light flared blinding white across their palms. Sparks screamed up like snapping guitar wire.
 
 *CRACK-SNAP!*
 
-**The golden thread tore clean in half.**
+**The golden thread tore in half.**
 
-The top half whipped wildly upward straight into the steel ceiling and vanished in a dry shower of fading gold ash.
+The top half whipped upward into the steel ceiling, dying in a shower of dry gold ash.
 
-**Vex dropped dead-weight ten feet down onto the steel deck.**
+**Vex dropped dead-weight ten feet onto the steel deck.**
 
-No cat landing. No dry boots. Both knees slammed hard enough into wet titanium to echo loud off the walls—breath tearing raw out of Vex’s chest as **real, unassisted gravity** hit them all at once.
+No cat landing. No dry boots. Both knees slammed wet titanium loud enough to ring off every wall. Air tore ragged out of Vex’s chest as **real, unassisted gravity** hit them all at once—heavy, honest, bruising through bone and cartilage.
 
-For one beat, Vex didn’t move—staring down in shocked, breathless wonder at their own **burned, shaking hands**… *free*.
+For two full beats, Vex didn’t move. They braced on trembling elbows, staring down in shocked wonder at their own **burned, blistered, shaking palms**… *free.*
 
-Then Vex shoved slowly back upright onto trembling legs—no bounce, no smug gleam, **pure bruised human grit**—and turned straight toward the gaping blast door where three **Corrected** wireframe champions finally tore the steel seam wide open!
+Not a trace of gold glow lingered on the skin. Only red welts, soot, and ordinary human pulse.
 
-Gamer stepped up shoulder-to-shoulder beside them—blood drying along their jaw, starter pickaxe bright and steady in hand. “Together.”
+Slowly, Vex shoved upright onto aching legs—no bounce, no smug gleam, **pure bruised grit**—and turned toward the gaping blast door where three **Corrected** wireframe champions tore the steel seam wide open.
 
-“No,” Vex panted—catching one rough half-smile that was **finally, completely real**, lifting both flickering energy blades cleanly between their scarred fists. “I owe you one race, mole-rat. Go turn that key before the room locks again.”
+Gamer stepped up shoulder-to-shoulder beside them—blood drying along their jaw, starter pickaxe steady in hand. “Together.”
 
-Before Gamer could argue, Vex slapped their **empty brass compass** straight into Gamer’s open gloved palm—closing Gamer’s fingers gently around the scuffed metal housing.
+“No,” Vex panted—catching one rough half-smile that was **finally real**, bending awkwardly to snatch both flickering blades back into scorched palms. Their grip winced tight around the hilts; they kept holding anyway. “I owe you one race, mole-rat. Go turn that key before the room locks again.”
 
-“Keep it,” Vex muttered hoarsely—eyes locked dead-straight onto Gamer’s cracked visor for one breathless second. “**Doesn’t need a needle anymore.** Don’t waste it. **Break the roof.**”
+Before Gamer argued, Vex pressed their **empty brass compass** into Gamer’s open gloved palm—folding Gamer’s fingers around the scuffed metal housing. For one tiny beat, Vex’s blistered thumb brushed the chipped hinge the way a runner checks a baton.
 
-Vex vaulted low straight into the rushing gap of gold-and-cyan claws—holding the narrow doorway on pure furious, unassisted nerve!
+“Keep it,” Vex muttered hoarsely—eyes locked onto Gamer’s cracked visor. “**Doesn’t need a needle anymore.** Don’t waste it. **Break the roof.**”
 
-“Go!” P.I.P. yelled beside Gamer’s cheek—bright gold wireframe rings flaring fiercer and prouder than ever before around its little glowing shell! “Doors are lined straight up! **Now, pal!**”
+Vex vaulted low into the rushing gap of gold-and-cyan claws—holding the narrow doorway on unassisted, furious nerve.
 
-Gamer sprinted straight onto the open circular rim of **ORBITAL CAP**—snatching an orphaned **Warden pike** clattering loose off the broken hatch rim as they went—and looked dead-down the dizzying vertical shaft:
+“Go!” P.I.P. yelled beside Gamer’s cheek, bright gold wireframe rings flaring fierce around its glowing shell. “Doors are lined up! **Now, pal!**”
 
-*Forty miles down, through swirling blue atmosphere, glowed **`SUB-LEVEL A`** inside *New Babel*.*  
-*Straight underneath that glowed **`SUB-LEVEL B`** behind *Geode-Hearth’s* third stone wall.*  
-*And straight above Gamer’s boots glowed **Archivist Zero’s third Tri-Circle Door**, pulsing bright white across the broken shaft!*
+Gamer sprinted onto the open circular rim of **`ORBITAL CAP`**—snatching an orphaned **Warden pike** clattering loose off the broken hatch rim as they ran—and looked down the dizzying vertical shaft:
 
-Three interlocking circles—all aligned dead-vertical on **one razor plumb line**.
+*Forty miles down, through blue atmosphere, glowed **`SUB-LEVEL A`** inside New Babel.*  
+*Underneath that glowed **`SUB-LEVEL B`** behind Geode-Hearth’s third stone wall.*  
+*Above Gamer’s boots glowed **`Archivist Zero’s` third Tri-Circle Door**, pulsing white across the broken shaft.*
 
-Gamer pressed the **complete humming Chrono-Key** straight into the glowing lock floating above the shaft rim—and **P.I.P.** slammed its own tiny glowing shell right beside Gamer’s scarred knuckles, **pushing together** with every ounce of heart left in both of them!
+Three interlocking circles—aligned dead-vertical on **one razor plumb line**.
+
+Gamer pressed the **complete humming `Chrono-Key`** into the glowing lock floating above the rim. **P.I.P.** slammed its glowing shell beside Gamer’s scarred knuckles, **pushing together** with every ounce of heart left in both of them.
 
 “*Turn!*”
 
@@ -4004,13 +4817,13 @@ Gamer pressed the **complete humming Chrono-Key** straight into the glowing lock
 
 Not steel breaking. **Glass sky shattering outward into blinding pearl-white daylight.**
 
-A roaring upward column of pure calm golden light blew straight up the vertical shaft—blasting every screaming **Corrected** phantom harmlessly backwards off the rail, wrapping Vex briefly in safe warm wind as they skidded backward on bruised knees shouting out over the roar: *“—I’m right behind you, don’t drop my compass—!”*
+A roaring column of golden light surged up the vertical shaft—blasting every **Corrected** phantom backward off the rail, wrapping Vex in safe warm wind as they skidded back on bruised knees shouting over the roar: *“—I’m right behind you, don’t drop my compass—!”*
 
 Then the blinding pearl-white fracture **swallowed the roof whole**.
 
-Humid air vanished. Red alarms snapped dead mute. Gravity let go effortlessly beneath Gamer’s bruised heels—
+Humid air vanished. Red alarms snapped mute. Gravity let go beneath Gamer’s bruised heels—
 
-And **Gamer and P.I.P.** dropped cleanly *upward* past the broken ceiling of the entire three-layer world… straight into dead-clean, dustless silence.
+And **Gamer and P.I.P.** dropped *upward* past the broken ceiling of the three-layer world… into dead-clean, dustless silence.
 
 **`LAYER 0 — THE WHITE ATRIUM.`**
 
@@ -4104,201 +4917,317 @@ Above them, all three crystal prisms stopped turning.
 
 Vail didn’t lunge. He **edited the distance between them**.
 
-One quiet half-step across pearl-white tile—no flash, no war cry—and his **prismatic blade** swept straight along the exact arc of Gamer’s throat.
+One quiet half-step across spotless pearl-white tile—no flare of dust, no bracing crouch, no warning breath—and his **prismatic blade** swept smoothly along the exact horizontal plane of Gamer’s throat.
 
-Gamer dropped instinctively right, driving up hard with the clean **Warden pike** snatched off **ORBITAL CAP**—a textbook low-to-high thrust drilled across three eras of caves, wet neon alleys, and lunar cranes.
+Gamer dropped right on pure honed reflex, swinging the stolen **Warden pike** snatched off **`ORBITAL CAP`** straight upward through the pocket beneath his guard—a clean low-to-high thrust drilled across three eras of flooded tunnels, wet alleys, and lunar cranes.
 
 *CLINK.*
 
-Vail caught the spear-tip flat on two inches of golden edge without spilling a drop of weight.
+Vail caught the spear-tip dead-flat on two inches of golden edge without shifting a single pound off his light boots.
 
-“**Left shoulder drops two degrees**,” Vail murmured conversationally, both golden lenses flickering pale cyan as a thin ledger line scrolled backward inside the air behind him. “**First noted at EH-3 Quarry. Reinforced beneath the *Drowned Turnpike*. Still rushing the second beat.**”
+“**Left shoulder drops two degrees**,” Vail murmured conversationally, both glowing **Golden Spectacles** flickering pale cyan as a crisp ledger line scrolled backward across the quiet air behind his collarbone. “**First logged at `EH-3 Quarry`. Reinforced beneath the *Drowned Turnpike*. Still rushing the second beat before your heel lands.**”
 
-He turned his wrist one inch.
+He turned his wrist barely an inch.
 
-Shock slammed straight up Gamer’s forearm—skidding their boots eight feet backward across frictionless tile until their heel snagged on a jagged **wireframe ring** flaring up out of the floor!
+The rebound slammed straight up Gamer’s forearm like hitting an anvil wrapped in silk—skidding both boots eight feet backward across frictionless white tile until their left heel clipped a jagged **wireframe ring** flaring up out of the floor.
 
-“Whoa—!” Gamer rolled clean beneath a razor fan of orbiting cyan-gold shards, firing a quick burst back from their wrist-brace—
+Gamer hit one knee, twisted cleanly under a razor fan of orbiting cyan-gold shards, and fired a short snapping return flare from their wrist-brace—
 
-And **snapped right through dark cave air.**
+And **drove straight into wet cave air.**
 
-*Wait—what?*
+The spotlight vanished. The spotless pearl-white tile dropped cleanly out from beneath Gamer’s palm and snapped instantly into cold, jagged ***Geode-Hearth* basalt**.
 
-Under Gamer’s sliding palm, **the spotless pearl-white floor vanished cleanly into wet *Geode-Hearth* basalt!** Stalactites dropped razor-close past Gamer’s helmet. Warm amber sulfur bit their throat. For half a dizzying breath, Gamer was back on *Basalt Maw’s* ledge swinging through stone dust—
+Rough stalactites hung razor-close past Gamer’s scratched helmet rim. Warm amber sulfur bit sharp down the back of their throat. Behind them hissed the far, lonely suck of subterranean water draining off dark rock. Every muscle in Gamer’s thighs snapped back without asking permission to *Basalt Maw’s* ledge—shoulders low, knees bent wide, left boot seeking the scarred gravel lip where rock met dark air.
 
-*“Chrono-Pause in three, two—”* Vail spoke cleanly behind their right ear.
+Gamer feinted left—the exact quarry sidestep that had thrown *Foreman Grate* off a rail cart and cracked *Weir Zero’s* rhythm—and shot the **Warden pike** hard back across the low inside line.
 
-Gamer hit the pause-switch on muscle memory to read the flanking swing—and **a polite glass chime drowned the stall clean out.**
+Vail wasn’t even standing where the lunge arrived.
 
-The frozen air didn’t freeze *him*.
+He stood dry and untouched on a wet slab four feet to Gamer’s right, pearl-white sleeveless vest immaculate, charcoal sleeves rolled neatly past calm wrists. The tri-circle brass astrolabe tilted smoothly over his shoulder, casting faint golden arcs across damp cavern stone.
 
-Vail stepped straight around the suspended edge of time itself, smiling with quiet sadness as he tapped the flat of his blade dead into Gamer’s bruised **left ribs**!
+“You always give the pillar away on the left pivot,” Vail observed gently—not mocking, merely reciting a footnote inked years earlier. “Three inches short on the feint. Even back on the first bridge, your heel turned outward before your elbow committed. Shall we keep going?”
 
-Breath tore out of Gamer in one bright white gasp. They slammed sideways into cold cavern rock—and mid-bounce **the rock snapped into soaked *New Babel* asphalt under slashing neon-cyan rain!**
+Gamer planted one wet boot hard against mossy limestone, chest burning with thick amber sulfur, forcing themselves to *stop* stepping back the way they’d always done. They dragged the **Warden pike** down flat across both knees—cutting low right across the damp slab where *Weir Zero’s* floodwater had taught them to read ripples.
 
-Slick rainwater shot up Gamer’s sleeves. Sirens wailed thin from nowhere. Distant elevated-train sparks hissed dead across their cracked visor.
+*Wait for the weight shift. Count the hollow breath.*
 
-“Stop doing that!” P.I.P. blurted—finally breaking silence with a frantic dart around Gamer’s flank, throwing up a tiny flickering prism screen right as three golden shards sheared past Gamer’s collarbone! “He’s reading your pause-beat, pal—change hands, change *tempo*!”
+One sharp flicker rippled across the damp rock—a thin golden shadow curling around Vail’s sleeve. Gamer jabbed straight through the gap—and hit **empty sulfur mist.**
 
-“*Trying!*” Gamer wheezed, rolling fast through cold neon puddle water and yanking the brass **Hearth-Spool** hard at their belt—
+A sharp whistle sliced out of the dark stone behind Gamer’s spine. Gamer rolled sideways across bruising gravel as two golden shards buried themselves sizzling into cold basalt, spraying orange sparks bright across their torn jacket—and mid-roll, **the cavern floor tore sideways into soaked *New Babel* asphalt under slashing neon-cyan rain.**
 
-*ONE click.*
+Freezing rainwater shot straight up Gamer’s cuffs.
 
-Sharp mint vapor blasted out cleanly—knitting half a breath back into cracked ribs (**2 / 3 Winds left**)—
+A distant elevated train hissed thin sparks across black steel overhead, rattling a rusted gutter along the edge of nowhere. Dead yellow puddles threw bruised cyan reflections across Gamer’s cracked visor as wet sirens wailed high and thin, dissolving upward into a dark sky that didn’t have a single honest cloud. Every smell snapped violently from warm cave stone to wet concrete, burnt exhaust, and cheap neon buzz.
 
-**And a pale golden seal flashed silently around the brass spindle.**
+*Too fast,* Gamer’s chest hammered. *He’s standing ahead of every step—break the tempo, freeze the beat—*
 
-*`LEDGER AUDIT: DRAW RATE LOGGED.`*
+Pure *New Babel* muscle memory fired before Gamer’s brain could argue. Their left thumb slammed hard onto the **Chrono-Pause** switch tucked beside their wrist cuff, dumping a jagged pulse straight through the rain-drenched street.
 
-One bright mint ribbon evaporated cleanly into dry gold sparks **straight out of the air before it could even touch Gamer’s lungs** (**1 / 3 Winds left**)!
+The world stopped.
 
-“You lean heavily on the third draw,” Vail noted, floating three inches above the wet asphalt without a single raindrop touching his pearl-white vest. His **Golden Spectacles** flared bright as he swept his blade downward—**snapping the street violently into cold *Crater-01* vacuum!**
+Neon-cyan raindrops hung suspended mid-fall like thick wax beads. Siren noise flattened into one dead hum. Steam rising off a cracked street grate froze curled in mid-air like carved chalk.
 
-Sound died flat.
+Gamer exhaled hard, shifting the **Warden pike** into both bruised hands to step cleanly inside Vail’s unguarded flank—
 
-Silver moon dust surged upward around Gamer’s knees—cracked oxygen rim screeching warning red straight into their ear while Gamer kicked backward blind across dead lunar plating!
+*Ding.*
 
-No pause-trick worked. No standard lunge landed. Every clean swing Gamer had spent an entire odyssey perfecting—*every honed edge, every dodge step, every neat little habit*—hung visibly inside Vail’s twin golden frames like notes scribbled in the margin of a book he wrote himself.
+A single polite **glass chime** drifted cleanly through the frozen street, erasing the pause like a quiet hand resting across a loud radio.
 
-Gamer flipped low, switching grip to their **chipped starter pickaxe** in one wild left-handed hook just to break the rhythm—
+The raindrops stayed frozen. *Vail didn’t.*
 
-And caught Vail **half a millimeter off-balance.**
+He stepped effortlessly around the suspended curtain of falling water—not one bead touching his cropped slate trousers, not one streak dimming the gleam of his prism-clear blade—turning smoothly inside Gamer’s open right rib like walking past a quiet wax mannequin. Even the halo ring behind his shoulders dipped low with polite grace as he tapped the wide flat of his steel dead-center into Gamer’s bruised **left ribs**.
 
-Just *one* surprise scrape—ugly iron shrieking across pristine gold!
+“**And there is the pause**,” Vail sighed, almost fondly, golden lenses glowing calm as desk lamps behind the floating glass rain. “**You learned that habit on the *Turnpike* pier. Three-tenths of a second to breathe. Always right after the flank feint. Comforting, wasn’t it—thinking the rain stopped for you?**”
 
-Vail’s left eyebrow rose a fraction. For a split second, his pristine blade actually *skidded*.
+The stalled droplets shattered downward all at once like dropped glass.
 
-Then his astrolabe whirred—three interlocking brass rings locking tight—and a brutal golden shockwave hammered dead-center into Gamer’s chest! Mid-skid, Gamer hooked the **Hearth-Spool** blindly just to keep from blacking out, swallowing the last ragged puff of mint vapor (**0 / 3 Winds left**).
+Air tore clean out of Gamer’s lungs in one bright white gasp. They spun hard backward off their boots, skidding wet across slick asphalt, cold black gutter water flooding through the rip in their sleeve while every soaked billboard reflection smeared dizzyingly past their visor—
 
-Gamer flew hard across twelve feet of pearl-white tile (the Atrium snapping brutally bare again under their back), **Warden pike skittering loud and bright ten paces out of reach.**
+“Stop doing what worked before!” **P.I.P.** blurted, finally snapping out of stunned silence as it banked hard across Gamer’s shoulder, throwing up a tiny flickering prism screen right in time to deflect three golden shards whining straight toward Gamer’s throat. “He’s reading the whole trail, pal—change hands, change *tempo*, stop walking down your own grooves!”
 
-One boot hit the ground—slipped—and Gamer dropped hard to **one bruised knee**, spit tasting copper inside a cracked lip, smashed visor hanging lopsided by one hinge. Their left hand slapped blindly at the **Hearth-Spool** again—and pulled dry dead steam.
+“*Trying!*” Gamer wheezed, dragging one knee upright through freezing puddle water. Ribs screaming white hot with every half-breath, they hooked two trembling fingers straight around the brass **Hearth-Spool** riding at their hip.
 
-*0 / 3 Winds.* Empty. Shaking.
+*One crisp click.*
 
-P.I.P. swooped wildly down right in front of Gamer’s bleeding chin, tiny holographic chassis crackling blue-white. “Hold on—hold on, I can patch the visor, I can boost—”
+Sharp, biting **mint vapor** hissed cleanly out of the spindle—knotting cold ache back down into tolerable sting (**`2 / 3` Winds left**).
 
-Vail walked forward calmly across the white tile.
+Gamer kicked upward with fresh breath, swinging wild across the wet street just to force Vail one inch backward—
 
-Not rushing. No smirk. Just steady, light boots stopping four feet away. His **prismatic blade** dropped low at his side—humming soft as a clock pendulum.
+And **the neon rain snapped straight out into dead *Crater-01* vacuum.**
 
-“Enough,” he said gently. “You fought remarkably well for an unlisted anomaly. Even my own margins couldn’t account for how long you stayed on your feet.”
+Sound died flat as a dropped lid.
 
-Gamer tried to haul themselves upright—and their bruised left knee gave clean out, slamming back down onto hard pearl tile.
+Zero rain. Zero sirens. Zero hiss of soaked asphalt. Zero echo of their own pounding pulse except the tight blood drumming sharp behind both eardrums. Just cold silver moon dust swirling upward in slow, ghostly ribbons around Gamer’s knees inside an infinite chalk-white light while their cracked helmet visor screamed a jagged red oxygen warning right into their left ear.
 
-Vail didn’t raise the blade at Gamer’s throat.
+Everything moved heavy and bright. A stray tear of spilled coolant off Gamer’s sleeve drifted silently past their chin like clear glass beads floating inside *Bay-88*.
 
-Instead, **he reached one clean pale hand calmly past Gamer’s bruised shoulder—straight toward P.I.P.**
+Gamer caught the **Warden pike** two-handed as Vail floated silently downward three inches above the dead lunar plating—no dust kicking beneath his heels, orbiting cyan-gold shards hovering motionless like clock hands around his shoulders, his pristine pearl-white vest completely spotless even against gray crater ash.
 
-The air between Vail’s fingertips tightened into crisp white wireframe squares—tiny deletion brackets folding open cleanly around P.I.P.’s fluttering shell.
+Then a thin, pale **golden seal** flashed silently tight around the brass **Hearth-Spool** hanging at Gamer’s belt.
 
-“Your build is salvageable once we clear the feedback loop,” Vail murmured, his voice almost tender—the voice of a surgeon lifting away a splinter. “**This part** was always just sentiment left in the drawer. A nervous echo talking back to its own loneliness. Let me prune the clutter, Seed-Walker—and you’ll finally stop aching.”
+**`LEDGER AUDIT: DRAW RATE LOGGED.`**
 
-Frozen terror locked hard inside Gamer’s chest.
+Gamer lunged left to slap it away—too slow in thick lunar recoil. A second bright ribbon of pale mint vapor peeled cleanly off the brass spindle **straight into dry golden sparks before a single molecule could touch Gamer’s lungs** (**`1 / 3` Winds left**).
+
+“You lean heavily on the third draw,” Vail said—voice carrying strangely direct and gentle inside Gamer’s helmet despite the empty vacuum around them. “Every crisis, right when the bruised ribs catch up. Back at *Hydro-Dome*, back beneath the launch rail, right now. I left the margin wide enough for you to feel safe there. It makes the taper cleaner.”
+
+A heavy dread—colder than the dead silver dust around their shins—settled straight behind Gamer’s collarbones.
+
+*He’s even watching how I breathe.*
+
+Every clean swing Gamer had spent an entire odyssey perfecting hung visibly inside Vail’s twin golden frames. Not just the pike’s arc. Not just the pause-switch. *Every pivot, every breath recovery, every small desperate crutch they’d worn shiny crossing three worlds.* The **Warden pike** felt suddenly monstrously heavy inside both hands—like swinging a tool built straight from a blueprint nailed to Vail’s own wall.
+
+Gamer looked down once through the stinging dust toward the floor beneath their boots—silver grit curling silently over an old scuff mark left by a lunar crane—and felt one quiet fierce steadiness snap dead-center behind their bruised breastbone.
+
+Vail swept one clean step forward, blade rising high for the neat, surgical finish—no anger, no taunt, just tidy closure.
+
+*Stop walking down your own grooves.*
+
+Gamer dropped the clean **Warden pike** from their left grip—letting the polished shaft swing loose across their right wrist just long enough to pull Vail’s eyes half a degree high. Their **left hand** snapped back across their belt strap, dragging out **Bram’s chipped starter pickaxe** in one wild, ugly, off-handed hook!
+
+No textbook shoulder drop. No neat low-to-high bevel. Just desperate notched iron whipped upward from the wrong elbow, wrong tempo, zero balance—pure un-graphed stubborn grit swinging through silent silver dust.
+
+*SCREECH.*
+
+Ugly dead iron bit hard straight across pristine golden light.
+
+For the first time since the fight began, **Calder Vail stopped cleanly halfway through a step.**
+
+Just half a millimeter off-center—but enough. His flawless prismatic blade actually *skidded* sideways across the old crooked diagonal notch bitten into the pickaxe’s heel, throwing one wild shower of jagged orange sparks straight up across the glowing rim of his spectacles.
+
+Vail’s left eyebrow rose a hair. Not anger. Real, unscheduled surprise.
+
+Then the interlocking brass rings of his astrolabe snapped furiously tight behind his shoulders.
+
+A blinding golden shockwave detonated dead-flat out of his palm, catching Gamer squarely across the sternum and launching them hard through silent silver dust—ribs singing fire, helmet spinning white. Mid-skid, half-blind and fighting the dark pulling hard at the corners of their eyes, Gamer slapped their brass **Hearth-Spool** blindly with their elbow, swallowing the **last ragged puff of mint vapor** just to stay conscious (**`0 / 3` Winds left**).
+
+*Snap.*
+
+The lunar plating disappeared cleanly back into the cold, spotless pearl-white floor of ***The White Atrium***.
+
+Sound rushed back hard—only one harsh, ragged wheeze echoing off distant infinite walls.
+
+Gamer hit the seamless white floor flat on their spine. **The polished Warden pike tore out of numb fingers, clattering useless ten full paces away.** It spun twice across flawless tile, gleaming like a forgotten needle in a marble hall, then stopped dead past the central arch.
+
+Gamer stared at it through one half-closed eye, chest heaving raggedly for air that tasted flat as dried chalk. Ten feet might as well have been a whole era.
+
+One scuffed boot caught—slipped—and Gamer forced themselves awkwardly up onto **one bruised knee**. Blood tasted sharp and copper behind their cracked lip. Their shattered visor hung crooked down one cheek by a single bent hinge. By sheer panicked reflex, Gamer’s trembling left hand slapped hard at the **Hearth-Spool** one last time—
+
+*Hiss.*
+
+Nothing. Dry dead steam. Not a trace of mint left on the coil.
+
+**`0 / 3` Winds.** Empty. Shaking.
+
+P.I.P. swooped wildly straight down in front of Gamer’s bleeding chin, tiny blue-white chassis crackling ragged sparks across its cracked fin. “Hold on—hold on, keep breathing, I can reroute the visor seal, I can pull reserve from the rig—”
+
+Across the bare pearl-white floor, **Calder Vail walked forward.**
+
+No rush. No victorious smirk. Not even the faint whisper of dust beneath his soles—just clean light boots measuring four quiet paces before stopping smoothly four feet out of reach. The three interlocking brass rings behind his collar clicked slowly back into alignment, settling into a calm, steady golden halo while his **prismatic blade** dropped low beside his leg, humming soft and even as a grandfather clock pendulum inside an empty museum.
+
+“Enough,” he said gently—his voice carrying the strange, terrible kindness of a parent lifting a cracked lantern out of a stubborn child’s grip before bedtime. “You stayed upright remarkably long for an unlisted anomaly. Even my own margins couldn’t account for how hard you refuse to sit down. Look at your hands. There is nothing left to prove down here.”
+
+Gamer spat thin pink copper onto the spotless mirror floor—leaving one ugly, defiant smear straight across white perfection—and dug torn fingernails into the smooth seam beside their boot, hauling their weight upward to stand.
+
+Their bruised left knee buckled straight out beneath them, slamming back down onto hard unyielding tile with a dull sickening thud that emptied the last warm breath out of their chest.
+
+Still, Vail didn’t raise the blade at Gamer’s throat.
+
+He didn’t want a corpse. He wanted a tidy shelf.
+
+Instead, **he reached one clean, pale hand calmly past Gamer’s slumped shoulder—straight toward P.I.P.**
+
+The quiet air between Vail’s outstretched fingertips pulled tight into crisp white wireframe squares—tiny razor-sharp deletion brackets folding politely open around P.I.P.’s shivering little frame, closing slowly inward without a flicker of rage.
+
+“Your build is salvageable once we clear the feedback loop,” Vail murmured softly—no malice, just the calm voice of a careful surgeon lifting a splinter from bruised skin. “**This part** was always just sentiment left sitting in the drawer. A nervous echo talking back to its own loneliness. Let me prune the clutter, Seed-Walker—and you’ll finally stop aching.”
+
+Frozen terror clamped cold and solid straight around Gamer’s ribs. Their throat tore dry around a sound too broken to come out loud.
 
 *Don’t touch them—!*
 
-Gamer reached blind for the fallen pike—too far, knuckles scraping empty white tile—
+Gamer threw their whole torn weight forward blindly toward the fallen **Warden pike**—far too slow, bleeding knuckles scraping helpless across smooth white glass while their vision swam black around the cracked visor edge—
 
-And **P.I.P.’s light stopped trembling.**
+And right in front of Vail’s quiet fingertips, **P.I.P.’s light stopped trembling.**
 
 ---
 
 ## Chapter 50 — The Unlisted Answer
 
-The white deletion brackets closed two inches from **P.I.P.’s** shell.
+The white deletion brackets closed two inches from **P.I.P.’s** scarred shell.
 
-Gamer choked out a raw shout, lunging across smooth tile on torn knuckles—
+Every edge hummed sharp and sterile, closing inward like four clean blades folding a crooked corner off a blueprint. Gamer choked out a raw shout, throwing their chest forward across slick tile on bleeding knuckles—too far, too bruised, knees burning hot beneath torn cloth. Their fingertips missed P.I.P.’s trailing tail-spark by the width of a single breath.
 
-**And P.I.P. didn’t run backward.**
+**And P.I.P. didn’t dart backward.**
 
-It flew **straight into the gap.**
+It stopped mid-shiver, tilted its tiny chipped antenna once toward Gamer’s dirt-streaked visor, and dimmed all the frightened chatter clean out of its core. No spinning panic. No desperate glance toward the white walls closing around them.
 
-Right past Gamer’s bleeding lip. Dead into the pale wireframe cage wrapping out of **Calder Vail’s** outstretched palm.
+Then it flew **straight into the gap.**
+
+Right past Gamer’s bleeding lip. Dead into the narrowing white wireframe cage blooming out of **Calder Vail’s** outstretched palm.
 
 *WHOOM.*
 
-Not a glass chime. A warm, fierce bell note that vibrated straight through the soles of Gamer’s boots.
+Not a glass chime. Not an override bell. A deep, warm bronze chord that rattled straight upward through the soles of Gamer’s boots, vibrating behind their ribs like a hammer ringing home on a living forge—**strong enough to make every silent marble rib inside the chamber answer back out of tune.**
 
-**Dual golden wireframe halos** detonated wide around P.I.P.’s little shell—counter-rotating fast and steady, bleeding a soft, blazing **cyan prism wake** straight into Vail’s sterile air! The deletion brackets cracked like dry ice and blew outward in harmless sparks.
+**Dual golden wireframe halos** detonated wide around P.I.P.’s small scarred frame—counter-rotating fast and steady, pouring a fierce, luminous **cyan prism wake** straight into Vail’s dead-still air. The clean white deletion brackets cracked like frozen pane-glass, splintering downward from top to bottom before scattering outward into harmless, drifting gold sparks that hissed faint blue smoke against spotless white tile.
 
-No fidgeting. No nervous rock pun. No trembling apology tacked onto the end.
+For one breathless moment, P.I.P. didn’t look like a lantern or a leftover echo tucked inside someone’s shoulder strap. It looked like a small, stubborn compass finally pointing straight north.
 
-P.I.P. hovered six inches straight in front of the glowing **Golden Spectacles**—small, scarred, unblinking, **completely clear**:
+No fidgeting. No nervous rock pun tucked behind a tight grin. No trembling apology tacked onto the last breath to make itself smaller.
 
-“**Maybe you need a clumsy half, mister**,” P.I.P. said—voice ringing clean and steady across infinite pearl-white tile, “**because we’re still here and we brought friends.**”
+P.I.P. hovered six steady inches straight in front of the glowing **Golden Spectacles**—tiny, scratched from three worlds of ash and rain, unblinking, **completely clear**. Every scar across its little brass casing caught the bright cyan wake spilling off both spinning rings—the tiny dent from *Basalt Maw*, the pale salt smudge off *Glass-Weir*, the dull soot mark earned deep inside the *Bedrock Sanctum*. Nothing wiped smooth. Nothing hidden.
 
-For the first time since they entered *Layer 0*, **Calder Vail froze.**
+“**Maybe you need a clumsy half, mister**,” P.I.P. said—its voice ringing clean and unhurried across infinite pearl-white tile, “**because we’re still here and we brought friends.**”
 
-Half a beat. Barely a breath—his outstretched fingers twitching one millimeter shy of P.I.P.’s blazing outer ring.
+For the first time since Gamer stepped out of the shaft into *Layer 0*, **Calder Vail froze.**
+
+Half a beat. Barely a breath—his pale outstretched fingers hovering one millimeter shy of P.I.P.’s blazing outer ring while the neat prism geometry inside both golden lenses stuttered blind against a warm, living color it had never indexed before. The faint rotating tri-circle halo hovering behind his pearl-white shoulders hitched once, lost a fraction of a turn, and trembled—just once—like a clock spring skipping a tooth.
 
 *All the room Gamer needed.*
 
-Gamer didn’t scramble toward the gleaming **Warden pike** lying ten feet away. That weapon belonged in Vail’s ledger. Every balance point on its shaft had already been weighed, graded, and solved inside two golden lenses.
+Gamer didn’t scramble sideways toward the gleaming **Warden pike** resting ten full paces away. For half a heartbeat, their eyes flicked toward its bright clean shaft gleaming untouched across smooth marble—remembering how crisp its weight had felt, how easily it had cut lunar scaffolding apart. And then they remembered Vail turning that exact polished edge aside without lifting a heel off the floor. That weapon belonged inside Vail’s ledger. Every ounce of leverage along its shaft had already been weighed, graphed, and solved inside those two glowing lenses.
 
-**Gamer kicked upright off one torn knee—leaving the pike flat behind them.**
+**Gamer kicked upright off one bruised knee—leaving the Warden pike flat on the floor behind them.**
 
-Left fist closed hard around **Bram’s chipped starter pickaxe**—ugly iron, notched bevel, rough leather rubbed dark by sweat across three worlds.
+Their torn left fist closed hard around **Bram’s chipped starter pickaxe**—ugly patched iron, rough crooked bevel, dark leather grip polished shiny by bruised thumbs and cold mornings across three stacked worlds. Even through torn wool glove, Gamer felt the stubborn ridge of the **Cold-Iron Patch** Bram had hammered quiet beside a cooling forge without charging a coin.
 
-Right hand snapped straight down into their cracked pack and dragged out **Saffron’s chipped clay mug.**
+Their right hand ripped open their chest pouch and dragged out **Saffron’s chipped clay mug.**
 
-Not full of stew. Not shining gold. Just cracked stoneware stained inside the lip with **a dried, flaky ring of cyan *Spore-Mire* resin**—the stubborn living filter that had cooled *Geode-Hearth’s* vents, laced *New Babel’s* 5G dish, and kept **Crater-01’s** server bunker breathing when Vail’s pristine metal almost suffocated.
+Not full of broth. Not enchanted gold. Just cracked stoneware worth zero silver on any trade counter, stained stubbornly around the inside hairline crack with **a dried, flaky ring of cyan *Spore-Mire* resin**—still faintly carrying the warm creased ghost of **honey-bun wax paper** tucked beneath it inside the pouch. The unglamorous living filter that had cooled *Geode-Hearth’s* vents, crept up *New Babel’s* damp 5G canopy dish beneath Dr. Maya’s rain-soaked tarps, and quietly kept **Crater-01’s** server bunker breathing when Vail’s spotless titanium nearly suffocated in its own dust.
 
-“*Still carrying junk*,” Vail breathed, snapping his **prismatic blade** smoothly up on reflex—expecting a steel lunge, reading the shoulder line, ready to turn a neat parry—
+“*Still carrying junk*,” Vail breathed—almost disappointed, snapping his **prismatic blade** smoothly up on reflex, measuring the shoulder line, ready to slide a neat textbook parry under the iron hook—
+
+Gamer didn’t flinch at the gleam of his edge. Behind their ribs, all three worlds pressed close at once. The hiss of Old Sal’s peat stove. Safira’s chipped bowl waiting dry on a dark shelf. Maren’s crossing-bell in wet fog. Toby’s brass button warming against their heart. UNIT-88 raising one blunt steel hand beside a blueprint of this exact crooked pickaxe.
 
 **Gamer didn’t parry.**
 
-They drove dead forward inside the arc of the glowing blade—**catching the blinding prismatic edge flat against the ugly iron shoulder of Bram’s pickaxe**—and **slammed Saffron’s spore-smudged clay mug straight through the gap onto the humming golden edge of Vail’s astrolabe and lens!**
+They drove dead straight inside the blinding arc of the blade—**catching the roaring golden edge flat against the ugly iron shoulder of Bram’s pickaxe**—and **slammed Saffron’s spore-smudged clay mug hard through the open gap straight onto the humming rim of Vail’s brass astrolabe and golden lens!**
 
 *CRACK.*
 
-Clay burst wide open across spotless pearl-white light.
+Heavy brown stoneware burst wide open straight between their faces.
 
-**Living cyan spore-dust exploded outward straight between them.**
+**Living cyan spore-dust exploded outward in one thick, silent bloom.**
 
-No code. No damage multiplier. No entry inside a neat margin column.
+Then—everything stopped trying to move.
 
-*Tiny glowing spores* drifted thick and wild straight into the dead-clean, dustless air—sticking to Vail’s spotless **pearl-white vest**, clinging to the glowing edge of his brass astrolabe, dusting the smooth glass of his **Golden Spectacles**!
+No crash of steel. No sweeping counter-chord. Just a sudden, astonishing **silence** rolling outward across spotless white infinity—deeper even than *Crater-01’s* vacuum, heavier than the dead tile beneath *Scribe Penn’s* watch arch.
 
-And for the very first time in four hundred test builds and Seeds, **the air inside *The White Atrium* smelled like wet earth, warm cellar stone, and summer moss.**
+Tiny glowing cyan spores hung wide in the dustless museum air, turning slow and wild without waiting for a physics clock to assign their paths. They settled unhurried across Vail’s immaculate **pearl-white sleeveless vest**. They dusted the smooth spinning grooves of his brass astrolabe. One bright damp mote floated slowly down straight past his cheek, caught on the curved lower rim of his **Golden Spectacles**, and sat there glowing soft blue-green against pure gold.
 
-The simulation tried to read it.
+Others drifted lazily down onto the mirror-bright pearl tile—**refusing to dissolve.**
 
-Gamer felt the whole chamber stutter violently underneath their heels—**one raw, uncomputable error tearing outward straight through the clean math**:
+The whole sterile chamber visibly strained to clean itself.
 
-*`OBJECT: UNOPTIMIZED CLAY VESSEL — SURVIVABILITY: +0.04%`*  
-*`RESIDUE DETECTED: LIVING COOLANT CULTURE [SPORE-MIRE / CANOPY / HYDRO-DOME]`*  
-*`ERROR: CANNOT DELETE LIFE SUPPORT.`*
+First pass: a faint, polite sweep of pale white grid-light brushed sideways across the floor between their boots, trying to lift the mess like dust swept off a desk. The spores didn’t vanish. They merely swirled upward twice, bright and thick, catching soft light off the ceiling panels.
 
-Vail’s face went utterly slack—just a stunned, breathing human man staring straight through a haze of bright cyan dust glowing against his own palm.
+Second pass: high above their heads, the vast white dome flickered faint slate-blue—once, twice, dimming like a strained bulb struggling on half-current before stuttering hard back to white. Somewhere deep inside the hidden walls, **silent vents gasped weakly open and slammed shut again**, trying to filter something warm and damp they had never been taught to measure. A faint low hum rippled beneath Gamer’s bruised boot soles—the unmistakable sound of tidy machinery yanking open every drawer it owned and finding zero matching labels inside.
 
-“Wait—” he whispered, reaching toward the fractured mug shard clinging wetly to his wrist. “Why is that—*it was just a mug*—”
+Third pass: *nothing answered.* The grid went flat and quiet.
 
-“It’s how the room breathes,” Gamer panted hard against the screaming golden light pressing between the pickaxe and his blade. **Bram’s ugly iron held.** Not clean—*screaming white sparks, bent hot, stubbornly refusing to break*—while **P.I.P.’s dual halos** slammed wide beside Gamer’s cheek, pushing together with every living breath left in both of them!
+Because for the first time in **four hundred test builds and Seeds**, the air inside ***The White Atrium*** wasn’t sterile.
 
-“**Stop locking the door!**” Gamer roared—and **twisted the chipped pickaxe hard upward!**
+It smelled like **wet cellar stone**. Like bruised fern stems snapping clean after a hard summer rain. Like damp moss curling thick off creek-wood, like cool ash inside a village stove, and the heavy sweet breath of **real brown dirt waking up after winter.**
 
-*PING-CRACK!*
+Gamer breathed it deep into their aching, bruised ribs—almost dizzy with it—feeling a hot sting flash abruptly behind their eyes. They weren’t just fighting in a glass box anymore. They were standing inside the smell of every road they’d walked.
+
+Across the iron lock between them, Gamer watched *The White Atrium* choke cleanly on something too small and too stubborn to throw away.
+
+A single pale line cracked raw across the blank white sky above their shoulders—jittering twice, letters overlapping like crowded pencil notes along an old margin, before tearing outward into blind unmapped gold:
+
+**`OBJECT: UNOPTIMIZED CLAY VESSEL — SURVIVABILITY: +0.04%`**  
+**`RESIDUE DETECTED: LIVING COOLANT CULTURE [SPORE-MIRE / CANOPY / HYDRO-DOME]`**  
+**`ERROR: CANNOT DELETE LIFE SUPPORT.`**
+
+The glowing blade locked against Bram’s pickaxe trembled once—just slightly—and dimmed half a shade from white-gold to tired, mortal amber.
+
+For one long, naked heartbeat, **neither of them pushed.**
+
+Calder Vail’s face went completely slack. Not the grimace of an angry god losing a throne. Not even terror. Just a stunned, exhausted human man breathing in the impossible smell of wet moss for the first time in longer than he knew how to count.
+
+Slowly, clumsily—for the first time looking less like an architect and more like a man who had stayed awake too many nights keeping lamps lit alone in an empty building—his free hand lifted away from the hilt of his blade. One pale, trembling thumb brushed carefully across a **wet, jagged shard of brown stoneware** clinging faintly against his rolled charcoal cuff.
+
+When he pulled his thumb back, a smear of bright, living **cyan spore-dust** clung damp and uneven right across the clean print of his skin.
+
+He stared straight down at his own thumb.
+
+Not through the gleaming ledger. Not through four hundred neatly tallied resets, folded safety margins, and immaculate glass shutters bolted tight against grief. Just a tired man staring at honest living mud staining spotless skin—finally feeling, all at once and four hundred drafts too late, how dry, quiet, and impossibly cold every locked room had been.
+
+His chest rose once in a tiny, shaky breath that didn’t sound clipped or rehearsed.
+
+“Wait—” Vail whispered, voice cracking thinly out of its smooth, practiced calm. He tilted his head just enough that the cyan-dusted spectacles caught the pale living haze curling between them. “Why is that—*I swept this hall four hundred times.* Every fracture. Every speck. It was just a mug. Just—clutter off a crooked shelf—I measured it myself, zero point zero four percent—”
+
+“It’s how the room breathes,” Gamer wheezed hard against the trembling hum shaking both forearms. Every joint across their bruised shoulders screamed under the press—but **Bram’s ugly iron held.** Not clean—*screaming white sparks where the dimmed prism blade bit hot into the cold-iron patch, scarred handle bending faintly inside Gamer’s blistered grip, stubbornly refusing to snap.*
+
+Beside Gamer’s right cheek, **P.I.P.’s dual counter-rotating golden halos** blazed wide and steady—pouring clean warm cyan light straight out alongside Gamer’s battered ribs, matching every stubborn pulse of Gamer’s heart without a single flicker of static.
+
+“You didn’t save anyone by wiping the dust off!” Gamer roared—tears and sweat cutting pale bright channels straight across soot-stained cheeks—and **twisted the chipped starter pickaxe hard upward with both hands!**
+
+*PING-CRACK.*
 
 A single razor line snapped clean **down the exact center of Calder Vail’s left Golden Spectacle lens.**
 
-No roar of doom.
+No shriek of doom. No booming fanfare.
 
-A quiet, unmistakable sigh of breaking glass—followed by a **hurricane of shattering pearl-white mosaic**.
+Just one quiet, unmistakable sigh of breaking glass—followed instantly by **a slow, breathtaking hurricane of shattering pearl-white mosaic.**
 
-All three rotating tri-circle arches cracked outward simultaneously! The miniature **Past, Present, and Future** crystal prisms flared blazing gold—and **dissolved**, freeing every frozen street, every creaking bridge plank, and every unscheduled cloud beneath them!
+All three giant rotating tri-circle arches split cleanly outward at once! Pieces of pale white marble drifted apart like loose ice melting off a spring creek. Overhead, the three floating **Past, Present, and Future** crystal prisms flared blinding gold—hung suspended a single clean, ringing breath—and **dissolved**, dropping every invisible weight off every street, every wet harbor plank, every buzzing awning, and every unscheduled cloud stacked miles beneath their feet.
 
-The blinding prismatic blade shattered silently into drifting blue dust.
+The blinding prismatic blade crumbled silently out of Vail’s slack fingers into soft drifting cyan motes that tumbled harmlessly across Gamer’s torn sleeves—bright, harmless, cooling instantly like dying hearth-sparks caught in summer dusk.
 
-**Calder Vail hit the floor on real boots**—staggering back one clumsy, heavy, completely human step before catching himself hard against the broken stump of the center arch.
+**Calder Vail hit the floor on real boots**—no floating half-inch off the ground, no effortless grace—staggering back one clumsy, heavy, completely human step before catching himself hard with one bare palm against the splintered stone stump of the central arch. A thin line of grey dust smeared cleanly across his palm. For the first time, he looked down at his own cracked left lens—one razor-white fault dividing gold straight down the middle—and didn’t raise a finger to polish it away.
 
-Silent pearl-white tiles dissolved outward past the rim of the room, revealing **vast, jagged, breathtaking black space** glittering overhead with real, unmapped, *non-voxel* stars—and tearing cold howling starlight straight past Gamer’s torn sleeves!
+Past the cracked outer rim of the broken chamber, spotless pearl-white tiles peeled cleanly away into silence—row after weightless row flaking gently outward until **vast, jagged, breathtaking black space** opened wide overhead, glittering with real, unmapped, *non-voxel* stars. Deep, uneven pinpoints of silver, faint blue, warm amber—scattered messy and alive without a single straight line between them.
 
-Gamer stumbled forward one breathless step, chest heaving—gripping **Bram’s bent, glowing starter pickaxe** in one raw fist while **a single faint cyan smudge** clung stubbornly across their knuckles.
+And straight through the open dark tore **cold, furious, honest wind**—whipping past Gamer’s bruised throat and torn jacket sleeves, carrying the sharp bright smell of real rain climbing up from far below, high iron altitude, and wide unscheduled sky.
 
-Beside them, **P.I.P.’s** dual golden halos pulsed slow, warm, and steady—no flicker, no glitch.
+It stung Gamer’s split lip. It tugged wildly at the hanging hinge of their broken visor. It made their aching ribs hurt harder than they had in three entire worlds—and somehow, breathing it deep into dry lungs felt like waking up for the very first time.
 
-From directly below the cracked edge of the open floor, **a sharp, ragged shout tore upward straight out of real wind**:
+Gamer stumbled forward one ragged, dizzy breath, boots scraping real grit across the broken edge of the marble floor—still gripping **Bram’s bent, glowing starter pickaxe** in one raw fist while **a single faint cyan spore smudge** clung stubbornly across their torn knuckles.
+
+Beside their cheek, **P.I.P.’s** dual counter-rotating golden halos pulsed slow, warm, and unbroken—zero flicker, zero static, casting a quiet gentle ring of blue-gold light over Gamer’s bruised brow as real night air rushed cool between both of them.
+
+Then—directly below the jagged open lip of the broken floor, **a sharp, ragged shout tore upward straight out of real wind**:
 
 “*HEY! MOLE-RAT—! ANYONE UP THERE?!*”
 
@@ -4484,3 +5413,49 @@ Straight ahead burned **open sky**—no seams, no margins, no locked doors.
 “Well,” Gamer said softly, resting one hand light beside Vex’s on the rail. “Guess we’re not the only ones out here.”
 
 The stars shone back—crooked, bright, and entirely unwritten.
+
+---
+
+## Post-Credits — The Countess
+
+Three full seconds of black.
+
+Not the warm quiet between stars. Just flat, breathless dark where the bell note still hung thin in the cold—*`…E4.`*—until a single black-glass resonator clicked off across light-years nobody had ever drawn on a map.
+
+Beneath a vaulted ceiling taller than *New Babel*, a narrow brass receiver went silent.
+
+A single drop of light fell across polished slate—not warm gold like *Geode-Hearth*, not wet neon like the streets above it. White-crimson radiance, so sharp the air bowed inward before it touched the floor.
+
+At the far end of the hall, suspended like a child’s glass paperweight between gilded iron ribs, drifted a tiny pale sphere holding three stacked rings and one fractured silver Moon. Inside its museum frame, a lone figure in pearl-white stood tiny and tired behind a cracked spectacle lens, steadying his shutters with no idea the wire running into his collar rose straight out of his own ceiling.
+
+The shadows beneath the archway parted.
+
+She was shorter than the brass candle-stands flanking the stair—small enough that the carved obsidian doorframe towered three times her height above the brim of her hat. Yet every marble pillar down the nave seemed to lean slightly away when she stepped onto the glass.
+
+A wide-brimmed black velvet hat shadowed pale porcelain skin and calm, smiling eyes the color of cooling embers. Beneath a high-collared midnight gown laced tight in crimson silk and tarnished gold, her silhouette curved dramatically—full, lush, unmistakable in every bold, stylized line, structured bodice straining gently across a generous bust, narrow waist flaring straight into wide sculpted hips and thick, poised thighs gliding forward beneath a split velvet hem. Dark silk gloves clicked softly as one thumb slid a slender gilt key free from the ring at her wrist.
+
+She paused beside the floating paperweight.
+
+For one beat she regarded the tiny cracked glasses inside *Layer 0* the way a collector studies a moth that broke its pin.
+
+“Oh, Calder,” she murmured—velvet-soft, amused, almost fond. “Four hundred neat drafts, and you still let them steal the compass.”
+
+Her gloved fingers closed around the suspended sphere—not crushing it, merely turning it half an inch toward her palm.
+
+**Power flooded the hall.**
+
+Not sparks. Not static. A blinding tide of white-gold and deep arterial crimson surged out from beneath her heels, igniting every tarnished sconce, snapping dust into frozen halos, pouring straight up through the vaulted glass until the darkness outside burned like split daylight.
+
+Every pendulum hanging along the gallery shuddered.
+
+A tall brass clockface halfway down the aisle split in two—its hands jerking backward three ticks, slamming forward five, then locking dead-still under the weight of her gaze as the very floorboards rippled like water caught in a clenched fist.
+
+*Time itself flinched.*
+
+Down past the edge of the glass, across unmapped black space, the tiny departure light of the **Seed Engine** still drifted outward—unaware that the single note answering its bell had never been a welcome.
+
+Her smile widened a fraction beneath the wide brim.
+
+A crown of burning crimson-gold rings bloomed silently behind her shoulders, drowning the entire frame in searing light.
+
+**The Countess has woken.**

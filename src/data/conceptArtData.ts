@@ -1,4 +1,4 @@
-export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'villain' | 'jackets';
+export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'bosses' | 'act2' | 'act3' | 'villain' | 'jackets';
 
 export interface ConceptArtItem {
   id: string;
@@ -15,7 +15,7 @@ export interface ConceptArtItem {
   wardrobeNote: string;
   reviewPrompt: string;
   sourceDocId: string;
-  aspect?: 'video' | 'portrait';
+  aspect?: 'video' | 'portrait' | 'square';
 }
 
 export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
@@ -590,6 +590,106 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     sourceDocId: 'architect-villain',
   },
   {
+    id: 'villain-countess-key-art',
+    code: 'V-C',
+    category: 'villain',
+    categoryLabel: 'Villains & Finale',
+    variation: 'The Countess · Key Art',
+    title: 'The Countess · Sovereign Silhouette',
+    location: 'Vaulted Obsidian Hall (Beyond Layer 0)',
+    weatherPhase: 'Loop 10+ Post-Credits · White-Gold & Crimson',
+    imagePath: '/src/assets/images/countess_key_art_1798409978716.jpg',
+    alt: 'Painterly gothic anime key art of The Countess standing poised beneath a dark obsidian vaulted archway, wearing a wide-brimmed black velvet hat, high-collared midnight-velvet gown laced in crimson silk and antique gold, silk gloves holding gilt keys, backlit by stark white-gold and arterial crimson light',
+    summary:
+      'True sovereign power quietly running Calder Vail the entire time. Fuses classic gothic aristocratic poise with short petite stature and bold curvy anime-stylized proportions, holding antique gilt keys beneath a wide-brimmed velvet hat.',
+    wardrobeNote:
+      'Breaks Seed-Walker’s cozy amber/cyan rule completely—midnight velvet, crimson silk lacing, tarnished gold, and blinding white-gold rim light.',
+    reviewPrompt:
+      'Does this strike the right contrast between aristocratic elegance and overwhelming Loop 10+ endgame menace?',
+    sourceDocId: 'countess-prompts',
+    aspect: 'portrait',
+  },
+  {
+    id: 'villain-countess-sprite-ref',
+    code: 'V-D',
+    category: 'villain',
+    categoryLabel: 'Villains & Finale',
+    variation: 'The Countess · Sprite Sheet',
+    title: 'The Countess · Hybrid 2.5D Boss Sprite Reference',
+    location: 'Godot 4 Sprite3D Pipeline',
+    weatherPhase: 'Turnaround · Front / Side / Back + Expressions',
+    imagePath: '/src/assets/images/countess_sprite_ref_1798409980049.jpg',
+    alt: 'Pixel-art character turnaround sprite sheet for The Countess showing front, back, and side views of her short curvy silhouette in a high-collared midnight-velvet gown with crimson lacing, gilt key prop, and two close-up ember-eyed portraits',
+    summary:
+      'In-game pixel-sprite turnaround reference translating her gothic silhouette, gilt key, crimson lacing, and ember-eyed smile directly into Seed-Walker’s normal-mapped Sprite3D pipeline.',
+    wardrobeNote:
+      'Retains short stature and readable bold curves so she reads unmistakably even beside taller brass candle-stands.',
+    reviewPrompt:
+      'Strong silhouette clarity across front, side, and back views—ready to refine into an 8-direction Sprite3D atlas.',
+    sourceDocId: 'countess-prompts',
+    aspect: 'portrait',
+  },
+  {
+    id: 'villain-countess-archive-portrait',
+    code: 'V-E',
+    category: 'villain',
+    categoryLabel: 'Villains & Finale',
+    variation: 'The Countess · Archive Portrait',
+    title: 'The Countess · Awakening Close-Up',
+    location: 'Echo Archive / Post-Credits Tease',
+    weatherPhase: 'Ring Crown Ignition · Obsidian Void',
+    imagePath: '/src/assets/images/countess_archive_portrait_1798409980940.jpg',
+    alt: 'Dramatic close-up portrait of The Countess tilting her chin beneath a wide-brimmed black velvet hat, porcelain skin lit sharply from below by crimson-gold sparks, ember eyes smiling as a burning geometric ring crown ignites behind her high crimson collar',
+    summary:
+      'Square portrait card built for the Echo Archive unlock once Loop 10+ completes—catching the exact half-second before the burning crimson-gold ring crown swallows the frame.',
+    wardrobeNote:
+      'High crimson-and-gold embroidered collar paired with dark velvet hat shadow and burning halo sparks.',
+    reviewPrompt:
+      'Works cleanly as the square unlock portrait beside Calder Vail’s ledger in the Loop 10+ archive.',
+    sourceDocId: 'countess-prompts',
+    aspect: 'square',
+  },
+  {
+    id: 'villain-countess-paperweight-hall',
+    code: 'V-F',
+    category: 'villain',
+    categoryLabel: 'Villains & Finale',
+    variation: 'SC-53 · Shot 1',
+    title: 'The Paperweight & Receiver (…E4 Echo)',
+    location: 'Vaulted Obsidian Cathedral',
+    weatherPhase: 'Post-Credits Opening · Receiver Clicks Off',
+    imagePath: '/src/assets/images/countess_paperweight_hall_1798409979990.jpg',
+    alt: 'Wide cinematic gothic hall where a glowing glass sphere hangs between gilded iron ribs holding all three stacked worlds and a tiny pearl-white figure with cracked glasses tethered upward into the dark ceiling, beside a brass receiver plinth and a single white-crimson drop of light',
+    summary:
+      'Resolves the …E4 echo at the end of Chapter 52 (Open Sky): the brass receiver clicks silent while all three stacked worlds—and Calder Vail himself—hang suspended like a tiny glass paperweight tethered straight upward into her ceiling.',
+    wardrobeNote:
+      'No character foreground yet—pure architectural dread before she steps out from the arch.',
+    reviewPrompt:
+      'Immediately flips the warm triumph of Open Sky into cosmic dread without contradicting Vail’s Layer 0 ending.',
+    sourceDocId: 'countess-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'villain-countess-awakening-surge',
+    code: 'V-G',
+    category: 'villain',
+    categoryLabel: 'Villains & Finale',
+    variation: 'SC-53 · Shot 3',
+    title: 'Time Shudders — “The Countess Has Woken.”',
+    location: 'Vaulted Obsidian Cathedral (Final Frame)',
+    weatherPhase: 'Full Surge · Clock Split & Ring Crown',
+    imagePath: '/src/assets/images/countess_awakening_surge_1798409980895.jpg',
+    alt: 'Explosive low-angle post-credits frame of The Countess cradling the three-world glass sphere while white-gold and crimson energy erupts from beneath her heels, splitting a giant brass clockface in two, rippling the black floor like water, and igniting a vast crown of concentric burning rings behind her shoulders',
+    summary:
+      'Climax keyframe for the final page of the novel and Loop 10+ game stinger: her radiance blows open the dark cathedral, ripples the slate like water, splits the gallery clockface backward in time, and freezes floating dust into glowing halos.',
+    wardrobeNote:
+      'Low-angle framing amplifies her overwhelming aura while preserving her petite stature and bold silhouette.',
+    reviewPrompt:
+      'Final beat cuts straight from this overexposed crimson-gold bloom to obsidian title card: “The Countess has woken.”',
+    sourceDocId: 'countess-prompts',
+    aspect: 'video',
+  },
+  {
     id: 'act1-frontier-spore-mire',
     code: 'F-A',
     category: 'frontier',
@@ -763,6 +863,366 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     reviewPrompt:
       'Strong shelf presence—confirm spine width and whether to swap the right-panel front scene for NJ-A in final layout.',
     sourceDocId: 'master-spec',
+    aspect: 'video',
+  },
+  {
+    id: 'act1-worldboss-lantern-back',
+    code: 'WB-1',
+    category: 'bosses',
+    categoryLabel: 'World Bosses',
+    variation: 'Act I · Benign Giant',
+    title: 'Old Lantern-Back (Mountain Silt-Turtle)',
+    location: 'Act I Outer Basin · Reflecting River Weir',
+    weatherPhase: 'Unseen-Sun ceiling · Loop 1 golden godrays',
+    imagePath: '/src/assets/images/act1_boss_lantern_back_1798410644123.jpg',
+    alt: 'Wide Hybrid 2.5D voxel render of Old Lantern-Back, a mountain-sized ancient Silt-Turtle whose mossy amethyst-veined shell carries crumbling aqueduct arches, turquoise waterfalls, swaying brass lanterns, and fluttering golden Lantern-Moths under diffused golden godrays',
+    summary:
+      'Completes the missing Act I benign World Boss visual: a colossal mossy, amethyst-veined Silt-Turtle carrying crumbling medieval aqueducts, cascading turquoise waterfalls, swaying brass lanterns, and golden Lantern-Moths.',
+    wardrobeNote:
+      'Tiny scale-reference adventurer stands on the dark wet foreground stone holding a warm lantern.',
+    reviewPrompt:
+      'Nails peaceful monumental awe—should players be able to climb onto its lower shell ledges to harvest rare moss & crystal nodes?',
+    sourceDocId: 'act1-sprites-part2',
+    aspect: 'video',
+  },
+  {
+    id: 'act1-worldboss-monsoon-herdking',
+    code: 'WB-2',
+    category: 'bosses',
+    categoryLabel: 'World Bosses',
+    variation: 'Act I · Loop 2+ Storm',
+    title: 'The Monsoon Herd-King',
+    location: 'Act I Volcanic Basin · Monsoon Surge',
+    weatherPhase: 'Loop 2+ Misplaced Monsoon + godrays',
+    imagePath: '/src/assets/images/act1_boss_monsoon_herdking_1798410644010.jpg',
+    alt: 'Dramatic wide Hybrid 2.5D voxel render of The Monsoon Herd-King fusing sharp translucent amethyst Shard-Mantis scythe arms with broad teal Spore-Hulk mushroom shoulders crackling with lightning amid diagonal tropical monsoon rain slashing through golden godrays, while the tiny hero dodges an amber ground telegraph',
+    summary:
+      'Completes the missing Act I hostile World Boss visual: a storm-crowned alpha fusing amethyst Shard-Mantis scythes with bloated teal Spore-Hulk shoulders and lightning-charged rain-vent ridges during Loop 2+ Misplaced Monsoon.',
+    wardrobeNote:
+      'Hero dodges cleanly in breathable sleeveless vest and cropped trousers; amber crack telegraph pops sharply over wet basalt.',
+    reviewPrompt:
+      'Great read of the glowing floor telegraph right beneath diagonal monsoon rain—keeps boss readability effortless.',
+    sourceDocId: 'act1-sprites-part2',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-worldboss-leviathan-09',
+    code: 'A2-WB',
+    category: 'bosses',
+    categoryLabel: 'World Bosses',
+    variation: 'Act II · Drowned Turnpike',
+    title: 'Leviathan-09 (Surface Run · Phase 1)',
+    location: 'The Drowned Turnpike (−40 m → 0 m)',
+    weatherPhase: 'Sunset chop · bioluminescent neon tide',
+    imagePath: '/src/assets/images/act2_boss_leviathan_09_1798410648474.jpg',
+    alt: 'Monumental wide Hybrid 2.5D voxel render of Leviathan-09, half glowing cyan-plated mythic sea serpent and half rusted barnacled battleship hull with glowing porthole ribs, smashing through half-submerged concrete highway overpasses while a tiny voxel speedboat weaves past glowing neon mines',
+    summary:
+      'Flagship Act II World Boss: half bioluminescent sea-serpent, half rusted battleship hull dragging massive anchor chains through sunken highway spans, hiding gleaming Strato-Core titanium hardware beneath mythic scales (revealed via Era-Shift in Phase 3).',
+    wardrobeNote:
+      'Tiny hero pilots Hydro-Sub / speedboat craft carving bright white wake around green neon mines and red harbor buoys.',
+    reviewPrompt:
+      'Instant iconic Act II silhouette—sets up both the Phase 2 trench dive and the Phase 3 hardware peel reveal.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-map-new-babel',
+    code: 'A2-M',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Main Town Panorama',
+    title: 'New Babel · Wet Neon Meets Buried Stone',
+    location: 'Downtown New Babel (0 m → +60 m)',
+    weatherPhase: 'Humid sunset dusk · light neon drizzle',
+    imagePath: '/src/assets/images/act2_map_new_babel_1798410646236.jpg',
+    alt: 'Ultra-expansive Hybrid 2.5D voxel panorama of New Babel built around a flooded bay where modern towers rise around floating medieval stone wizard keeps, glowing crosswalks, ramen food-truck stalls, The Neon Flagon corner tavern with amber mug icon, curving Sky-Tram monorail, and rooftop greenhouses under a crescent moon',
+    summary:
+      'Main Act II city anchor uniting every landmark in one horizon: The Neon Flagon corner tavern, Safira’s steaming ramen truck, curved Sky-Tram monorail, floating carved-stone wizard keeps across the bay, and rooftop greenhouses aimed at the crescent moon.',
+    wardrobeNote:
+      'Pedestrians cross rain-slicked plazas in lightweight streetwear vests, cropped jackets, and rolled sleeves.',
+    reviewPrompt:
+      'Captures the “ages forward from Act I without forgetting stone underneath” identity immediately.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-side-canopy-roofs',
+    code: 'A2-S',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Side District + G2-B Gate',
+    title: 'The Canopy-Roofs & Glass Conservatory',
+    location: 'High Skyline (+60 m → +240 m)',
+    weatherPhase: 'Golden-lavender dusk · emerald glass glow',
+    imagePath: '/src/assets/images/act2_canopy_roofs_vista_1798410647122.jpg',
+    alt: 'Elevated Hybrid 2.5D voxel vista of The Canopy-Roofs featuring skyscraper rooftops linked by rope bridges, glowing emerald greenhouses, medieval stone arches reclaimed by vines, shattered-glass Conservatory dome, moon-aimed relay dishes, neon Roof-Pigeons, jagged Robo-Crows, and hero beside a cyan hygrometer pedestal and white companion drone',
+    summary:
+      'Elevated Act II district framing both traversal and the G2-B dungeon gate: swaying rope bridges, neon Roof-Pigeons vs. black-metal Robo-Crows, the glowing brass hygrometer pedestal, and relay dishes beaming upward toward Crater-01.',
+    wardrobeNote:
+      'Hero stands in teal flight vest beside P.I.P.’s white matte HUD-drone form.',
+    reviewPrompt:
+      'Strong vertical contrast against New Babel’s flooded streets—clean framing for the G2-B Conservatory entrance.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-bestiary-lineup',
+    code: 'A2-C',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Bestiary Lineup (12 Species)',
+    title: 'Act II Wilds & District Creatures',
+    location: 'New Babel · Crosswalks to Turnpike',
+    weatherPhase: 'Humid sunset skyline · scale reference',
+    imagePath: '/src/assets/images/act2_bestiary_lineup_1798410648820.jpg',
+    alt: 'Hybrid 2.5D creature lineup sheet showing six benign Act II pixel-sprite creatures on the left (Roof-Pigeon, Puddle-Koi, Cable-Gecko, Lantern-Snail, Tram-Moth, Scrap-Crab), hero in cropped teal flight jacket with white HUD drone in center, and six malevolent threats on the right (Robo-Crow, Fare-Hound, Asphalt Mimic, Fog-Drifter, Rivet-Golem, Static-Courier)',
+    summary:
+      'Full 12-species Act II silhouette check flanking the Overworld hero and HUD-drone P.I.P. Benign fauna stay bright, rounded, and warm; threats read sharp, angular, rusted, or glitching at a glance.',
+    wardrobeNote:
+      'Production cleanup note: strip the tiny baked-in bottom text labels (“Flight Jacker” typo on hero) when slicing into Sprite3D atlases.',
+    reviewPrompt:
+      'Love the Puddle-Koi, license-plate Scrap-Crab, turnstile Fare-Hound, and rebar Asphalt Mimic silhouettes!',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-new-babel-past',
+    code: 'A2-P',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Era-Shift · Past (Fantasy)',
+    title: 'New Babel · Past Fantasy Shift',
+    location: 'Same Harbor Layout (Bridget’s Workbench)',
+    weatherPhase: 'Era-Shift: Past · Golden lantern haze',
+    imagePath: '/src/assets/images/act2_var_new_babel_past_1798410782386.jpg',
+    alt: 'Wide Hybrid 2.5D voxel panorama showing New Babel shifted into its Past fantasy state: candlelit carved stone watchtowers and viaducts over the bay, bubbling brass cauldron soup stall, glowing brass mug tavern sign, wooden aqueduct trolley, and two faint peeling glass skyscrapers behind',
+    summary:
+      'Shows the exact New Babel bay peeled backward into medieval fantasy via Era-Shift—watchtowers, brass cauldrons, wooden trestle carts, and a glowing brass mug sign, with two glass towers subtly peeling in the mist behind.',
+    wardrobeNote:
+      'Citizens swap streetwear jackets for breathable sleeveless linen tunics, vests, and rolled trousers.',
+    reviewPrompt:
+      'Unmistakable visual proof that Past, Present, and Future share one continuous physical footprint.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-new-babel-future',
+    code: 'A2-F',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Era-Shift · Future (Sci-Fi)',
+    title: 'New Babel · Future Titanium Shift',
+    location: 'Same Harbor Layout (Lunar Chrono-Core)',
+    weatherPhase: 'Era-Shift: Future · Crisp pearl-indigo',
+    imagePath: '/src/assets/images/act2_var_new_babel_future_1798410783043.jpg',
+    alt: 'Wide Hybrid 2.5D voxel panorama showing New Babel shifted into its Future sci-fi server-chassis state: spotless matte-white brushed titanium monoliths with cyan light strips, holographic display frames, mag-lev Sky-Tram pods, and concentric tri-circle arches framing a pale crescent moon',
+    summary:
+      'The opposite Era-Shift extreme on the same city layout: concrete strips away to matte-white titanium monoliths, glowing mag-lev Sky-Tram pods, holo-ads, and clean concentric tri-circle arches framing the Moon.',
+    wardrobeNote:
+      'Minimalist charcoal-and-teal vests keep pedestrian silhouettes razor-readable over pearl-white decks.',
+    reviewPrompt:
+      'Bridges Act II directly into Act III’s Crater-01 and White Atrium architectural language.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-monsoon-static',
+    code: 'A2-W',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Displaced Weather · Loop 2–5',
+    title: 'New Babel · Monsoon & Static Tempest',
+    location: 'Downtown New Babel (Storm Drift)',
+    weatherPhase: 'Loop 2–5 · Misplaced Monsoon + Static',
+    imagePath: '/src/assets/images/act2_var_monsoon_static_1798410784462.jpg',
+    alt: 'Dramatic wide Hybrid 2.5D voxel storm scene of New Babel battered by diagonal warm monsoon rain, roaring waterfalls pouring off highway overpasses, amber and electric-cyan lightning arcing between wizard spires and relay dishes, and glitching Robo-Crows in foreground mist',
+    summary:
+      'Shows how Displaced Weather transforms New Babel across Loops 2–5 without rebuilding geometry: highway grates burst into waterfalls, amber/cyan lightning splits thunderclouds above wizard spires, and Robo-Crows glitch mid-flight.',
+    wardrobeNote:
+      'Warm coral and amber tavern windows hold inviting refuge contrast straight through blue-teal storm haze.',
+    reviewPrompt:
+      'Makes every return visit on Loop 2–5 feel electrified and unmistakably escalated from Loop 1 dusk.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-under-bridge-sub-a',
+    code: 'A2-UB',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Side District · SUB-LEVEL A',
+    title: 'Under-Bridge Drydock & Tri-Circle Bulkhead',
+    location: 'Beneath Highway Piers (−10 m → +20 m)',
+    weatherPhase: 'Warm welding lamps vs. cyan coolant leak',
+    imagePath: '/src/assets/images/act2_var_under_bridge_sub_a_1798410785133.jpg',
+    alt: 'Atmospheric Hybrid 2.5D voxel render of the Under-Bridge Drydock beneath huge concrete highway piers spanning dark harbor water, showing a warm welding bay over a hover-skiff, glowing double-wrench workbench, and a colossal brushed-titanium blast bulkhead etched with three interlocking rings leaking cyan coolant into the tide',
+    summary:
+      'Locks down the Vance cousin chop-shop and vertical spine reveal: Kade’s warm-lit hover-skiff gantry and glowing double-wrench bench sit right beside the gleaming brushed-titanium SUB-LEVEL A bulkhead pouring cyan coolant into the harbor.',
+    wardrobeNote:
+      'Two rolled-sleeve mechanics stand out sharply against warm orange spark light and cool teal bay water.',
+    reviewPrompt:
+      'Iconic tri-circle bulkhead match linking Act I’s Cinder-Shelf (SUB-LEVEL B) straight up toward the Moon (ORBITAL CAP).',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-drowned-turnpike-g2c',
+    code: 'A2-G2C',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Dungeon Gate · G2-C & Siren-02',
+    title: 'The Drowned Turnpike Vault & Siren-02',
+    location: 'Rift-Sea Trench (−40 m → 0 m)',
+    weatherPhase: 'Twilight harbor fog · pre-Compression echo',
+    imagePath: '/src/assets/images/act2_var_drowned_turnpike_g2c_1798410786212.jpg',
+    alt: 'Haunting wide Hybrid 2.5D voxel render of the Drowned Turnpike half-submerged highway spans, buzzing billboards, bobbing cyan-amber harbor buoys, a glowing cyan Toll-Booth Plinth beside the tiny hero and white drone, and the towering barnacle-draped naval clock-tower Buoy-Warden Siren-02 rising behind the flooded vault arch',
+    summary:
+      'Establishes Act II’s eerily quiet aquatic dungeon threshold: submerged six-lane overpasses, pulsing harbor buoys, the glowing Toll-Booth Plinth console, and barnacled naval clock-tower boss Buoy-Warden “Siren-02” anchored in titanium chains.',
+    wardrobeNote:
+      'Texture polish note: touch up the baked arch stencil from “B2-C” to “G2-C” during final asset prep.',
+    reviewPrompt:
+      'Strong sense of sunken scale and hush—sets up the pre-Compression broadcast tape reveal perfectly.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act2-var-loop10-countess-rift',
+    code: 'A2-L10',
+    category: 'act2',
+    categoryLabel: 'Act II · Overworld',
+    variation: 'Loop 10+ · Sky Fracture (G2-D)',
+    title: 'Sky-Elevator Anchor & The Countess Rift',
+    location: 'Central Harbor Pier (Loop 10+ Drift)',
+    weatherPhase: 'Post-Loop-10 · countess_awakened = true',
+    imagePath: '/src/assets/images/act2_var_loop10_countess_rift_1798410785762.jpg',
+    alt: 'Ominous wide Hybrid 2.5D voxel panorama of New Babel after Loop 10+ awakening: a stark frosted-white Sky-Elevator Anchor tower etched with three interlocking rings piercing straight up into swirling obsidian-and-crimson clouds framing a giant ghostly shattered brass clockface behind the pale moon, reflecting crimson light across wet crosswalks while warm amber tavern windows stay lit below',
+    summary:
+      'Shows how New Babel itself visually evolves once Loop 10+ sets countess_awakened = true: the frosted-white G2-D Sky-Elevator Anchor pierces obsidian-crimson storm clouds beneath a ghostly shattered brass clockface while warm hearth windows glow bravely below.',
+    wardrobeNote:
+      'Zero extra geometry needed—pure skybox, G2-D pillar reveal, and crimson reflection shader swap.',
+    reviewPrompt:
+      'Gives veteran players an unforgettable visual reward on Loop 10+ every time they revisit New Babel.',
+    sourceDocId: 'act2-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-map-crater-01',
+    code: 'A3-M',
+    category: 'act3',
+    categoryLabel: 'Act III · The Moon',
+    variation: 'Main Hub Panorama',
+    title: 'Crater-01 Outpost & Seed Engine Monolith',
+    location: 'Crater-01 Orbital Basin (0 m → +80 m)',
+    weatherPhase: 'Loop 1 vacuum silence · crimson base frost',
+    imagePath: '/src/assets/images/act3_map_crater_01_1798410899175.jpg',
+    alt: 'Ultra-expansive 3D MagicaVoxel panorama of Crater-01 Outpost inside a silver lunar impact crater with matte-white and brushed-gold pressurized walkways, warm amber-lit Zero-G Flagon curved viewport, soaring titanium launch rails aimed toward a glowing pixelated blue Earth, yellow spherical beacon drones, and the floating obsidian Seed Engine monolith veined with gold and crimson glitch-frost',
+    summary:
+      'Core Act III hub anchor tying the entire lunar chassis into one shot: Zero-G Flagon glowing amber beside the plaza, Bay-88 launch rails rising toward pixelated Earth, spherical beacon drones, and the colossal obsidian Seed Engine monolith veined with gold and crimson glitch-frost.',
+    wardrobeNote:
+      'Explorers wear sleek matte-white and brushed-gold orbital rigs against stark silver regolith.',
+    reviewPrompt:
+      'Immediately flips from New Babel’s humid neon dusk to breath-quiet vacuum vs. warm pressurized amber shelter.',
+    sourceDocId: 'act3-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-side-hydro-dome-g3a',
+    code: 'A3-S',
+    category: 'act3',
+    categoryLabel: 'Act III · The Moon',
+    variation: 'Side Sector + G3-A Gate',
+    title: 'The Hydro-Dome & Coolant Vault Annex',
+    location: 'Upper Crater Rim (+80 m → +260 m)',
+    weatherPhase: 'Zero-G bio-haze · Living Cooling Circuit',
+    imagePath: '/src/assets/images/act3_side_hydro_dome_g3a_1798410899671.jpg',
+    alt: 'Elevated 3D MagicaVoxel vista inside the soaring cracked geodesic glass Hydro-Dome on the Moon featuring weightless soil spheres overgrown with glowing cyan and emerald mushrooms, gold sunlamp rings, glowing cyan coolant pipes, translucent Spore-Drifter jellyfish, origami Orbital Terns, pixelated Earth outside the cracked glass, and a frosted pressure wheel console before the G3-A vault door',
+    summary:
+      'Visual proof of the Living Cooling Circuit linking Spore-Mire → Canopy-Roofs → Hydro-Dome: floating mushroom soil spheres pipe cyan coolant straight down beneath gold sunlamp rings while Spore-Drifters and Orbital Terns drift past the frosted G3-A pressure wheel console.',
+    wardrobeNote:
+      'Apex hero in white-and-gold suit stands beside P.I.P.’s upgraded pearl-white golden-halo drone.',
+    reviewPrompt:
+      'Cleanly unites sci-fi scale with cozy glowing flora—sets up Blight-Sphere “Mycelium-09” inside G3-A.',
+    sourceDocId: 'act3-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-sea-of-static-g3c',
+    code: 'A3-ST',
+    category: 'act3',
+    categoryLabel: 'Act III · The Moon',
+    variation: 'Side Sector + G3-C Gate',
+    title: 'The Sea of Static & Master Buoy Terminal',
+    location: 'Lower Impact Basin (−60 m → 0 m)',
+    weatherPhase: 'Liquid-crystal mirror · D4–A4–F#4–E4',
+    imagePath: '/src/assets/images/act3_sea_of_static_g3c_1798410902049.jpg',
+    alt: 'Haunting wide 3D MagicaVoxel vista across The Sea of Static liquid-crystal lunar basin with half-submerged titanium server racks, crooked satellite dishes, cyan Relay-Fireflies, floating brass master clock buoys pulsing golden-cyan rings, foreground sonar bell encased in glass, monumental vaulted G3-C arch, and glowing pixelated blue Earth on the horizon',
+    summary:
+      'Replaces ocean water with a haunting mirror-like liquid-crystal data basin where master clock buoys broadcast D4–A4–F#4–E4 across sunken server racks and crooked dishes. Foreground brass sonar bell unlocks G3-C (The Drift-Chorus).',
+    wardrobeNote:
+      'Stark silver-cyan reflections frame the tiny white-and-gold hero and golden-halo P.I.P. unmistakably.',
+    reviewPrompt:
+      'Gives Act III its quietest, most hauntingly musical vista before the Echo-Vex duel.',
+    sourceDocId: 'act3-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-bestiary-lineup',
+    code: 'A3-C',
+    category: 'act3',
+    categoryLabel: 'Act III · The Moon',
+    variation: 'Bestiary Lineup (12 Species)',
+    title: 'Act III Lunar Wilds & Glitch Threats',
+    location: 'Crater-01 · Hydro-Dome to Static Sea',
+    weatherPhase: 'Clean zero-text sprite scale sheet',
+    imagePath: '/src/assets/images/act3_bestiary_lineup_1798410902204.jpg',
+    alt: 'Clean Hybrid 2.5D voxel pixel-art creature lineup sheet across a silver lunar ridge under stars and pixelated blue Earth with zero text: six friendly creatures left (Zero-G Spore-Drifter, Silver Dust-Mite, Relay-Firefly, Cable-Leech, Orbital Tern, Memory-Moth), Apex hero and golden-halo P.I.P. center, and six hostile creatures right (Static-Wisp, Rogue Welder, Buffer-Hound, Null-Turret, Frost-Mantis, Corrected Echo)',
+    summary:
+      'Complete 12-species Act III lunar silhouette lineup with zero baked text—ready for direct Sprite3D slicing. Friendly species glow soft cyan/origami-white/warm amber; threats shift sharply to crimson static, wireframe decay, white-gold defense pods, and obsidian frost.',
+    wardrobeNote:
+      'Center Apex Hero wears matte-white & brushed-gold plating with cyan plasma pickaxe-blade beside golden-halo P.I.P.',
+    reviewPrompt:
+      'Strong visual continuity echoing earlier acts (Buffer-Hound ↔ Fare-Hound, Frost-Mantis ↔ Shard-Mantis).',
+    sourceDocId: 'act3-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-inst-zerog-flagon',
+    code: 'A3-I',
+    category: 'act3',
+    categoryLabel: 'Act III · The Moon',
+    variation: 'Instanced Hub Cutaway',
+    title: 'The Zero-G Flagon · Orbital Cantina',
+    location: 'Crater-01 Promenade Ring (Airlock Instance)',
+    weatherPhase: 'Warm filament refuge vs. vacuum silence',
+    imagePath: '/src/assets/images/act3_inst_zerog_flagon_1798410904084.jpg',
+    alt: 'Cozy 3D MagicaVoxel cutaway interior diorama of The Zero-G Flagon orbital cantina on the Moon with curved matte-white and brushed-gold hull, oak bar counter bolted onto titanium decking, glowing warm amber filament bulbs, floating liquid-sphere drinks, holographic Curator, quiet recessed Echo-Vex audio-log booth on the right, and giant arched viewport framing the pixelated blue Earth',
+    summary:
+      'Completes the three-act tavern footprint rhyme (Amber Flagon → Neon Flagon → Zero-G Flagon). Dark oak counter inlay sits absurdly bolted onto brushed lunar titanium beneath glowing amber bulbs, with the holographic Curator, floating drinks, Earth viewport, and recessed Echo-Vex audio-log booth.',
+    wardrobeNote:
+      'Holographic silver-violet Curator contrasts warmly against the white-and-gold traveler at the magnetic barstool.',
+    reviewPrompt:
+      'Nails the exact “step through the airlock into cozy familiar warmth” relief before the 60-second finale.',
+    sourceDocId: 'act3-hubs',
+    aspect: 'video',
+  },
+  {
+    id: 'act3-worldboss-echo-vex',
+    code: 'A3-WB',
+    category: 'bosses',
+    categoryLabel: 'World Bosses',
+    variation: 'Act III · Final Boss Duel',
+    title: 'Echo-Vex vs. Starfighter Space Form',
+    location: 'Seed Engine Perimeter & Sea of Static',
+    weatherPhase: 'Phase 2 Skim · crimson glitch surge',
+    imagePath: '/src/assets/images/act3_boss_echo_vex_1798410903368.jpg',
+    alt: 'Explosive wide Hybrid 2.5D voxel boss battle skimming above the mirror-like Sea of Static beneath the obsidian Seed Engine monolith dripping crimson glitch-frost: on the left the Hero transformed into a sleek white-and-gold Starfighter Rocket Mech carving a bright cyan plasma wake, clashing with hovering Echo-Vex wearing a tattered crimson-black coat dissolving into glowing red wireframe legs, cracked cyan visor, and twin jagged crimson-cyan energy blades',
+    summary:
+      'Completes the World Boss showcase across all three acts! Phase 2 of the Act III finale pits the Hero’s humanoid white-and-gold Starfighter / Rocket Mech skimming cyan wake across the Sea of Static against Echo-Vex dissolving into crimson wireframe beneath the glitch-frosted Seed Engine.',
+    wardrobeNote:
+      'Instant silhouette clarity between bright white-gold/cyan Hero form and jagged crimson-wireframe Echo-Vex.',
+    reviewPrompt:
+      'Strong dramatic payoff linking the opening rival arc straight into the 60-Second Seed Migration climax.',
+    sourceDocId: 'act3-world-art-prompts',
     aspect: 'video',
   },
 ];

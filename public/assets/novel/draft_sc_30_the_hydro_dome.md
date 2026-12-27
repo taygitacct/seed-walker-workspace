@@ -38,7 +38,7 @@ Each pipe ran straight down into the dark lunar deck beneath their boots—and a
 
 Hanging upside down beside Gamer’s cheek, P.I.P. squinted hard at the frosted glass pipe—watching a pale cyan ribbon drift down past a crisp steel label reading **`INTAKE 02 — CANOPY-ROOFS / SUB-SPORE`**.
 
-“Wait…” P.I.P. said slowly. “So the glowing mushrooms back in Act I weren’t fantasy magic at all? They were just biological radiator fluid?”
+“Wait…” P.I.P. said slowly. “So the glowing mushrooms down in the Underworld weren’t fantasy magic at all? They were just biological radiator fluid?”
 
 M.Y.R.A.-04 clapped both hands straight over her mouth, giggling bright through tiny pixels. “**Pretty radiator fluid!**”
 
@@ -49,7 +49,7 @@ No rock blocked the view. Just endless pulsing **cyan veins** braided around mat
 Then Gamer’s eyes snagged on the tiny digital pressure strip climbing the side of the glass:
 
 `DOME O2 RESERVE: 41% — BLEEDING FAST.`  
-`MANUAL ISOLATION: COOLANT VAULT ANNEX [G3-A]`
+`MANUAL ISOLATION: COOLANT VAULT ANNEX`
 
 Cold dread nudged Gamer’s ribs. If *this* dome suffocated, everything stacked beneath it choked too.
 
@@ -73,7 +73,7 @@ Gamer stepped straight up to the **Frosted Pressure Wheel**, gripped cold ice-sl
 
 Ice cracked crisp off the spokes.
 
-With a low hydraulic groan that trembled straight up Gamer’s forearms, the **Coolant Vault Annex (`G3-A`)** slid open—spilling glowing green spores, drifting drops of cold coolant, and a deep angry bass pulse straight out into the bright dome behind them.
+With a low hydraulic groan that trembled straight up Gamer’s forearms, the **Coolant Vault Annex** slid open—spilling glowing green spores, drifting drops of cold coolant, and a deep angry bass pulse straight out into the bright dome behind them.
 
 ---
 

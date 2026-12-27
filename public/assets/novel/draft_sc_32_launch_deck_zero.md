@@ -76,11 +76,11 @@ From the upper dispatch booth overlooking the deck, a crisp double metallic clan
 
 Up behind reinforced glass stood **Relay-Keeper M.R.N.-09**—slim, brushed-brass courier shell holding a **chipped brass double-bell** that matched Maren Silt-Weaver’s crossing bell down to the exact dent in the lip.
 
-“*`RAIL-CHECK LOCK RELEASED,`*” M.R.N.-09 chimed brightly over the deck speaker. “*`SECTOR 01 — ORBITAL CAP [G3-B] OPEN. Mind the crane cables, traveler!`*”
+“*`RAIL-CHECK LOCK RELEASED,`*” M.R.N.-09 chimed brightly over the deck speaker. “*`ORBITAL CAP — RAIL-CHECK SHAFT OPEN. Mind the crane cables, traveler!`*”
 
 Right at the far end of the launch bay, the scarred octagonal bulkhead gave a heavy shudder—its glowing lock panel shifting crisp white:
 
-**`SECTOR 01 — ORBITAL CAP · RAIL-CHECK SHAFT [G3-B]`**  
+**`SECTOR 02 — ORBITAL CAP · RAIL-CHECK SHAFT`**  
 **`WARNING: SUB-LEVEL A LINK ACTIVE`**
 
 Vance stepped back beside her workbench and hooked one heavy canvas rig harness—wide, reinforced **Subspace Straps** threaded with shimmering thin gold weave—straight out across the steel bench, along with a sleek translucent **Mk. III Quantum Cube** chassis waiting empty inside its cradle.
@@ -91,7 +91,7 @@ Gamer snapped their visor down until the green lock blinked steady across their 
 
 *Two Winds left on the Hearth-Spool.* One gate left after this.
 
-They stepped across the cold glowing threshold into **`G3-B`**.
+They stepped across the cold glowing threshold into **the Orbital Cap shaft**.
 
 ---
 

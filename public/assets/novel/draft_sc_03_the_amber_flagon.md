@@ -18,7 +18,7 @@ Warm crackling hearth fire took its place—low dark timber beams strung with bo
 
 Something low behind Gamer’s sternum loosened two full inches without asking permission.
 
-Counter right. Hearth stove left. Slate bounty board dead-center by the doorframe reading *`G-A: BASALT MAW — SHIFT SURGE`*. Without knowing why, Gamer filed that exact floorplan cleanly behind their eyes like an address worth keeping.
+Counter right. Hearth stove left. Slate bounty board dead-center by the doorframe reading *`BASALT MAW — SHIFT SURGE`*. Without knowing why, Gamer filed that exact floorplan cleanly behind their eyes like an address worth keeping.
 
 Behind the simmering cast-iron kettle stood **Saffron the Peddler**—fast bright eyes, rolled linen sleeves, colorful folded scarves draped neatly along an overhead rope line. She snapped two fingers sharply across the steaming counter.
 

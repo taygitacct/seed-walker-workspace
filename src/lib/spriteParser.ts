@@ -1,9 +1,11 @@
 import type { ActScope } from '../data/documents';
 import { slugify, stripInlineMarkdown } from './markdownUtils';
 
+export type SpritePromptScope = Exclude<ActScope, 'all'> | 'countess';
+
 export interface ParsedSpritePrompt {
   id: string;
-  act: Exclude<ActScope, 'all'>;
+  act: SpritePromptScope;
   actLabel: string;
   section: string;
   name: string;
@@ -13,20 +15,21 @@ export interface ParsedSpritePrompt {
 }
 
 export interface ParsedSpriteSheet {
-  act: Exclude<ActScope, 'all'>;
+  act: SpritePromptScope;
   masterStyleSuffix: string;
   entries: ParsedSpritePrompt[];
 }
 
-const ACT_LABELS: Record<Exclude<ActScope, 'all'>, string> = {
+const ACT_LABELS: Record<SpritePromptScope, string> = {
   act1: 'Act I',
   act2: 'Act II',
   act3: 'Act III',
+  countess: 'Loop 10+',
 };
 
 export function parseSpritePromptDoc(
   markdown: string,
-  act: Exclude<ActScope, 'all'>
+  act: SpritePromptScope
 ): ParsedSpriteSheet {
   const lines = markdown.split(/\r?\n/);
   let masterStyleSuffix = '';

@@ -110,7 +110,7 @@ A bright white charge gathered inside the sea-serpent’s rusted jaw. Not flame.
 
 Gamer fired the twin starboard bolts straight into the third link—*snap!*—then whipped right to sever the fourth just as the sonar beam boiled the surface beside them into blinding scalding steam.
 
-The heat slammed Gamer’s canopy hard enough to spider-web the corner glass beside their earlier Act I crack.
+The heat slammed Gamer’s canopy hard enough to spider-web the corner glass beside their earlier Underworld crack.
 
 Free of all four tow-chains, Leviathan-09 didn’t flee across the horizon.
 

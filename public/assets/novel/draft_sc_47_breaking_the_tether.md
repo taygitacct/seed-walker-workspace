@@ -8,59 +8,63 @@
 
 ---
 
-Steel shrieked down the outer doorway as a **Corrected** hound wedged both gleaming gold-and-cyan wireframe claws three inches straight through the closing blast shutter!
+Steel shrieked down the outer doorway. A **Corrected** hound wedged both gleaming gold-and-cyan wireframe claws three inches through the closing blast shutter.
 
-Above **`SECTOR 01 — ORBITAL CAP`**, **Calder Vail’s** polite override chime boomed down the vertical shaft—soft, steady, unhurried even while smashing the doors shut:
+Above **`SECTOR 01 — ORBITAL CAP`**, **Calder Vail’s** polite override chime boomed down the shaft—unhurried even while crushing the doors shut:
 
 *`OVERRIDE ENGAGED. BENCHMARK SUBJECT: RETRIEVAL INITIATED.`*
 
-The golden thread humming straight out of **Vex’s chest** snapped **taut like a fishing line**—yanking Vex brutally two feet upward off their boots!
+The golden thread humming out of **Vex’s chest** snapped **taut like a fishing line**—yanking Vex two feet off their boots.
 
-“*Vex!*” Gamer yelled, lunging forward blindly—
+“*Vex!*” Gamer yelled, lunging forward—
 
 No magic blade. No cheat code.
 
-Mid-yank, feet kicking empty humid air, **Vex didn’t reach for Gamer’s help to save their own race.** They dropped both glowing cutlasses flat on the steel grate, wrapped **both bare scarred hands** straight around the blazing **golden tether** pulsing off their own sternum—and **yanked sideways with everything left in their bones!**
+Mid-yank, boots kicking empty humid air, **Vex didn’t reach for Gamer’s help to save their own race.** They dropped both glowing cutlasses flat on the steel grate. Both bare scarred hands wrapped around the blazing **golden tether** pulsing off their sternum.
 
-*“Not—yours—!”* Vex snarled raw.
+It bit back like heated wire. Smell of scorched skin cut sharp through humid drift. Vex’s teeth locked; jaw cords jumped white under bruised skin.
 
-Gold light scorched blinding white straight across Vex’s palms! Sparks screamed upward like snapping guitar wire!
+*“Not—yours—!”* Vex snarled raw, boots digging blind until one heel caught a pipe flange—and **yanked sideways with everything left in their bones.**
+
+Gold light flared blinding white across their palms. Sparks screamed up like snapping guitar wire.
 
 *CRACK-SNAP!*
 
-**The golden thread tore clean in half.**
+**The golden thread tore in half.**
 
-The top half whipped wildly upward straight into the steel ceiling and vanished in a dry shower of fading gold ash.
+The top half whipped upward into the steel ceiling, dying in a shower of dry gold ash.
 
-**Vex dropped dead-weight ten feet down onto the steel deck.**
+**Vex dropped dead-weight ten feet onto the steel deck.**
 
-No cat landing. No dry boots. Both knees slammed hard enough into wet titanium to echo loud off the walls—breath tearing raw out of Vex’s chest as **real, unassisted gravity** hit them all at once.
+No cat landing. No dry boots. Both knees slammed wet titanium loud enough to ring off every wall. Air tore ragged out of Vex’s chest as **real, unassisted gravity** hit them all at once—heavy, honest, bruising through bone and cartilage.
 
-For one beat, Vex didn’t move—staring down in shocked, breathless wonder at their own **burned, shaking hands**… *free*.
+For two full beats, Vex didn’t move. They braced on trembling elbows, staring down in shocked wonder at their own **burned, blistered, shaking palms**… *free.*
 
-Then Vex shoved slowly back upright onto trembling legs—no bounce, no smug gleam, **pure bruised human grit**—and turned straight toward the gaping blast door where three **Corrected** wireframe champions finally tore the steel seam wide open!
+Not a trace of gold glow lingered on the skin. Only red welts, soot, and ordinary human pulse.
 
-Gamer stepped up shoulder-to-shoulder beside them—blood drying along their jaw, starter pickaxe bright and steady in hand. “Together.”
+Slowly, Vex shoved upright onto aching legs—no bounce, no smug gleam, **pure bruised grit**—and turned toward the gaping blast door where three **Corrected** wireframe champions tore the steel seam wide open.
 
-“No,” Vex panted—catching one rough half-smile that was **finally, completely real**, lifting both flickering energy blades cleanly between their scarred fists. “I owe you one race, mole-rat. Go turn that key before the room locks again.”
+Gamer stepped up shoulder-to-shoulder beside them—blood drying along their jaw, starter pickaxe steady in hand. “Together.”
 
-Before Gamer could argue, Vex slapped their **empty brass compass** straight into Gamer’s open gloved palm—closing Gamer’s fingers gently around the scuffed metal housing.
+“No,” Vex panted—catching one rough half-smile that was **finally real**, bending awkwardly to snatch both flickering blades back into scorched palms. Their grip winced tight around the hilts; they kept holding anyway. “I owe you one race, mole-rat. Go turn that key before the room locks again.”
 
-“Keep it,” Vex muttered hoarsely—eyes locked dead-straight onto Gamer’s cracked visor for one breathless second. “**Doesn’t need a needle anymore.** Don’t waste it. **Break the roof.**”
+Before Gamer argued, Vex pressed their **empty brass compass** into Gamer’s open gloved palm—folding Gamer’s fingers around the scuffed metal housing. For one tiny beat, Vex’s blistered thumb brushed the chipped hinge the way a runner checks a baton.
 
-Vex vaulted low straight into the rushing gap of gold-and-cyan claws—holding the narrow doorway on pure furious, unassisted nerve!
+“Keep it,” Vex muttered hoarsely—eyes locked onto Gamer’s cracked visor. “**Doesn’t need a needle anymore.** Don’t waste it. **Break the roof.**”
 
-“Go!” P.I.P. yelled beside Gamer’s cheek—bright gold wireframe rings flaring fiercer and prouder than ever before around its little glowing shell! “Doors are lined straight up! **Now, pal!**”
+Vex vaulted low into the rushing gap of gold-and-cyan claws—holding the narrow doorway on unassisted, furious nerve.
 
-Gamer sprinted straight onto the open circular rim of **`ORBITAL CAP`**—snatching an orphaned **Warden pike** clattering loose off the broken hatch rim as they went—and looked dead-down the dizzying vertical shaft:
+“Go!” P.I.P. yelled beside Gamer’s cheek, bright gold wireframe rings flaring fierce around its glowing shell. “Doors are lined up! **Now, pal!**”
 
-*Forty miles down, through swirling blue atmosphere, glowed **`SUB-LEVEL A`** inside *New Babel*.*  
-*Straight underneath that glowed **`SUB-LEVEL B`** behind *Geode-Hearth’s* third stone wall.*  
-*And straight above Gamer’s boots glowed **`Archivist Zero’s` third Tri-Circle Door**, pulsing bright white across the broken shaft!*
+Gamer sprinted onto the open circular rim of **`ORBITAL CAP`**—snatching an orphaned **Warden pike** clattering loose off the broken hatch rim as they ran—and looked down the dizzying vertical shaft:
 
-Three interlocking circles—all aligned dead-vertical on **one razor plumb line**.
+*Forty miles down, through blue atmosphere, glowed **`SUB-LEVEL A`** inside New Babel.*  
+*Underneath that glowed **`SUB-LEVEL B`** behind Geode-Hearth’s third stone wall.*  
+*Above Gamer’s boots glowed **`Archivist Zero’s` third Tri-Circle Door**, pulsing white across the broken shaft.*
 
-Gamer pressed the **complete humming `Chrono-Key`** straight into the glowing lock floating above the shaft rim—and **P.I.P.** slammed its own tiny glowing shell right beside Gamer’s scarred knuckles, **pushing together** with every ounce of heart left in both of them!
+Three interlocking circles—aligned dead-vertical on **one razor plumb line**.
+
+Gamer pressed the **complete humming `Chrono-Key`** into the glowing lock floating above the rim. **P.I.P.** slammed its glowing shell beside Gamer’s scarred knuckles, **pushing together** with every ounce of heart left in both of them.
 
 “*Turn!*”
 
@@ -71,13 +75,13 @@ Gamer pressed the **complete humming `Chrono-Key`** straight into the glowing lo
 
 Not steel breaking. **Glass sky shattering outward into blinding pearl-white daylight.**
 
-A roaring upward column of pure calm golden light blew straight up the vertical shaft—blasting every screaming **Corrected** phantom harmlessly backwards off the rail, wrapping Vex briefly in safe warm wind as they skidded backward on bruised knees shouting out over the roar: *“—I’m right behind you, don’t drop my compass—!”*
+A roaring column of golden light surged up the vertical shaft—blasting every **Corrected** phantom backward off the rail, wrapping Vex in safe warm wind as they skidded back on bruised knees shouting over the roar: *“—I’m right behind you, don’t drop my compass—!”*
 
 Then the blinding pearl-white fracture **swallowed the roof whole**.
 
-Humid air vanished. Red alarms snapped dead mute. Gravity let go effortlessly beneath Gamer’s bruised heels—
+Humid air vanished. Red alarms snapped mute. Gravity let go beneath Gamer’s bruised heels—
 
-And **Gamer and P.I.P.** dropped cleanly *upward* past the broken ceiling of the entire three-layer world… straight into dead-clean, dustless silence.
+And **Gamer and P.I.P.** dropped *upward* past the broken ceiling of the three-layer world… into dead-clean, dustless silence.
 
 **`LAYER 0 — THE WHITE ATRIUM.`**
 

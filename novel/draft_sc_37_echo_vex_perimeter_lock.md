@@ -8,105 +8,113 @@
 
 ---
 
-The launch rail threw Gamer straight out of Bay-88 into silent crimson strobe-light.
+The launch rail threw Gamer out of Bay-88 into silent crimson strobe-light.
 
-No airlock ramp. No cautious low-G walk. Red frost had swallowed the entire lower half of **The Seed Engine**—crawling upward across matte obsidian stone in ragged glowing veins while dead dust drifted off broken crater spires.
+No airlock ramp. No careful low-G walk. Red frost choked the lower half of **The Seed Engine**, crawling up matte obsidian in ragged glowing veins while dead dust drifted off broken crater spires.
 
-Overhead, **Earth** hung pale blue and terrifyingly still behind Gamer’s left shoulder.
+Overhead, **Earth** hung pale blue and still behind Gamer’s left shoulder.
 
-Gamer planted both magnetic boots hard at the edge of the obsidian perimeter plaza, thirty yards short of the glowing gold **Migration Console** locked inside the monolith’s chest—and looked straight up.
+Gamer planted both magnetic boots at the edge of the obsidian plaza, thirty yards short of the gold **Migration Console** locked inside the monolith’s chest.
 
-Something dropped silently off the obsidian crown.
+Across the dark glass face of the monolith—crisp, unmoving, gone the blink they focused on it—**twin thin gold spectacle rims** caught the strobe. No face behind them. No voice. Just two bright circles watching down at the plaza.
 
-It didn’t use a grapple cable. It didn’t bend its knees on landing.
+Then something dropped off the obsidian crown.
 
-It stopped dead five feet above the dust—drifting motionless in lunar silence.
+No grapple cable. No bent knees on landing. It stopped five feet above the dust, suspended in lunar silence.
 
-A tattered trench coat whipped wildly inside vacuum that held **no wind**. Half of its body read solid—boots, scarred belt, messy white hair peeking beneath a **cyber-visor cracked clean down the center**. The other half sheared constantly away into **hollow, jittering crimson wireframe**, dripping glowing static sparks onto silver grit like blood that forgot gravity.
+A tattered trench coat whipped in vacuum that held **no wind**. Half the figure read solid: scarred belt, dark boots, messy white hair peeking beneath a **cyber-visor cracked down the center**. The other half sheared away into **hollow crimson wireframe**, dripping static sparks onto silver grit like blood that forgot gravity.
 
-Two unstable red-and-cyan **energy blades** ignited silently across its clenched fists.
+Two unstable red-and-cyan **energy blades** ignited across clenched fists.
 
 **Echo-Vex.**
 
 Not smiling. Not running a dockyard race.
 
-“*Don’t touch the console, rookie,*” Echo-Vex spoke—the voice echoing **twice**, a half-second out of phase, crackling straight across Gamer’s helmet radio like two busted tapes forced over the same speaker.
+“*Don’t touch the console, rookie,*” Echo-Vex said. The voice doubled half a second out of phase, crackling over Gamer’s helmet radio like two busted tapes forced down one speaker.
 
-Gamer’s grip tightened hard around **Bram’s starter pickaxe**—thumb brushing the packed *Mk. II Alloy Cube* riding against their spine.
+Gamer’s grip locked around **Bram’s starter pickaxe**. Their thumb brushed the *Mk. II Alloy Cube* strapped against their spine.
 
-Beside Gamer’s ear, **P.I.P.** drifted slowly backward an inch—blue fins trembling hard, humor stripped completely down to raw frightened softness.
+Beside Gamer’s ear, **P.I.P.** drifted back an inch. Its blue fins trembled; every scrap of humor stripped down to frightened quiet.
 
-“Aw geez… Vex?” P.I.P. whispered across the link. “Wait—no, that’s *not* the Vex from this cycle. Look at their timestamp—it’s shredded clean to zero! Oh gosh… remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
+“Aw geez… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
 
-Echo-Vex’s cracked visor tilted half an inch toward P.I.P.—flaring pale red behind the broken seam.
+Echo-Vex’s cracked visor tilted half an inch toward the drone. Pale red flared behind the broken seam.
 
-“*I beat you up here once,*” the overlapping voice rasped—bitter, hollowed out by cold years nobody measured. “*Three Seeds ago. I built a ridge camp above the weir that didn’t leak. Found a crew worth sitting quiet with. I couldn’t let go of my base. My gear. My trophies. So I stayed behind when the wipe hit… and now I’m all that’s left of a world nobody remembers.*”
+“*I beat you up here once,*” the doubled voice rasped—worn thin by cold years nobody counted. “*Three Seeds ago. Built a ridge camp above the weir that didn’t leak. Found a crew worth sitting quiet with. Couldn’t let go of the base. The gear. The trophies. Stayed behind when the wipe hit… and now I’m all that’s left of a world nobody remembers.*”
 
-Gamer stepped forward half a stride across the dusty apron—boots locking hard, bruised left ribs flaring sharp beneath the *24-slot Subspace Strap*. They lowered the pickaxe tip two inches and raised one empty gloved hand, palm open flat in hard silver starlight.
+Gamer stepped half a stride forward across the dusty apron. Boots locked; bruised left ribs flared sharp beneath the *24-slot Subspace Strap*. They lowered the pickaxe tip two inches and lifted one empty gloved palm in hard silver starlight.
 
 No trap. No charge. Just one tired human plea across twenty yards of red static.
 
 *Come down.*
 
-Echo-Vex let out a sharp, jagged laugh that tore clean through the intercom—no smirk left in it, only grief sharpened like broken glass.
+Echo-Vex let out a jagged laugh that tore through the intercom—no smirk left, just grief honed like glass.
 
-“*If you want to reset the Seed… prove you’re strong enough to carry **only** what matters.*”
+“*You want to reset the Seed? Prove you’re strong enough to carry **only** what matters.*”
 
 Twin unstable blades flared blinding white-red.
 
-Behind Gamer’s shoulder, **P.I.P.** snapped cleanly forward—**brave, steady, zero stammer, zero apology**:
+Behind Gamer’s shoulder, **P.I.P.** snapped forward—**brave, steady, zero stammer, zero apology**:
 
 “*Star-Core synced! Initiating **Space Form**—let’s bring them home.*”
 
-Gamer kicked straight up off the obsidian plaza into low-G black!
+Gamer kicked up off the obsidian plaza into low-G black.
 
-Mid-leap, **Cmdr. Vance’s** *Starfighter Core* roared white-hot across Gamer’s spine. Sleek matte-white and brushed-gold **orbital armor** slammed cleanly across Gamer’s torso and ribs—forearms locking smoothly inside **dual laser cannons**, boots folding straight back into **twin roaring plasma boosters**, calibrated **G3-C green shields** flaring crisp gold around their freshly **cracked port visor**.
+Mid-leap, **Cmdr. Vance’s** *Starfighter Core* roared white-hot across their spine. Matte-white and brushed-gold **orbital armor** slammed over torso and ribs. Forearms locked into **dual laser cannons**; boots folded into **twin plasma boosters**. Calibrated green shields flared crisp gold around their **cracked port visor**.
 
 **Gamer was the Starfighter.**
 
 Not a beat too soon.
 
-Echo-Vex launched upward like a red meteor—moving **twice as fast** as any living rival had ever moved in Act I or Act II. Crimson wireframe blades sheared straight through empty vacuum where Gamer’s chest had been a tenth of a second earlier, slicing cleanly through a floating concrete **server pillar**!
+Echo-Vex shot up like a red meteor—twice as fast as any living rival in the Underworld or New Babel. Crimson wireframe sheared through empty vacuum where Gamer’s chest had hung a tenth of a second earlier, splitting a floating **server pillar** in two.
 
-Chunks of dead brushed titanium drifted sideways in silent slow spin.
+Brushed titanium drifted apart in silent spin.
 
-Gamer fired twin bursts from the dorsal micro-thrusters, whipping smoothly around the splitting pillar and opening up with both arm cannons—sharp clean beams of white-gold light streaking straight into Echo-Vex’s drifting flank.
+Gamer pulsed dorsal thrusters, whipped around the tumbling slab, and opened up with both arm cannons. White-gold bolts streaked hard toward Echo-Vex’s flank.
 
-Echo-Vex didn’t dodge outward like a normal boss.
+Echo-Vex didn’t bank outward like a machine.
 
-They **dropped straight down the vertical seam of the blast**, flipped tight mid-spin—*exact quarry-ledge dodge from Act I!*—and deflected both gold bolts **straight back off their own blade flats**, carving a burning red scar straight across Gamer’s port shield ring!
+They **dropped down the vertical seam of the blast**, flipped tight mid-spin—*exact quarry-ledge drop from Silt-Cross!*—and slapped both bolts **back off their blade flats**, carving a burning red scar across Gamer’s port shield ring.
 
 *WHOOSH.*
 
-The impact rattled straight through Gamer’s teeth and knocked their bruised **left ribs** hard against the suit liner.
+Impact rattled Gamer’s teeth. Their bruised **left ribs** slammed the suit liner hard enough to white out the corner of their vision.
 
-“Shields took thirty percent!” P.I.P. snapped straight into Gamer’s inner visor HUD—still brave, razor-sharp, refusing to panic. “They’re running **your** old tricks, pal! Watch the low dip!”
+“Shields took thirty percent!” P.I.P. snapped into the inner visor HUD—sharp, refusing to panic. “They’re running **your** old tricks, pal! Watch the low dip!”
 
-Gamer banked hard right between **two orbiting monolith struts**, weaving silently through drifting clouds of severed red-wire debris while Echo-Vex chased inches behind their plasma contrail—tattered coat flaring crimson, twin energy blades carving jagged sparks off every dead pillar they grazed!
+Gamer banked right between **two orbiting monolith struts**. A swarm of severed red-wire chunks spun off the lower rim; Gamer rolled sideways through the gap, plasma contrail scorching ice-frost off dead aluminum.
 
-*Left roll. Hard brake. Reverse cannon sweep.*
+Echo-Vex stayed glued six feet behind their heel. Coat tearing crimson sparks off every dead rib they grazed. One slash sheared Gamer’s dorsal fin tip clean into drifting foil; the next forced Gamer to corkscrew tight under a snapping relay boom.
 
-Gamer slammed both brakes hard mid-orbit, pivoted cleanly backward **inside Echo-Vex’s lunging shadow**, and unloaded a tight three-shot spread dead-center into the shimmering red shield shell wrapped around Echo-Vex’s chest.
+Gamer counted the silence between strikes—*old Glass-Weir habit, wait for the hollow breath*—and drew Echo-Vex wide around a cracked dish mount.
+
+*Left roll. Brake. Reverse sweep.*
+
+Gamer slammed both thrusters reverse mid-orbit. Momentum bucked through their jaw, snapping them **inside Echo-Vex’s lunging shadow**. They unloaded a tight three-shot spread dead-center into the crimson shield shell wrapped around Echo-Vex’s chest.
 
 *PING. PING. PING.*
 
-The shield didn’t shatter—it **flared blinding scarlet**, absorbing every shot and hurling Echo-Vex forward straight inside Gamer’s guard!
+The shell didn’t break. It **flared scarlet**, ate all three bolts, and hurled Echo-Vex back inside Gamer’s guard.
 
-Their solid gloved hand locked cleanly over Gamer’s Starfighter wrist—freezing both of them face-to-face mid-vacuum, drifting hard past the jagged glowing face of the monolith.
+One solid gloved hand clamped over Gamer’s Starfighter wrist.
 
-Close enough to see dead red static pulsing behind the **cracked visor seam** where Vex’s human eye should have been.
+Both figures froze mid-vacuum, spinning past the monolith’s glowing obsidian flank.
 
-Close enough to feel real desperate strength trembling inside that hollow grip.
+Close enough to see dead red static crawling behind the **cracked visor seam** where a human eye belonged. Close enough to feel desperate strength shaking inside that hollow grip.
 
-“*You think packing light saves them?*” Echo-Vex screamed silently across the helmet link—voice cracking completely apart from raw fury and grief. “*You’re just leaving them in the dark **faster**!*”
+A second twin-blade slash hissed inches from Gamer’s shoulder seam—missing only because Echo-Vex’s left forearm **stuttered into raw wireframe** mid-swing, bleeding sparks across Gamer’s gold sleeve. Even the ghost was running out of solid ground.
 
-With one violent kick against Gamer’s armored shin, Echo-Vex hurled Gamer straight downward out of high orbit—**hurtling cleanly off the monolith rim toward the shimmering silver floor of `The Sea of Static` far below!**
+“*You think packing light saves them?*” Echo-Vex screamed over the link—voice cracking wide open on fury and grief. “*You’re just leaving them in the dark **faster**!*”
 
-Windless silence screamed bright red across Gamer’s canopy gauges.
+One violent boot kicked Gamer’s armored shin.
 
-Left ribs flaring white-hot. Port visor spider-webbed deeper. Echo-Vex diving straight behind them like a falling blade of broken glass.
+Echo-Vex hurled them downward out of high orbit—**off the monolith rim toward the shimmering silver floor of `The Sea of Static` below.**
 
-Gamer jammed both twin plasma thrusters **full wide** to stabilize the plunge—banking low over racing liquid-crystal waves as Phase Two slammed dead straight down to meet them.
+Windless silence flashed red across Gamer’s gauges.
+
+Left ribs blazing white-hot. Port visor spider-webbed deeper. Echo-Vex diving behind them like a falling blade of broken glass.
+
+Gamer jammed both twin plasma boosters **full wide** to catch the plunge—banking low over racing liquid-crystal waves as the floor slammed up to meet them.
 
 ---
 

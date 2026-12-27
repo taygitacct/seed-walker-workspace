@@ -15,6 +15,7 @@ import { DungeonItemizationSection } from './DungeonItemizationSection';
 import { SoundscapeSection } from './SoundscapeSection';
 import { CombatSystemSection } from './CombatSystemSection';
 import { CookingHealingSection } from './CookingHealingSection';
+import { BuffAuraSection } from './BuffAuraSection';
 import { GearImplantsSection } from './GearImplantsSection';
 import { HousingPetsSection } from './HousingPetsSection';
 
@@ -418,6 +419,8 @@ export function SystemsView({ onOpenDocument }: SystemsViewProps) {
       <SoundscapeSection onOpenDocument={onOpenDocument} />
 
       <CookingHealingSection onOpenDocument={onOpenDocument} />
+
+      <BuffAuraSection onOpenDocument={onOpenDocument} />
 
       <HousingPetsSection onOpenDocument={onOpenDocument} />
 

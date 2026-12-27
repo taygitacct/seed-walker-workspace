@@ -8,51 +8,75 @@
 
 ---
 
-Above downtown neon fog, floor-to-ceiling windows inside **`LUX & SCRAP EMPORIUM`** framed rain-slicked billboards leaning cleanly past distant floating wizard keeps.
+High above downtown’s humid neon fog, floor-to-ceiling windows inside **`LUX & SCRAP EMPORIUM`** framed rain-slick billboards leaning past distant floating wizard keeps.
 
-**Vespera Lux**—draped in a razor-cut holographic trench-cape—swirled sparkling water beside a hovering **Cosmetic Holo-Mirror**, fixing Gamer’s bruised shoulder and soot-streaked jacket with one theatrical sigh.
+A warm glass lift whispered shut behind Gamer’s soot-stained boots—leaving a muddy crescent of subway silt across gleaming cream marble. Beside a low velvet settee hovered a ring-lit **Cosmetic Holo-Mirror**, humming against rain streaking down seventy stories of glass.
 
-“Oh, *please* tell me that wasn’t *you* who burst straight out of the asphalt in a dusty dirt-tank,” Vespera gasped—flicking a neat dark-slate **rain-wrap** straight across Gamer’s damp collar with practiced wrist-speed. “*Tragic* entrance, darling—though I *do* admire the dramatic flair.”
+**Vespera Lux**—draped in a razor-cut holo trench-cape that flipped from plum velvet to pale silver as she turned—swirled sparkling water. She took in Gamer’s bruised shoulder, chipped visor, and mud-caked cuff with one theatrical sigh.
 
-She turned one delicate dial—letting the **Era-Shift Wardrobe** preview ripple cleanly from neon street-slicker into gilded knight cloak into sleek white orbital trim across the glass!
+“Oh, *please* tell me that wasn’t *you* who burst out of the asphalt in a dusty dirt-tank,” Vespera gasped, one ringed hand fluttering at her collar as she circled Gamer’s damp jacket. “*Tragic* entrance, darling—half the city thought a sewer main blew. Though I *do* admire the flair.”
 
-“Funny thing,” Vespera murmured softer, fingers lingering half a beat longer than usual along the rough woven border of the cloak—staring momentarily out through cold rain haze toward the dark horizon. “Sometimes I dream in fabrics from places with *no sun at all*. Soft stone-light. Warm lantern dye. …Never mind. Keep that rain-wrap dry, darling. Looks sharper on you than any corporate uniform.”
+P.I.P. hovered up near the recessed track lights, keeping its tiny exhaust off her velvet drapes. “In our defense, ma’am, we were aiming for dirt!”
 
-Gamer nodded quietly—feeling a faint echo of **Lady Vespera’s** velvet booth back down inside *Silt-Cross*—and carried the fresh waterproofed fold straight back down the glass lift to **`"SPARKS" CUSTOMS`**.
+Vespera blinked, delighted, and snapped her fingers in front of Gamer’s nose. “Wait—don’t move.”
 
-Bridget stood bent silent over her cooling steel bench.
+She pinched the dusty hemp edge of Gamer’s battered cloak between two fingertips, turning the **rough tunnel weave** into the mirror’s halo. “*Hold on.* That cuff dye—where did you get *Silt-Cross* stone-ash? Half my interns burn three hundred credits trying to fake distressing that honest, and here you are tracking quarry grit across my travertine.”
 
-No music playing. Just rain drumming soft against corrugated tin—and Bridget absentmindedly **tapping one heavy brass socket wrench twice straight against the bench edge.**
+Before Gamer could apologize for the print by the lift, Vespera flicked a dark-slate **rain-wrap** off a brass hanger and draped it over their damp collar. The heavy matte cloth settled warm and dry across their bruised shoulder, shedding drizzle on contact.
+
+She tapped a brass dial beside the glass. The **Era-Shift Wardrobe** rippled over Gamer’s silhouette: neon rain-slicker shifting into gilded candlelit knight cloak, then peeling bare into crisp brushed-white orbital trim across the mirror.
+
+“Down here, silhouette tells the street who owns the afternoon,” Vespera said—then paused.
+
+Her fingers lingered on the rough hem of Gamer’s old cape. Her posture dropped an inch. She stared out through cold rain haze toward the black horizon beyond the docks.
+
+“Funny thing,” Vespera murmured, showroom sparkle cooling into something wistful. “Sometimes I dream in fabrics from places with *no sun at all*. Stone-light. Warm lantern dye. Velvet thick enough to block a cavern draft. …Never mind. Keep that rain-wrap dry, darling. Looks sharper on you than any corporate uniform.”
+
+Gamer nodded, catching a faint echo of **Lady Vespera’s** candlelit booth on *Silt-Cross’s* canyon bridge, and carried the dry fold back down into alley drizzle toward **`“SPARKS” CUSTOMS`**.
+
+Bridget stood bent over her cooling steel bench.
+
+No music played in the bay. Just rain on corrugated tin—and Bridget absentmindedly **tapping one heavy brass socket wrench twice against the bench edge.**
 
 *CLINK. CLINK.*
 
-Gamer stopped one pace inside the grease-stained doorway—**recognizing *Kaelen Coal-Hand’s* exact double-tap rhythm clean to the millisecond.**
+Gamer stopped inside the doorway. ***Kaelen Coal-Hand’s* exact double-tap rhythm, down to the beat.**
 
-“How’s the shoulder?” Bridget asked briskly without looking up.
+“How’s the shoulder?” Bridget asked without turning.
 
-“Sore,” Gamer said. “Hydro-Core’s solid. Heard we still need a **Gyro-Piston** before launching off the *Rift-Sea* piers.”
+“Still loud,” Gamer admitted, touching the dry cloth over their bruise. “Hydro-Core’s solid, though. Heard we still need a **Gyro-Piston** before launching anything heavy off the *Rift-Sea* piers.”
 
-Bridget’s jaw tightened cleanly by one millimeter. The brass wrench stopped dead against the iron plate.
+Bridget’s jaw tightened a millimeter. The wrench froze against the iron plate.
 
-“Yeah,” she muttered flatly. “One guy down here keeps spare high-output pistons under his rack. **Under-Bridge Drydock.** My cousin **Kade**.”
+“Yeah,” she muttered. “One guy keeps spare high-output pistons locked under his bench. **Under-Bridge Drydock.** My cousin **Kade**.”
 
-“Why not call him?”
+“Why not radio him?”
 
-“Because I build clean and he builds reckless,” Bridget snapped—too fast, too sharp—rubbing one grease thumb hard across a faint healed white burn mark crossing her left wrist. “Blew out a test bay four years back trying to push torque past redline. Nearly took both of us with it. I stayed upstairs. He crawled under the highway piers clutching *old blueprints* nobody asked him to guard.”
+Bridget didn’t answer at once. She set the wrench parallel to a rusted file, squared her shoulders, and stared at the pale blue static crack still twitching down her left brick wall.
 
-Silence stretched quiet under ticking rain—just the hum of the **Era-Shift** flicker still buzzing low along the cracked cinderblock wall.
+“Because I build clean and he builds reckless,” Bridget snapped—too fast, too sharp. Her grease-stained thumb rubbed a healed white burn curving across her left wrist. “Blew a test bay four years back pushing torque past redline after midnight. Nearly dropped the lift frame with both of us under it.”
 
-Bridget stared silently at the **heavy repaired brass socket wrench** resting beside her knuckles—polished clean, teeth freshly ground, taped tidy around the palm with fresh black grip cloth.
+“Did he apologize?” Gamer asked.
 
-Slowly, stubbornly, she slid it two inches straight across the steel table toward Gamer’s hand.
+Bridget exhaled—half a laugh, all rust. “No. Packed two crates of salvaged valves, told me I was scared to scratch chrome, and crawled under the highway piers clutching *old blueprints* nobody asked him to guard.”
 
-“Don’t tell him I sent it,” Bridget muttered, turning briskly back toward her plasma torch before Gamer could catch the softness cracking tight beneath her scowl. “And don’t tell him I asked if his ribs healed right. Just… drop it on his bench when you go after that piston, yeah? And keep your boots dry past the rear bulkhead.”
+“And you never walked down the ramp to check?”
 
-Gamer tucked the heavy polished wrench safely inside the new rain-wrap pocket—feeling the weight of two cousins’ four-year silence riding cold beside **Bram’s** iron, **Saffron’s** mug, and **Toby’s** button.
+“I’m *busy* keeping the lights on up here,” she fired back—then stopped, eyes dropping to the scar on her wrist. The bristle drained out of her voice. “Doesn’t mean I don’t know the concrete floods every spring tide.”
 
-“I’ll pass it down,” Gamer promised softly.
+Silence stretched under ticking rain, broken only by the dry hum of that scarred seam flickering faint cyan beside the door.
 
-Outside, elevated **Sky-Tram** cables hummed high overhead into humid dusk mist—carrying lanterns straight up `+240 meters` toward the glowing neon greenhouses of **The Canopy-Roofs**.
+Bridget looked down at **the heavy repaired brass socket wrench** by her knuckles—polished, teeth ground flat, grip wrapped tight in fresh black friction tape.
+
+She slid it two inches across the scarred steel toward Gamer’s hand.
+
+“Don’t tell him I sent it,” Bridget muttered, turning back to her cooling plasma torch before Gamer could spot the crack beneath her scowl. “And don’t tell him I asked if his ribs healed after that barge dropped last winter. Drop it on his bench when you go after that piston, yeah? Keep your boots dry past the rear bulkhead.”
+
+Gamer picked up the wrench—still warm from Bridget’s thumb—and tucked it into the deep dry pocket of Vespera’s rain-wrap. Two cousins’ four-year stubbornness settled cold beside **Bram’s** iron, **Saffron’s** mug, and **Toby’s** button.
+
+“I’ll pass it down,” Gamer promised.
+
+Outside, elevated **Sky-Tram** cables hummed upward through purple dusk—glowing yellow cars climbing two hundred and forty meters through rain toward the hanging greenhouses of **The Canopy-Roofs**.
 
 ---
 
@@ -60,8 +84,8 @@ Outside, elevated **Sky-Tram** cables hummed high overhead into humid dusk mist�
 
 | Check | Result | Notes & Continuity Links |
 | :--- | :--- | :--- |
-| **Character-World Fit** | **Pass** | **Vespera Lux** echoes *Lady Vespera* cleanly (*"dreams in fabrics from places with no sun"*); **Bridget** drops **Kaelen's exact `CLINK. CLINK.` wrench habit** and softens over the polished socket wrench—paying off huge when Bridget and Kade weld **side-by-side** in **`SC-26`**! |
-| **Cause-and-Effect** | **Pass** | Gives Gamer **Bridget's repaired socket wrench** (leading directly into `SC-21` *Under-Bridge Drydock*!) and plants the *Sky-Tram* ascent toward **`SC-17` (*The Canopy-Roofs*)**. |
-| **Plot-Convenience Flags** | **Pass** | No cheap instant reconciliation; four years of silence sit honest and heavy in one taped wrench. |
-| **Voice & Style Audit (`CL-13`)** | **Pass (~750w drafted)** | Tactile, dry, tender underneath grease and glass. |
-| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-05`, `CL-08`, `CL-12`, `CL-13`, `CL-14`. Ready for **`SC-17`–`SC-21`** next—and then **Act I's finale (`INT-02` + `SC-08`–`SC-11`)**! |
+| **Character-World Fit** | **Pass (Draft 2 Expanded)** | **Vespera Lux** gets a funny, grounded *Silt-Cross* dust contrast before her wistful sunless-fabric reveal; **Bridget** drops **Kaelen’s exact `CLINK. CLINK.`** wrench habit and holds two raw extra exchanges about **Kade** and the healed white burn mark before sliding the taped socket wrench over. |
+| **Cause-and-Effect** | **Pass** | Delivers both the waterproofed **rain-wrap** and **Bridget’s repaired socket wrench** (straight into `SC-21` *Under-Bridge Drydock* and the cousins’ reunion in `SC-26`), while framing the `+240m` **Sky-Tram** ascent into **`SC-17` (*The Canopy-Roofs*)**. |
+| **Plot-Convenience Flags** | **Pass** | Zero instant forgiveness; four years of pride and unspoken worry sit honestly inside one taped wrench. |
+| **Voice & Style Audit (`CL-13`)** | **Pass (Draft 2 Expanded)** | Glass-tower wit dropping straight into rain-soaked family silence; strict curly quotes; zero meta codes. |
+| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-05`, `CL-08`, `CL-12`, `CL-13`, `CL-14`. Ready for **`SC-17`–`SC-21`** next. |

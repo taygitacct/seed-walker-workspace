@@ -93,15 +93,15 @@ export function StoryboardView({
       <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 pb-6">
         <div className="space-y-1.5">
           <div className="text-xs font-semibold text-amber-700">
-            Act I · Opening Sequence &amp; Entry Point
+            Act I Opening &amp; Loop 10+ Post-Credits Stinger
           </div>
           <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-            Opening Storyboard
+            Storyboard
           </h1>
           <p className="text-sm text-slate-600 max-w-2xl">
-            Six keyframe concepts covering the player’s first moments — from the
-            cold open in darkness and P.I.P. introduction through playable entry,
-            Geode-Hearth arrival, starter hub stations, and Vex’s entrance.
+            Eight keyframe concepts spanning the player’s opening moments in
+            Geode-Hearth (Frames 01–06) through the secret Loop 10+ post-credits
+            awakening of The Countess (Frames 07–08).
           </p>
         </div>
 

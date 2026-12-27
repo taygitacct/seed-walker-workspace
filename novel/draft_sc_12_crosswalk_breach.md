@@ -8,51 +8,97 @@
 
 ---
 
-Yellow traffic lights buzzed dead quiet over a paved six-lane crosswalk.
+Yellow traffic lights buzzed over a six-lane crosswalk.
 
-Then the center line **swelled, cracked, and blew skyward** in a smoking fountain of dark asphalt, gravel, and golden sparks!
+Cars idled three deep behind white paint—exhaust shimmering in midday haze, turn signals ticking inside closed windows. A commuter in brown loafers shifted his paper coffee cup from left hand to right, waiting for the green walk sign.
 
-Gamer’s **Drill-Tank** roared straight up out of the earth—skidding three ragged tire-lengths across painted white stripes before slamming to a hissing stop **four inches shy of a frozen office worker’s paper coffee cup.**
+Then the center line **swelled, groaned, and blew skyward** in a fountain of black asphalt, concrete dust, gravel, and golden sparks.
 
-Steam vented sharp. With a clean cascade of clicking plates, **the armored drill hull folded back into Gamer’s backpack and worn boots.** Gamer dropped onto two shaking heels, coughing cavern dust straight into blinding glare—**and squinted straight up into real, open blue sky for the first time.**
+A horn blared. Brakes shrieked across wet macadam.
 
-No milky-gold cloud quilt. No rock ceiling anywhere overhead.
+Gamer’s **Drill-Tank** burst vertical out of torn earth—**Sun-Ore Drill** whining down, steam ripping from both stacks—skidded three jagged tread-lengths sideways across white paint, and slammed dead **four inches shy of the office worker’s coffee cup.**
 
-Just glass towers piercing bright haze, **neon skyscrapers leaning shoulder-to-shoulder against floating medieval wizard keeps**, elevated monorails threading cleanly through glowing crystal arches, and an impossibly huge crimson dragon roaring silently off a curved downtown billboard!
+Hot brown liquid sloshed over his cuffs. Nobody breathed.
+
+Steam vented through cooling brass louvers. Hinges clicked, plates folded, and **the armored drill hull collapsed back into Gamer’s pack and boots.** Heavy steel lifted off their ribs. Cool alien wind hit sweat-soaked wool.
+
+Gamer dropped onto shaking heels, braced soot-streaked palms on warm tar, and coughed cavern ash into blinding daylight.
+
+Then they tilted their chin up.
+
+**Real, open blue sky—for the very first time.**
+
+No milky-gold cloud quilt overhead. No stone ribs. No lantern smoke trapped beneath damp rock.
+
+Just deep, dizzying blue stretching until their neck ached, edged in clouds that drifted without waiting for a furnace draft. Glass skyscrapers stabbed into sunlit haze, **leaning shoulder-to-shoulder against floating medieval wizard keeps** draped in banners. Monorails glided between crystal arches. Above a pulsing intersection, a crimson dragon roared off a curved billboard, eyes blinking cyan over scrolling holographic text.
 
 *Oh.*
 
-A sharp digital *pop* snapped cleanly off Gamer’s chest strap—and **P.I.P.** burst out shaking wildly in mid-air. Its cute brass fairy-lantern disguise rippled, fractured into glowing blue squares, **and vanished completely**—leaving a sleek, humming **blue holographic HUD drone** with a flat glass visor spinning delightedly in clean noon breeze!
+The air didn’t taste of sulfur, slate, or stew pots. It smelled of roasted coffee, burnt rubber, warm pavement, and open space Gamer had no word for yet. Vertigo rolled behind their eyes; the solid road tilted beneath scuffed soles.
 
-“Well gosh—a *real sky*!” P.I.P. sang happily, stretching two crisp emitter fins wide like arms. “Do you have *any* idea how itchy that fairy disguise was? Welcome to **New Babel**, pal—centuries of history and fiction mashed straight into one skyline! Aw geez, try not to stare at the billboard dragon. He’s working very hard!”
+“No ceiling,” Gamer whispered, hoarse, staggering back a step. Their knees forgot how to stand in a room without walls.
 
-“No ceiling,” Gamer breathed—dizzy vertigo rolling slow behind their eyes until sirens wailed past two blocks north, snapping them back to wet asphalt smell, exhaust heat, and coffee soaking dark around the bewildered commuter’s loafers.
+A sharp digital *pop* snapped off Gamer’s chest strap.
 
-“Sorry!” Gamer called hastily, grabbing their scuffed vest straight as the man backed hurriedly away onto the curb.
+**P.I.P.** tumbled out into bright afternoon light. Its brass fairy-lantern shell shivered, cracked into neat blue squares—**and vanished.** Hovering two inches ahead of Gamer’s nose spun a sleek **blue holographic HUD drone** with a flat tinted visor and twin emitter fins.
 
-Two miles past the canyon of glass and towers, over the shimmering green edge of the **Rift-Sea**, hung **a massive faint pulsing shadow**—half sea-serpent, half rusted iron hull breaching briefly through noon mist before dropping cleanly beneath choppy foam.
+“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Aw geez, don’t stare at the billboard dragon. He’s working hard!”
 
-Gamer reached unconsciously for their starter pickaxe handle—stopping dead when a crisp mechanical throat-clear chimed politely at ankle height!
+“Did the whole city just… grow on top of a cave?” Gamer asked, blinking against glare off chrome bumpers and mirrored glass two blocks east.
 
-“Excuse me, citizen,” a serene flat voice chirped.
+“Better not ask *too* loud till we find a map,” P.I.P. chirped, though its visor flicked sideways at the smoking crater behind their boots. “Uh—maybe stand up before that guy calls someone.”
 
-Rolled neatly beside the curb hovered a spotless pale-grey parking automaton wearing a tiny glowing ticket visor: **Meter-Maid Null**.
+Two blocks north, sirens warbled over honking cabs. Gamer scrambled upright, brushing limestone chalk off torn knees, and gave a sheepish wave toward the commuter clutching his soaked cup.
 
-“Vehicle parked illegally inside a pedestrian crosswalk. Please hold still.”
+“Sorry!” Gamer called, tugging their vest straight as the man backed onto the curb, eyes glued to the smoking pit. “Um—the road was softer underneath than it looked!”
+
+“I’m taking the stairs tomorrow,” the commuter muttered, stepping around scorched rebar before hurrying down the shaded sidewalk.
+
+Two miles west, past the canyon of towers and glowing signs, open water shimmered green beyond rusted piers: **the Rift-Sea.**
+
+Gamer shaded their eyes with one soot-darkened palm. Breaching through noon mist hung **a vast pulsing shadow**—too tall for a ship, too straight-edged for a beast. Its half-metal, half-serpent back threw pale spray skyward before sinking beneath white foam. A distant foghorn rolled between glass towers, rattling Gamer’s chest.
+
+*If there’s more road up here…*
+
+Gamer’s right hand drifted over their shoulder toward **Bram’s chipped starter pickaxe**—and froze at a crisp mechanical throat-clear by their knee.
+
+“Excuse me, citizen,” a flat, polite voice chimed.
+
+Off the curb rolled a spotless pale-grey parking automaton with a tiny ticket visor, rubber skirt, and brass chest badge: **Meter-Maid Null**.
+
+“Vehicle parked illegally inside a pedestrian crosswalk,” it said, tilting its lens toward the cooling drill gouges across white paint. “Hazard obstruction. Hold still.”
 
 *Wait—what?*
 
-Gamer blinked—trying instinctively to tap **Chrono-Pause** to step clear—and watched a narrow yellow thermal slip print *straight through the paused air* and slap cleanly down across Gamer’s clay-stained right boot!
+“Oh, come on, we *just* got here!” P.I.P. sputtered. Gamer acted on raw cave reflex—thumb slapping the **Chrono-Pause** switch at their wrist cuff!
+
+Time snapped flat.
+
+Dust motes froze mid-air above the crater. A siren stretched into one silent wire. On the sidewalk, a pigeon hung mid-flap six inches above a newspaper rack.
+
+Gamer exhaled, shifting one boot clear to slip past—
+
+*Zzzzt-clink.*
+
+A narrow yellow thermal strip spat **through the paused air** and slapped flat onto the clay-stained toe of Gamer’s right boot.
 
 **`EXPIRED: SEED 01`**
 
-“Have a compliant afternoon,” Meter-Maid Null hummed cheerfully, gliding smoothly back toward a row of humming street meters.
+Sound roared back. Horns blared. Dust lashed Gamer’s squinting eyes.
 
-Gamer peeled the warm sticky paper off their cracked leather toe, staring wide-eyed at the black ink—while P.I.P. swooped down to scan it, its new flat glass visor dimming half a notch before forcing a brisk little chirp.
+“Have a compliant afternoon,” Meter-Maid Null hummed, tucking its brass dispenser arm inside and gliding down the curb toward a row of humming meters.
 
-“Uh—probably just a weird municipal joke, pal! Come on! Smells like welding sparks and really good noodles straight down that alley—let’s go find someone who knows how to cross that water!”
+Gamer stood still in loud traffic, peeling the warm yellow slip off their leather toe. The black ink felt sharp under a raw thumb—clean, un-smudged, zero crooked letters. Not *unpaid parking*. Not *broken asphalt*.
 
-Gamer folded the `EXPIRED: SEED 01` receipt slowly into their vest pocket beside **Toby’s dry brass button**, glanced once more straight up toward the distant pulsing shadow above the **Rift-Sea**, and followed the blinking neon street signs downtown.
+**`SEED 01.`**
+
+Beside their cheek, P.I.P. dipped down to scan the slip. Its flat blue visor dimmed half a notch—one beat of dead stillness, zero chirp, zero pun—before blinking fast into a forced trill.
+
+“Uh—probably a weird municipal joke, pal!” P.I.P. said a shade too fast, nudging Gamer’s ear with a wing-fin. “City bureaucrats slap numbers on *everything*! Come on—smells like welding sparks and *really* good noodles down that alley! Let’s find someone who knows how to cross that water!”
+
+Gamer didn’t drop the slip down a grate. They folded **`EXPIRED: SEED 01`** along its machine crease and tucked it deep inside their vest pocket—beside **Toby’s dry brass button** and **Saffron’s honey-bun wax paper**.
+
+One last time, they looked up at that blue, ceilingless sky—breathless wonder pinned beside a cold knot under their ribs—and followed the blinking neon signs downtown.
 
 ---
 
@@ -60,8 +106,8 @@ Gamer folded the `EXPIRED: SEED 01` receipt slowly into their vest pocket beside
 
 | Check | Result | Notes & Continuity Links |
 | :--- | :--- | :--- |
-| **Character-World Fit** | **Pass** | Nails the iconic drill-out crosswalk breach, pedestrian coffee spill, **P.I.P.** ditching itchy fairy wings for the **sleek blue HUD drone** (matching `SC-22`!), and **Meter-Maid Null** printing `EXPIRED: SEED 01` through a paused frame. |
-| **Cause-and-Effect** | **Pass** | Clean handoff from Act I's Drill-Tank ascent (matching `SC-11` once written) and directly seeds `SC-13` (*downtown market*) and `SC-24` (*Leviathan-09*). |
-| **Plot-Convenience Flags** | **Pass** | First city surprise costs dignity and disorientation—not a smooth superhero landing. |
-| **Voice & Style Audit (`CL-13`)** | **Pass (~690w drafted)** | Crisp, vivid, comic energy undercut by one chilling thermal receipt. |
-| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-04`, `CL-10` (zero Vail speech), `CL-12`, `CL-13`, `CL-14`. Leads directly into **`SC-13` (*"Sparks" & The Unwritten Tab*)**. |
+| **Character-World Fit** | **Pass (Draft 2 Expanded)** | Full sensory shock of **real open daylight, exhaust, honking traffic, crosswalk paint, and the spilled coffee** after weeks underground; **P.I.P.** sheds itchy fairy disguise for the sleek **blue holographic HUD drone**; billboard dragon + distant *Leviathan-09* shadow; **Meter-Maid Null** prints **`EXPIRED: SEED 01`** straight through *Chrono-Pause*. |
+| **Cause-and-Effect** | **Pass** | Clean continuous physical handoff from **`SC-11`’s vertical Drill-Tank breach** directly into downtown *New Babel* (`SC-13`) and the *Rift-Sea* tease (`SC-24`). |
+| **Plot-Convenience Flags** | **Pass** | First arrival costs dignity, vertigo, and one unsettling thermal slip—no slick superhero landing. |
+| **Voice & Style Audit (`CL-13`)** | **Pass (Draft 2 Expanded)** | Vivid sensory contrast (cavern ash vs. noon sun & burnt rubber); strict curly quotes; zero meta codes. |
+| **Canon Log Sync** | **Pass** | Hits `CL-01`, `CL-04`, `CL-10` (zero Vail speech), `CL-12`, `CL-13`, `CL-14`. Leads directly into **`SC-13` (*“Sparks” & The Unwritten Tab*)**. |
