@@ -1,0 +1,6 @@
+{
+  "name": "Seed-Walker Workspace",
+  "description": "Game design workspace for Project: Seed-Walker containing the master specification, three-act screenplays, side expansions, systems guides, and sprite prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
