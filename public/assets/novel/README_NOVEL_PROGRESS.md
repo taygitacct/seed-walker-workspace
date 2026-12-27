@@ -179,7 +179,7 @@
 ## Compiled First Draft & Jacket Copy
 
 - [x] **`book_jacket_copy.md`** — Front tagline, back-cover blurb (`NJ-B`), spine title (`NJ-E`), and front/rear inner-flap copy (`NJ-C` / `NJ-D`).
-- [x] **`seed_walker_complete_first_draft.md`** — Clean, book-ready single-file manuscript (**Draft 1.1 — Proofread Pass**, **52 Chapters + 6 Interludes**, **~46,905 body prose words**, 4,487 lines, clickable Table of Contents synced to reader slugs, zero straight quotes, zero `<a id>` tags, terminal-only backticks, zero audit tables/meta leaks). Synced identically to `/public/assets/novel/`.
+- [x] **`seed_walker_complete_first_draft.md`** — Clean, book-ready single-file manuscript (**52 Chapters + 6 Interludes + `SC-53` Post-Credits Stinger**, **`64,574` words**, `5,461` lines, clickable Table of Contents synced to reader slugs, zero straight quotes, zero `<a id>` tags, terminal-only backticks, zero audit tables/meta leaks). Synced identically to `/public/assets/novel/`.
 - [x] **`proofread_report_first_draft.md`** — Full line-by-line proofread & continuity audit (**all 6 high-priority catches, 8/9 medium notes, and prose/typography cleanups resolved**; Vex trench coat noted as intentionally kept).
 - [x] **`expansion_punchup_report_draft1_1.md`** — Full 58-unit actual vs. Stage 5 target audit and zero-fluff punch-up roadmap (Tier 1–4 canon-grounded expansions + *leave-alone* list).
 - [x] **`editor_handoff_brief_draft1_1.md`** — Ready-to-send developmental & line editor brief covering non-negotiable canon guardrails, master prop ledger, protected chapters, Packet A–D work-up tables, and Draft 2 return checklist.

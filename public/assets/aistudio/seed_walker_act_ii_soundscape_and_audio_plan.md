@@ -87,7 +87,7 @@ Because reaching **`The Countess`** requires at least **10 completed playthrough
 
 ## 5. GODOT 4 EXPANSION ARCHITECTURE (5-STEM + `loop_min` TAGS)
 
-Extends Act I's `AudioStreamSynchronized` 4-stem bus cleanly without breaking existing `.tres` assets:
+Extends Act I's `AudioStreamSynchronized` 5-stem bus cleanly without breaking existing `.tres` assets:
 1. **Stem 1 — Ambience Bed** *(rain, traffic, tide, subway wind, concrete hum)*
 2. **Stem 2 — Harmonic Core** *(shared key-locked Rhodes / synth / brass pads)*
 3. **Stem 3 — Rotating Melody Pool** *(`Pool A`–`E` auto-unlocked as `loop_count` climbs so Loop 10 still discovers new phrases!)*

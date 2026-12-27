@@ -36,7 +36,7 @@ export function computePetBondBonus(bondLevel: number): {
   tierLabel: 'Curious' | 'Trusted' | 'Devoted' | 'Soul-Bound';
 } {
   const level = Math.max(1, Math.floor(bondLevel));
-  const utilityBonusPct = Number((10 * Math.log(1 + level / 6)).toFixed(1));
+  const utilityBonusPct = Math.min(30, Number((10 * Math.log(1 + level / 6)).toFixed(1)));
   const moodYieldBonusPct = Math.min(45, Number((14 * Math.log(1 + level / 7)).toFixed(1)));
 
   let tierLabel: 'Curious' | 'Trusted' | 'Devoted' | 'Soul-Bound' = 'Curious';

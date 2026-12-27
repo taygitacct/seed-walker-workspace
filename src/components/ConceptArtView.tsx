@@ -122,6 +122,10 @@ const FILTER_TABS: { id: ConceptFilter; label: string }[] = [
     id: 'jackets',
     label: `Book Jackets (${ACT1_CONCEPT_ART.filter((i) => i.category === 'jackets').length})`,
   },
+  {
+    id: 'ui',
+    label: `UI Mockups (${ACT1_CONCEPT_ART.filter((i) => i.category === 'ui').length})`,
+  },
 ];
 
 export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
@@ -180,7 +184,7 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
           <p className="text-sm text-slate-600 max-w-5xl">
             Godot 4 visual reference pack across Act I, Act II &amp; Act III maps, districts, wilds,
             benign &amp; malevolent creatures, world &amp; finale bosses, dungeon gates, instanced
-            hubs, procedural dungeons, The Architect &amp; The Countess, and novel book jackets.
+            hubs, procedural dungeons, The Architect &amp; The Countess, novel book jackets, and UI mockups.
           </p>
         </div>
 

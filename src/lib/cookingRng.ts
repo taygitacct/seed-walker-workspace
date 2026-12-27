@@ -68,7 +68,7 @@ export function computeCulinaryMasteryBonus(rawLevel: number): {
   const level = Math.max(1, Math.floor(rawLevel));
   return {
     level,
-    potencyBonusPct: Number((42 * Math.log(1 + level / 10)).toFixed(1)),
+    potencyBonusPct: Math.min(110, Number((42 * Math.log(1 + level / 10)).toFixed(1))),
     qualityRollBoost: Math.min(0.45, Number((0.12 * Math.log(1 + level / 8)).toFixed(3))),
     saveIngredientChance: Math.min(0.35, Number((0.08 * Math.log(1 + level / 10)).toFixed(3))),
   };

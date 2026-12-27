@@ -113,3 +113,83 @@ export function simulateCombatBalance(
 
   return { mastery, enemy, effectiveRatio, feelLabel };
 }
+
+/**
+ * Canonical endless-play anti-Superman ceilings (Loop 1 -> Loop 1,000+).
+ * Mirrors public/assets/aistudio/seed_walker_ui_micro_specs_and_endless_balance.md.
+ */
+export const ENDLESS_STAT_CAPS = {
+  critChanceSoftCapPct: 55,
+  critChanceHardCapPct: 75,
+  cooldownReductionSoftCapPct: 30,
+  cooldownReductionHardCapPct: 45,
+  chronoRefundHardCapPct: 45,
+  dodgeIFrameMaxMs: 320,
+  parryWindowMaxMs: 300,
+  parryWindowStoryWarmthMaxMs: 340,
+  armorMitigationHardCapPct: 72,
+  moveSpeedFootSoftCapPct: 35,
+  moveSpeedFootHardCapPct: 55,
+  attackSpeedSoftCapPct: 35,
+  attackSpeedHardCapPct: 50,
+  petUtilityHardCapPct: 30,
+  culinaryPotencyHardCapPct: 110,
+  externalBonusSoftCap: 0.65,
+  externalBonusHardCapMult: 2.15,
+} as const;
+
+export function clampEndlessSecondaryStat(
+  rawValue: number,
+  softCap: number,
+  hardCap: number
+): number {
+  if (rawValue <= softCap) return Math.max(0, Number(rawValue.toFixed(2)));
+  const span = Math.max(0.001, hardCap - softCap);
+  const compressed = softCap + span * Math.tanh((rawValue - softCap) / (span * 2.2));
+  return Number(Math.min(hardCap, compressed).toFixed(2));
+}
+
+export function computeArmorMitigation(rawArmor: number, rawLoop: number): number {
+  const armor = Math.max(0, rawArmor);
+  const loop = Math.max(1, Math.floor(rawLoop));
+  const loopBase = 1 + 0.52 * Math.log(1 + (loop - 1) * 0.9);
+  const k = 80 * loopBase;
+  const drPct = (armor / (armor + k)) * 100;
+  return Number(Math.min(ENDLESS_STAT_CAPS.armorMitigationHardCapPct, drPct).toFixed(1));
+}
+
+/**
+ * Compresses the combined additive external bonus pool (gear + gems + food + pet + polish)
+ * so endless Loops stay rewarding without triggering a multiplicative Superman blowout.
+ */
+export function computeCappedExternalMultiplier(rawAdditiveBonus: number): number {
+  const bonus = Math.max(0, rawAdditiveBonus);
+  const soft = ENDLESS_STAT_CAPS.externalBonusSoftCap;
+  if (bonus <= soft) return Number((1 + bonus).toFixed(3));
+  const headroom = ENDLESS_STAT_CAPS.externalBonusHardCapMult - (1 + soft);
+  const mult = 1 + soft + headroom * Math.tanh((bonus - soft) / 1.15);
+  return Number(Math.min(ENDLESS_STAT_CAPS.externalBonusHardCapMult, mult).toFixed(3));
+}
+
+export type ThreatRankType = 'normal' | 'elite' | 'boss';
+
+export function computeWaxWaneThreat(
+  rawLoop: number,
+  zoneTier: number,
+  playerTierProgress: number,
+  rankType: ThreatRankType = 'normal'
+): number {
+  const loop = Math.max(1, Math.floor(rawLoop));
+  const loopBase = 1 + 0.52 * Math.log(1 + (loop - 1) * 0.9);
+  // Negative when overgeared (Plateau payoff), positive in higher zones (Climb), 0 when matched
+  const waveOffset = -0.26 * Math.tanh(1.5 * (playerTierProgress - zoneTier));
+
+  if (rankType === 'elite') {
+    return Number((loopBase + Math.max(-0.05, waveOffset * 0.75) + 0.18).toFixed(3));
+  }
+  if (rankType === 'boss') {
+    return Number((loopBase + Math.max(0.02, waveOffset * 0.55) + 0.3).toFixed(3));
+  }
+  return Number(Math.min(99.0, Math.max(0.55, loopBase + waveOffset - 0.12)).toFixed(3));
+}
+

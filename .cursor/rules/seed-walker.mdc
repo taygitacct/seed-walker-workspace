@@ -1,0 +1,13 @@
+---
+description: Project Seed-Walker universal invariants, canon locks, and workspace/Godot rules
+globs:
+alwaysApply: true
+---
+
+Follow `AGENTS.md` (single source of truth) and `CANON_GLOSSARY.md` before making changes in this repository.
+
+- Always use `Geode-Hearth` (never `Geode-Haven`).
+- Keep `novel/` and `public/assets/novel/` byte-identical.
+- Never move `public/assets/aistudio/`, `public/assets/novel/`, or `src/assets/images/` (breaks live workspace app).
+- Verify TypeScript/Vite changes with `npm run lint` and `npm run build`.
+- Respect the GDScript (UI, shaders, audio, cameras, dialogue) vs C# (world streaming, dungeons, loot, scaling, save) split for `godot/`.

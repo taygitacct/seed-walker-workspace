@@ -136,7 +136,7 @@ export function evaluateSocketGem(
 
 export function computeResonanceBudget(seedLoop: number, chalkWard = false): number {
   const safeLoop = Math.max(1, Math.floor(seedLoop));
-  const raw = 10 + Math.round(5.5 * Math.log2(safeLoop + 0.5));
+  const raw = 10 + Math.round(5.5 * Math.log2(safeLoop));
   const capped = Math.min(32, raw);
   return capped + (chalkWard ? 3 : 0);
 }

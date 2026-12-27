@@ -6,3 +6,23 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Godot 4.3+ (.NET)
+.godot/
+godot/.godot/
+.mono/
+godot/.mono/
+godot/export_presets.cfg
+godot/exports/
+*.translation
+*.import.cache
+bin/
+obj/
+*.csproj.user
+
+# Local editor & OS caches
+.vscode/
+.idea/
+*.tmp
+Thumbs.db
+

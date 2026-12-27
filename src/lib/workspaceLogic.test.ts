@@ -30,10 +30,17 @@ import { formatAffixTable, rollDungeonItem } from './lootGenerator';
 import { ACT1_SOUNDSCAPE_CUES, ADAPTIVE_AUDIO_STEMS } from '../data/audioData';
 import { MOTIF_PRESETS, buildMotifSchedule } from './motifPlayer';
 import {
+  ENDLESS_STAT_CAPS,
+  clampEndlessSecondaryStat,
+  computeArmorMitigation,
+  computeCappedExternalMultiplier,
   computeLoopEnemyScaling,
   computeMasteryScaling,
+  computeWaxWaneThreat,
   simulateCombatBalance,
 } from './combatScaling';
+import { computePetBondBonus } from './housingPetLogic';
+import { computeResonanceBudget } from './gearImplantRules';
 import {
   ANTI_SUPERMAN_PILLARS,
   TARGETING_MODES,
@@ -134,8 +141,8 @@ test('searchDocuments prioritizes title matches and returns contextual snippets'
   assert.deepEqual(searchDocuments(docs, '   '), []);
 });
 
-test('all 27 workspace documents exist on disk under public/assets/aistudio', () => {
-  assert.equal(WORKSPACE_DOCUMENTS.length, 27);
+test('all workspace documents exist on disk under public/assets/aistudio', () => {
+  assert.equal(WORKSPACE_DOCUMENTS.length, 60);
   for (const doc of WORKSPACE_DOCUMENTS) {
     const rel = doc.assetPath.replace(/^\//, '');
     const full = path.resolve(process.cwd(), 'public', rel);
@@ -198,16 +205,16 @@ test('migrationRules enforces backpack capacity, cube nesting, and countdown for
   assert.equal(formatCountdown(-2), '00:00');
 });
 
-test('all 6 storyboard keyframe images exist on disk', () => {
-  assert.equal(STORYBOARD_FRAMES.length, 6);
+test('all 8 storyboard keyframe images exist on disk', () => {
+  assert.equal(STORYBOARD_FRAMES.length, 8);
   for (const frame of STORYBOARD_FRAMES) {
     const full = path.resolve(process.cwd(), frame.imagePath.replace(/^\//, ''));
     assert.ok(fs.existsSync(full), `Missing storyboard image: ${full}`);
   }
 });
 
-test('all 34 Act I concept art images exist on disk', () => {
-  assert.equal(ACT1_CONCEPT_ART.length, 34);
+test('all concept art & UI mockup images exist on disk', () => {
+  assert.equal(ACT1_CONCEPT_ART.length, 76);
   for (const item of ACT1_CONCEPT_ART) {
     const full = path.resolve(process.cwd(), item.imagePath.replace(/^\//, ''));
     assert.ok(fs.existsSync(full), `Missing concept art image: ${full}`);
@@ -218,7 +225,7 @@ test('Act I bestiary, dungeon gates, and Architect reveal tiers are complete', (
   assert.equal(ACT1_CREATURES.filter((c) => c.temperament === 'benign').length, 6);
   assert.equal(ACT1_CREATURES.filter((c) => c.temperament === 'malevolent').length, 6);
   assert.equal(DUNGEON_ENTRANCES.length, 3);
-  assert.equal(ARCHITECT_REVEAL_STAGES.length, 5);
+  assert.equal(ARCHITECT_REVEAL_STAGES.length, 6);
   assert.equal(UNBOUND_UNLOCKS.length, 5);
 });
 
@@ -248,8 +255,8 @@ test('rollDungeonItem produces deterministic normal, cursed, and unique rolls', 
 
 test('Act I soundscape data and 4-note motif schedules are complete', () => {
   assert.ok(ACT1_SOUNDSCAPE_CUES.length >= 15);
-  assert.equal(ADAPTIVE_AUDIO_STEMS.length, 4);
-  assert.equal(MOTIF_PRESETS.length, 5);
+  assert.equal(ADAPTIVE_AUDIO_STEMS.length, 5);
+  assert.equal(MOTIF_PRESETS.length, 6);
 
   for (const preset of MOTIF_PRESETS) {
     const notes = buildMotifSchedule(preset.id);
@@ -436,3 +443,42 @@ test('rollFrontierSeed preserves constant residents while reshuffling towns and 
     assert.ok(distanceBetween(hold, gate) <= 105, `${hold.id} too far from ${gate.id}`);
   }
 });
+
+test('endless-play anti-Superman caps prevent stat blowouts across Loops 1 to 1000', () => {
+  // Resonance budget starts at exactly 10 on Loop 1 and caps at 32 (+3 with Chalk-Seal Ward)
+  assert.equal(computeResonanceBudget(1, false), 10);
+  assert.equal(computeResonanceBudget(1, true), 13);
+  assert.equal(computeResonanceBudget(16, false), 32);
+  assert.equal(computeResonanceBudget(500, false), 32);
+
+  // Pet bond utility and culinary mastery potency stay cleanly bounded at extreme levels
+  assert.equal(computePetBondBonus(1000).utilityBonusPct, ENDLESS_STAT_CAPS.petUtilityHardCapPct);
+  assert.equal(
+    computeCulinaryMasteryBonus(1000).potencyBonusPct,
+    ENDLESS_STAT_CAPS.culinaryPotencyHardCapPct
+  );
+
+  // Hyperbolic armor never grants 100% immortality even with massive armor
+  const massiveArmorDr = computeArmorMitigation(100000, 1);
+  assert.ok(massiveArmorDr <= ENDLESS_STAT_CAPS.armorMitigationHardCapPct);
+  assert.ok(computeArmorMitigation(200, 100) < computeArmorMitigation(200, 1));
+
+  // Secondary stat soft-cap compression stays strictly below hard cap
+  const crit = clampEndlessSecondaryStat(200, 55, 75);
+  assert.ok(crit > 55 && crit <= 75);
+
+  // External multiplier compresses cleanly even if stacking huge raw bonuses
+  assert.equal(computeCappedExternalMultiplier(0.5), 1.5);
+  const megaStack = computeCappedExternalMultiplier(10.0);
+  assert.ok(megaStack > 1.65 && megaStack <= ENDLESS_STAT_CAPS.externalBonusHardCapMult);
+
+  // Wax & Wane wave: new higher zone climbs above matched tier, geared-up zone drops into plateau payoff
+  const climbNormal = computeWaxWaneThreat(1, 2, 1, 'normal');
+  const matchedNormal = computeWaxWaneThreat(1, 1, 1, 'normal');
+  const plateauNormal = computeWaxWaneThreat(1, 1, 2, 'normal');
+  assert.ok(climbNormal > matchedNormal);
+  assert.ok(matchedNormal > plateauNormal);
+  assert.ok(computeWaxWaneThreat(10, 2, 2, 'boss') > computeWaxWaneThreat(10, 2, 2, 'elite'));
+  assert.ok(computeWaxWaneThreat(10, 2, 2, 'elite') > computeWaxWaneThreat(10, 2, 2, 'normal'));
+});
+

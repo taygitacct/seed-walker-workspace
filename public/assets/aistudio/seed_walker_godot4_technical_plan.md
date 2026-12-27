@@ -108,7 +108,7 @@ res://
 │   ├── SeedManager.cs          # Deterministic RNG + OriginShiftManager (1 km sectors)
 │   ├── DayCycleManager.gd      # 24-min Unseen-Sun rhythm + weir tide signal
 │   ├── WeatherManager.gd       # Loop 2+ Displaced Weather (GPUParticles3D + shaders)
-│   ├── SoundscapeManager.gd    # 4-stem AudioStreamSynchronized + doorway low-pass
+│   ├── SoundscapeManager.gd    # 5-stem AudioStreamSynchronized + doorway low-pass
 │   ├── ChronoPauseManager.gd   # Engine.time_scale + queue buffer + Architect override
 │   ├── HubStateManager.cs      # Town flavor tags, vendor stocks, Echo continuity
 │   ├── DialogueBridge.cs       # Scores 8-tag Context Deck + calls Dialogue Manager
@@ -148,7 +148,7 @@ res://
 ### A. PC + Controller / Steam Deck Input Map
 * **Move / Camera:** `WASD` + Mouse **or** Left/Right Analog Sticks (auto-detects active device via `InputRouter.gd` and swaps glyph prompts instantaneously).
 * **Combat (`AQ3D` Soft Lock Default):** `LMB / X` Strike · `1–4 / Face+Shoulder` Skills · `Tab / R3` Cycle Lock · `Toggle Action Aim` in quick radial/settings.
-* **Signature Actions:** `Space / A` Jump & Grapple · `Shift / B` Dodge · `Q / LB` **Hearth-Spool Draw** · `F / RB` **Chrono-Pause** · `E / Y` Interact / *Sit-Chat-Share* · `V / Hold Select` **Vehicle Transform**.
+* **Signature Actions:** `Space / A` Jump & Grapple · `Shift / B` Dodge · `Q / LB` **Hearth-Spool Draw** · `F / RB` **Chrono-Pause** · `R / D-Pad Left` **Era-Shift** · `G / D-Pad Up` **P.I.P. Guide** · `E / Y` Interact / *Sit-Chat-Share* · `V / Hold Select` **Vehicle Transform** · `L / D-Pad Down` Dialogue Log · `I / C / J / K / M` Menus *(full table locked in `seed_walker_core_qol_and_controls_spec.md`)*.
 
 ### B. Target Budgets (60 FPS · Mid-Range PC / Steam Deck)
 * **Active Sprite Atlas VRAM:** Keep town/active sector atlases `< 512 MB` (stream/evict unloaded side-town `128×128` sheets asynchronously on sector exit).

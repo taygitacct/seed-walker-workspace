@@ -1,4 +1,4 @@
-export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'bosses' | 'act2' | 'act3' | 'villain' | 'jackets';
+export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'bosses' | 'act2' | 'act3' | 'villain' | 'jackets' | 'ui';
 
 export interface ConceptArtItem {
   id: string;
@@ -218,7 +218,7 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     title: 'Civic Plaza & Tri-Circle Doorway',
     location: 'Upper Terrace Overlook',
     weatherPhase: 'Diffused cloud-ceiling reflection',
-    imagePath: '/src/assets/images/concept_act1_town_civic_plaza_1798378627010.jpg',
+    imagePath: '/src/assets/images/civic_plaza_tri_circle_1798414543377.jpg',
     alt: 'Reverse elevated view from Geode-Hearth upper plaza overlooking the city bridges and canyon arch, featuring a circular reflecting basin, Orin curved stone archway, and a sealed circular stone doorway carved with three interlocking rings beneath diffused golden godrays',
     summary:
       'Reverse panoramic landmark shot from the upper terrace: tiered reflecting basin mirroring the milky-gold cloud ceiling, Orin’s arched appraisal alcove, and the exact three-interlocking-rings tri-circle doorway seeded for Loop 3+.',
@@ -1223,6 +1223,286 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     reviewPrompt:
       'Strong dramatic payoff linking the opening rival arc straight into the 60-Second Seed Migration climax.',
     sourceDocId: 'act3-world-art-prompts',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-wilds-pip-guide',
+    code: 'UI-1',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Option A+B Hybrid · Wilds HUD',
+    title: 'Wide Wilds HUD & P.I.P. Lantern-Line Guide',
+    location: 'Act I Canyon Horizon (24 km Basin)',
+    weatherPhase: 'Unseen-Sun ceiling · Loop 2 calm mist',
+    imagePath: '/src/assets/images/ui_wilds_pip_guide_1798412734058.jpg',
+    alt: 'Hybrid diegetic brass-and-slate HUD over a sweeping Act I voxel canyon with four separated HP/MP/ST/CHR bars, brass Hearth-Spool reel, compact hotbar with quick-tabs, and P.I.P. fairy-lantern projecting a golden floor chevron ribbon with a subtle upward visor compass arc',
+    summary:
+      'Direction mockup locking the Diegetic Field-Pack (A-leaning) + Accessible Quick-Tabs (B) blend: 4 strictly separated resource pools beside the Hearth-Spool reel, Era-Shift/Rig/Chrono hotbar, bottom quick-tabs, and P.I.P.’s signature Lantern-Line & Visor Compass (with ▲ elevation notch). Small baked labels are illustrative only.',
+    wardrobeNote:
+      'Hero wears sleeveless breathable tunic, cropped trousers, light boots, and starter visor matching Act I warm-weather canon.',
+    reviewPrompt:
+      'How does the weight and balance feel between the diegetic brass panels, wide canyon breathing room, and P.I.P.’s glowing floor ribbon?',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-paper-doll-implants',
+    code: 'UI-2',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Live Paper-Doll Stage',
+    title: '14+2 Gear, Hand Polarity & 11 Implants',
+    location: 'Overlay (Amber Flagon Background)',
+    weatherPhase: 'Act I brass-and-slate translucent glass',
+    imagePath: '/src/assets/images/ui_paper_doll_implants_1798412735541.jpg',
+    alt: 'Game inventory UI showing a Live Paper-Doll Stage hero surrounded by armor, weapon, and left/right hand polarity ring slots with anchor pips and geometric sockets alongside a 24-slot backpack grid, Mk. I Data-Cube, and 11-part anatomical implant blueprint over a Resonance Load bar',
+    summary:
+      'Flagship Live Paper-Doll Stage concept spotlighting visible layered cosmetics, automatic carryover anchor checkmarks, Left/Right Hand Polarity rings, colorblind-safe socket shapes, 24-slot backpack with Data-Cube tray, and the 11-part Body Implant blueprint + Stable/Hum/Beacon Resonance Load gauge. Small AI text typos are illustrative placeholder copy.',
+    wardrobeNote:
+      'Clean full-height articulated pixel-art hero silhouette makes transmogs, dyes, and handheld tools immediately rewarding.',
+    reviewPrompt:
+      'Should the Pack and Implants remain split side-by-side on wide monitors, or open as full-width tabs inside the right drawer?',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-kitchen-cooking-forge',
+    code: 'UI-3',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Town Kitchen & Three-Voice Beat',
+    title: 'Amber Flagon Cooking & Narration Grammar',
+    location: 'The Amber Flagon (Instanced Tavern)',
+    weatherPhase: 'Cozy tight POV · hearth warmth',
+    imagePath: '/src/assets/images/ui_kitchen_cooking_forge_1798412737843.jpg',
+    alt: 'Cozy tavern cooking UI inside The Amber Flagon displaying Glow-Cap Stew, Cooking Pot slot, Tin Blend refresh, Plain-to-Sovereign quality bar, Lock In circular rhythm ring beside instant Let It Cool button, slim italic Hero inner thought ribbon, and P.I.P. companion speech bubble',
+    summary:
+      'Showcases Town Kitchen vs. Wilds depth: Cooking Pot slot, Tin Blend refresh, flat 8 SM upkeep tag, Plain→Sovereign tier track, and side-by-side “Let It Cool” instant vs. “Lock In” simmer rhythm ring—plus the visual separation between Hero Inner Thoughts and P.I.P.’s playful bubble.',
+    wardrobeNote:
+      'Cook wears rolled-sleeve shirt and apron inside warm amber firefly-lit stone-and-timber framing.',
+    reviewPrompt:
+      'Notice how clean it feels keeping the right-half kitchen card slim so the tavern hearth and cast stay warmly visible.',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-migration-warning-console',
+    code: 'UI-4',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Act III Moon · Migration Console',
+    title: 'Seed Migration Lockdown & Safe Packing Pause',
+    location: 'Crater-01 Orbital Server Outpost',
+    weatherPhase: 'Act III ceramic-and-gold UI skin',
+    imagePath: '/src/assets/images/ui_migration_warning_console_1798412737301.jpg',
+    alt: 'Sleek matte-white ceramic and brushed-gold Act III Seed Migration console overlooking blue Earth with 00:47 countdown, green AUTO-SAVED badge, Safe Packing Pause toggle, three columns for Safe Automatic, Active Pack 18/24, and Data-Cubes, dimmed Wiped Base Preview, and Warmth Archived footer beside Launch Seed button',
+    summary:
+      'Illustrates the locked Era-shifting UI rule (same clean UX rhythm skinned in Act III matte-white ceramic & gold!) plus the pre-Migration Auto-Save badge, Safe Packing Pause toggle synced to Options, clear Safe Automatic checkmarks, Active Pack / Data-Cube split, and Warmth Archived footer.',
+    wardrobeNote:
+      'Calm, hopeful, high-clarity climax framing keeps high-stakes inventory packing thrilling without ever feeling unfair.',
+    reviewPrompt:
+      'Ready to design the Out-of-Game Title/Options Menu and Auto-Save checkpoint rules that feed into this screen next?',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-map-rumor-atlas',
+    code: 'UI-5',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Atlas & Outer Wilds Rumor Map',
+    title: '24 km Basin Atlas & Rumor Ledger',
+    location: 'Act I Underworld (Cartography)',
+    weatherPhase: 'Parchment & slate brass ledger',
+    imagePath: '/src/assets/images/ui_map_rumor_atlas_1798413017116.jpg',
+    alt: 'Split cartography UI mockup showing a stylized 24 km subterranean basin contour atlas on the left with Geode-Hearth, side towns, Way-Lantern Pylons, dungeon gates, and threat chevrons beside an Outer Wilds-style corkboard Rumor Ledger mind-map linking Sector 01, Tri-Circle Doors, 4-Note Melody, and Golden Spectacles with string and question mark pins',
+    summary:
+      'Dual-tab map concept uniting a fast-travel Way-Lantern Atlas (with Wax & Wane Green/Amber/Red threat chevrons & rival race flags) and an Outer Wilds-inspired Rumor Ledger corkboard linking Sector 01, Tri-Circle Doors, the 4-Note Melody, and Golden Spectacles clues. Small baked text duplicates are illustrative placeholder copy.',
+    wardrobeNote:
+      'Tabs cleanly split Atlas, Rumor Ledger, Codex, and custom P.I.P. Pins so exploration stays player-owned.',
+    reviewPrompt:
+      'Do you prefer seeing the Atlas and Rumor Ledger side-by-side on wide PC monitors like this, with stacked tabs on Steam Deck?',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-dungeon-gate-console',
+    code: 'UI-6',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Diegetic Run-Setup Console',
+    title: 'The Basalt Maw (G-A) Gate Console',
+    location: 'G-A Crystal-Vein Mine Staging Deck',
+    weatherPhase: 'Diffused chasm mist · brass winch & bell',
+    imagePath: '/src/assets/images/ui_dungeon_gate_console_1798413019755.jpg',
+    alt: '2.5D voxel dungeon gate scene showing The Basalt Maw iron trestle entrance, brass winch, signal bell, tiny hero and P.I.P. lantern beside a right-side rubbed-brass Run-Setup Console with Difficulty dial, Depth 2-5 slider, Weather Drift toggle, Era-Shift dial, shape-coded Loot Odds Preview, threat chevron, and Descend button',
+    summary:
+      'Pairs the monumental exterior staging plaza of G-A (The Basalt Maw) with a tactile 4-knob Run-Setup Console: Difficulty, Depth (2–5 floors), Weather Drift (Loop 2+), and Era-Shift (Past/Present/Future) — plus shape-coded Loot Odds Preview and Wax & Wane threat chevron.',
+    wardrobeNote:
+      'Final in-game hero wears Act I sleeveless breathable tunic rather than the mockup’s short capelet; console dial layout locks cleanly across G-A/G-B/G-C/G-D.',
+    reviewPrompt:
+      'Should each gate reskin this exact 4-knob console (winch-brass for G-A, carved stone rune-dial for G-B, titanium pressure gauge for G-C)?',
+    sourceDocId: 'act1-bestiary-gates',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-bestiary-creatures-unique',
+    code: 'UI-7',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Field Codex · Tunic-Inspired',
+    title: 'Wild Bestiary & Unique Dungeon Variants',
+    location: 'P.I.P. Field Codex Journal',
+    weatherPhase: 'Era-Shift tabs (Past / Present / Future)',
+    imagePath: '/src/assets/images/ui_bestiary_creatures_unique_1798413020596.jpg',
+    alt: 'Open brass-bound illustrated Field Codex showing Benign and Hostile wild creatures (Lantern-Moth, Geode-Beetle, Spore-Hound, Basalt Stalker, Shard-Mantis) with shape-coded weakness badges on the left page and dramatic Unique Dungeon Variant cards (Survey-Tagged, Damp-Swollen Spore-Hulk, Over-Indexed Leak-Wraith) with Era-Shift tabs and drop strips on the right',
+    summary:
+      'Brings Tunic-style illustrated discovery to Seed-Walker’s bestiary: left page splits Benign vs. Hostile wilds with colorblind-safe weakness shapes; right page highlights elite Unique Dungeon Variants (Survey-Tagged, Damp-Swollen, Over-Indexed) with Era-Shift tabs and drop strips. Small AI body text is placeholder copy.',
+    wardrobeNote:
+      'Tiny P.I.P. note stamp in the lower margin celebrates companion scans and unlocks extra lore lines as Mastery grows.',
+    reviewPrompt:
+      'Want discovered “Unique / Elite” dungeon variants to unlock miniature specimen sketches only after P.I.P. scans or you defeat one?',
+    sourceDocId: 'act1-dialogue-bosses',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-miniboss-boss-hud',
+    code: 'UI-8',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Boss Combat & Chrono-Pause',
+    title: 'Foreman Grate · Boss & Queue Ring HUD',
+    location: 'G-A Crystal-Vein Chamber',
+    weatherPhase: 'Chrono-Pause slow-mo + Spectacles glint',
+    imagePath: '/src/assets/images/ui_miniboss_boss_hud_1798413022213.jpg',
+    alt: 'Action RPG boss battle HUD mockup showing iron mine-cart centipede boss Foreman Grate telegraphing a bright red-amber arc on wet voxel stone while hero and P.I.P. dodge inside a Chrono-Pause clock ring, with top Boss Health bar, segmented stagger gauge, sword intent icon, 4 separated resource pools, Hearth-Spool reel, 3-slot Chrono-Pause Queue Ring, and faint Golden Spectacles glinting in cavern mist',
+    summary:
+      'Captures the 80% real-time / 20% optional Chrono-Pause rhythm in a Dungeon Boss duel against Foreman Grate: readable ground arc telegraph, Slay-the-Spire-style intent icon, segmented stagger bar, 3-slot Chrono-Pause Queue Ring (skills + P.I.P. Scan), and a subtle Loop 4+ Golden Spectacles glint overhead!',
+    wardrobeNote:
+      'Note how enemy red-amber telegraphs render sharply above friendly rim effects per the Buff & Aura VFX priority lock.',
+    reviewPrompt:
+      'Does this top-center bar + segmented stagger gauge + intent icon strike the right clarity for Mini-Bosses and Dungeon Bosses?',
+    sourceDocId: 'combat-mastery',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-worldboss-vehicle-hud',
+    code: 'UI-9',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'World Boss & Vehicle Morph',
+    title: 'Core-Wyrm · Drill-Tank Vehicle HUD',
+    location: 'Bedrock Sanctum Caldera (Act I Finale)',
+    weatherPhase: 'Full-transform 3D voxel Drill-Tank',
+    imagePath: '/src/assets/images/ui_worldboss_vehicle_hud_1798413023289.jpg',
+    alt: 'Wide 2.5D caldera boss raid showing the hero transformed into a chunky brass voxel Drill-Tank clashing with colossal molten Core-Wyrm over red ground telegraphs, framed by a sweeping top World Boss HP bar with 3 phase diamond markers and glowing Break-Bar, morphed bottom-left Hull/Coolant/Boost/Chrono gauges, and chamfered Vehicle Hotbar (Ramming Bore, Shock Slam, Repair Pulse, Exit Rig)',
+    summary:
+      'Showcases the “Be the Vehicle” hotbar morph during a World Boss raid: foot gauges cleanly become Hull Armor, Coolant/Fuel, Boost, and Chrono alongside a chamfered chassis hotbar (Ramming Bore, Shock Slam, Repair Pulse, Exit Rig) while Core-Wyrm’s 3-phase diamond markers and Break-Bar anchor the top edge.',
+    wardrobeNote:
+      'Same morphing chassis HUD scales directly across Hydro-Sub / Airship (Act II Leviathan-09) and Starfighter / Rocket Mech (Act III Echo-Vex).',
+    reviewPrompt:
+      'Like keeping World Boss nameplates distinctly larger with phase diamond pips compared to Mini-Boss / Dungeon Boss bars?',
+    sourceDocId: 'ui-ux-pip-guide',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-outofgame-options-autosave',
+    code: 'UI-10',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Out-of-Game Menus & Auto-Save',
+    title: 'Living Title Screen, Options & Save Safety',
+    location: 'Geode-Hearth Title Diorama (Act I)',
+    weatherPhase: 'Unseen-Sun peaceful parallax backdrop',
+    imagePath: '/src/assets/images/ui_outofgame_options_autosave_1798413023991.jpg',
+    alt: 'Out-of-Game Title and Options menu mockup over a peaceful sunlit voxel diorama of Geode-Hearth waterfalls and resting hero beside P.I.P., showing clean Seed-Walker logo and vertical menu (Continue, New Seed, Seed Archive, Options, Quit) on the left and a translucent Options & Save Safety drawer on the right with Safe Packing Mode, P.I.P. Guide Dwell slider, Reduced Rain/Flash, Buff VFX, Colorblind Shape Mode, and 3 emerald-checked Save Slot cards (Meta Profile, Seed #002 Auto-Saved, Pre-Migration Backup Locked)',
+    summary:
+      'Visualizes the newly specced Out-of-Game Menu & Auto-Save blueprint: a calm era-reactive diorama behind crisp minimal entry actions paired with an accessible Options & Save Safety drawer housing Safe Packing Mode, P.I.P. Dwell, VFX comfort sliders, and the locked Pre-Migration Backup slot. Duplicate row label is an illustrative AI mockup quirk.',
+    wardrobeNote:
+      'Title diorama subtly evolves across your saved Act (Geode-Hearth → New Babel → Crater-01) so returning feels like coming home.',
+    reviewPrompt:
+      'Ready to lock the Out-of-Game Menus & Auto-Save plan—or want tweaks to the 3 save slots / Options tabs?',
+    sourceDocId: 'menus-options-autosave',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-act2-new-babel-hud-map',
+    code: 'UI-11',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Act II · Overworld Skin',
+    title: 'New Babel HUD, Mint-Coil & Drone P.I.P.',
+    location: 'Downtown New Babel Skywalk (Act II)',
+    weatherPhase: 'Brushed steel · rain-glass cyan/amber',
+    imagePath: '/src/assets/images/ui_act2_new_babel_hud_map_1798413103445.jpg',
+    alt: 'Act II New Babel 2.5D HUD mockup showing rain-slick glass skyscrapers colliding with a floating medieval wizard tower, streetwear hero beside sleek cyan-and-gold drone P.I.P. projecting a holographic chevron ribbon toward a metro arch, scuffed steel Mint-Coil case, 4 separated pools, 1,240 CC Cred-Chips, Monsoon pill, and brushed-steel hotbar + quick-tabs',
+    summary:
+      'Demonstrates the pixel-locked skeleton reskinned seamlessly for Act II: brushed steel + frosted rain-glass, Cred-Chips (CC), scuffed Mint-Coil case, cyan holographic HUD-drone P.I.P. guide ribbon, and floating wizard tower against neon sunset drizzle.',
+    wardrobeNote:
+      'Hero shifts naturally into breathable Overworld streetwear (light utility vest, rolled sleeves, cropped pants, visor) while keeping core silhouette.',
+    reviewPrompt:
+      'Notice how identical muscle memory holds from Act I → Act II even as the material feel transforms completely.',
+    sourceDocId: 'ui-cross-act-matrix',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-act2-leviathan-worldboss',
+    code: 'UI-12',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Act II · World Boss & Hydro-Sub',
+    title: 'Leviathan-09 · Era-Shift & Hydro-Sub HUD',
+    location: 'The Drowned Turnpike Trench (Act II)',
+    weatherPhase: 'Bioluminescent sunset chop · rain',
+    imagePath: '/src/assets/images/ui_act2_leviathan_worldboss_1798413105946.jpg',
+    alt: 'Epic Act II World Boss battle showing chunky cyan voxel Hydro-Sub racing toward colossal serpent-battleship Leviathan-09 whose mythic scales peel open via Era-Shift to expose rusted lunar titanium ribs and glowing STRATO-CORE target, framed by electric-cyan World Boss bar with 3 phase diamonds and Break-Bar plus morphed Hydro-Sub gauges and hotbar',
+    summary:
+      'Visualizes Act II’s signature Era-Shift reveal: mythic Leviathan-09’s scales peel away to expose rusted lunar titanium ribbing and the pulsing STRATO-CORE target, while the player’s morphed Hydro-Sub HUD shifts smoothly into Hull, Coolant/O2, Boost, and Era-Shift Pulse controls.',
+    wardrobeNote:
+      'Shows how the same 3-phase World Boss bar + Break-Bar + chassis HUD rhythm repeats cleanly from Core-Wyrm → Leviathan-09.',
+    reviewPrompt:
+      'Love that glowing STRATO-CORE reticle popping right across the exposed titanium ribs—keep that weak-point callout for Phase 3!',
+    sourceDocId: 'ui-cross-act-matrix',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-act3-crater01-gate-hud',
+    code: 'UI-13',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Act III · Ceramic & Gold Skin',
+    title: 'Crater-01 HUD & G3-B Orbital Cap Console',
+    location: 'Launch-Deck Zero (Act III · The Moon)',
+    weatherPhase: 'Matte-white ceramic · Earthrise starlight',
+    imagePath: '/src/assets/images/ui_act3_crater01_gate_hud_1798413107173.jpg',
+    alt: 'Act III lunar UI mockup at Launch-Deck Zero beneath Earth in starlight showing white-and-gold hero beside twin-halo P.I.P. projecting a silver orbital vector ribbon toward a tri-circle airlock gate, reskinned matte-white ceramic G3-B Run-Setup Console reading SUB-LEVEL A CONNECTED with 4 knobs and Loot Odds Preview, Prism-Scrip 2,890 PS, and Pulse-Tin reel',
+    summary:
+      'Completes the three-act skin trilogy with Act III’s serene matte-white ceramic and brushed-gold hairlines: G3-B (ORBITAL CAP) links straight back to SUB-LEVEL A, Prism-Scrip (PS) replaces Cred-Chips, Pulse-Tin replaces Mint-Coil, and twin-halo P.I.P. projects a silver orbital vector.',
+    wardrobeNote:
+      'Final in-game build keeps the 4 resource pools as clean horizontal bars matching Acts I & II for zero layout drift.',
+    reviewPrompt:
+      'All three act skins (Brass → Steel/Neon → Ceramic/Gold) lock together harmoniously while preserving one exact UI skeleton!',
+    sourceDocId: 'ui-cross-act-matrix',
+    aspect: 'video',
+  },
+  {
+    id: 'ui-unbound-white-atrium-duel',
+    code: 'UI-14',
+    category: 'ui',
+    categoryLabel: 'UI Mockups',
+    variation: 'Loop 6+ Unbound · Architect Duel',
+    title: 'Calder Vail · Golden Spectacles Override',
+    location: 'The White Atrium (Layer 0 · Unbound)',
+    weatherPhase: 'Pearl-white & prismatic-gold wireframe',
+    imagePath: '/src/assets/images/ui_unbound_white_atrium_duel_1798413106893.jpg',
+    alt: 'Loop 6+ Unbound endgame duel inside The White Atrium showing floating tri-circle arches and shattered Era fragments behind calm hovering boss Calder Vail in tailored pearl vest and glowing Golden Spectacles, hero and twin-halo P.I.P. dashing inside a Chrono-Pause ring as huge glowing golden spectacles corner brackets snap inward and lock one Queue Ring slot with a tiny spectacles padlock',
+    summary:
+      'Crowns the UI evolution at Loop 6+ Unbound: shattered Past/Present/Future biome fragments frame Calder Vail’s tailored pearl-white duel while luminous Golden Spectacles corner brackets snap inward across the screen—and a tiny spectacles padlock visually shows him auditing/overriding a Chrono-Pause queue slot!',
+    wardrobeNote:
+      'Calder Vail’s sleek sleeveless vest & rolled sleeves honor the warm-weather lightweight silhouette rule even at endgame.',
+    reviewPrompt:
+      'Wait until players see that tiny Golden Spectacles padlock snap onto their own Chrono-Pause bar in Loop 4–6+!',
+    sourceDocId: 'ui-cross-act-matrix',
     aspect: 'video',
   },
 ];

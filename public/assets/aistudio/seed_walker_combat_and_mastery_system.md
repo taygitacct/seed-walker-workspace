@@ -86,7 +86,7 @@ Rather than flat rubber-banding, **all enemies** ride a **rhythmic *Wax & Wane* 
 
 ```
 LoopBase              = 1 + 0.52 * ln(1 + (loop - 1) * 0.9)
-WaveOffset            = +0.26 * cos(PI * (player_tier_progress - target_zone_tier))
+WaveOffset            = -0.26 * tanh(1.5 * (player_tier_progress - target_zone_tier))
 NormalMobThreat       = clamp(LoopBase + WaveOffset - 0.12, 0.55, 99.0)
 ```
 
