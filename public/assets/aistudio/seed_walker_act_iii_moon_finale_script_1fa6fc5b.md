@@ -166,3 +166,41 @@ Oh biscuits—new Seed, same dirt! Seed integrity's at ninety-eight percent, whi
 ## BONUS: LOOP 3+ SECRET ENDING (THE ARCHITECT'S DOOR)
 
 When players forge the **Chrono-Key** across multiple loops and unlock the **tri-circle doors** in Geode-Hearth, New Babel, and Crater-01 simultaneously, the three layers align—revealing a hidden, sunlit **Observation Deck** outside the simulation. There, the Hero meets the dormant core of the original Architect, unlocking the ability to pilot the **Seed Engine itself** as a starship into real deep space.
+
+---
+
+## ACT III EXPANSION SYNC *(From Companion Novel Bible & Canon `CL-05`–`CL-19`)*
+
+*Source: `/novel/act_iii_moon_expansion_bible.md` & locked novel draft (`INT-05`, `SC-28`–`41`, `SC-52`).*
+
+### Spatial Atlas, Verticality & *Era-Shift* Visuals (`Crater-01 Orbital Basin`, `~24 km` eq.)
+* **`-60 m → 0 m` (*The Sea of Static*):** Liquid-crystal data basin studded with sunken server racks, crooked dishes, and floating **master clock buoys** transmitting **`D4–A4–F#4–E4`**.
+* **`0 m → +80 m` (*Crater-01 Outpost & Launch-Deck Zero*):** *Zero-G Flagon*, *Quiet Orbit Pods*, *Archive Exchange*, *Archivist Zero's Sanctum*, **Bay-88**, and titanium launch rails housing **`SECTOR 01 — ORBITAL CAP`**.
+* **`+80 m → +260 m` (*The Hydro-Dome & Seed Engine Monolith*):** Cracked geodesic sphere with zero-G mushroom soil spheres completing the **Living Cooling Circuit** (*Spore-Mire → Canopy-Roofs → Hydro-Dome*) above the obsidian monolith.
+* ***Layer 0* (*The White Atrium*, Loop 3+):** Infinite pearl-white tile, zero dust/humidity, wireframe tri-circle arches framing miniature **Past / Present / Future** prisms.
+* ***Era-Shift* & Loop 2+ Weather:** *Past* bolts oak tavern furniture onto lunar steel · *Present* wraps rings in New Babel neon racks · *Future* reveals raw data-frames. Loop 2+ brings **Humid Drift** (warm tropical condensation dripping off brushed gold plating) & **Static Tempest** over the *Sea of Static*.
+
+### Three Monumental Act III Dungeon Thresholds (`G3-A` / `G3-B` / `G3-C`)
+| Gate ID & Name | Sector | Diegetic Console Prop | Signature Boss | Story Reveal & Loot Hook |
+| :--- | :--- | :--- | :--- | :--- |
+| **`G3-A` — *Coolant Vault Annex*** | *The Hydro-Dome* | **Frosted Pressure Wheel** with pale glow-caps | **Blight-Sphere "Mycelium-09"** (zero-G soil globe firing toxic spore rings) | Confirms **Living Cooling Circuit** (`CL-06`) & locks **Twist B** (*Saffron's spore-smudged clay mug*). Drops *Purified Gel* & *Cosmic Sprout Halo*. |
+| **`G3-B` — *Rail-Check Shaft (`ORBITAL CAP`)*** | *Launch-Deck Zero* | **Titanium Airlock Keycard Slot** flashing `SUB-LEVEL A CONNECTED` | **Warden-Rig "Dead-Weight"** (orbital cargo loader with magnetic crane arms) | Completes vertical spine (`SUB-LEVEL B → A → ORBITAL CAP`, `CL-05`). Drops *Mk. III Quantum Cube* chassis + final *Subspace Strap* (24 slots). |
+| **`G3-C` — *Master Buoy Terminal*** | *The Sea of Static* | **Floating Brass Sonar Bell** in liquid-crystal glass | **The Drift-Chorus** (three satellite shells humming fractured `D4–A4–F#4–E4`) | Plays the **complete 3-era 4-note chord**, calibrating Starfighter shields & unlocking the *Quantum Relay Charm*. |
+
+### Act III Lunar Bestiary (12 Species)
+* **Benign (6):** **Zero-G Spore-Drifter**, **Dust-Mite (*Silver*)**, **Relay-Firefly**, **Cable-Leech** (recharges empty *Spool* clips), **Orbital Tern**, **Memory-Moth** *(1-frame loops of Geode-Hearth inside Quiet Orbit Pods)*.
+* **Malevolent (6):** **Static-Wisp**, **Rogue Welder**, **Buffer-Hound** (echoes *Fare-Hound*), **Null-Turret** (white-and-gold *Vail* defense), **Frost-Mantis** (echoes *Shard-Mantis*), **Corrected Echo** *(Loop 2+/3+ mimicking player's last weapon)*.
+
+### Deepened Cast Payoffs & Canonical *Echo-Vex* Audio Log (`Zero-G Flagon`)
+* **UNIT-88 "B.R.A.M." (`Bay-88`):** Triggers `MEMORY BUFFER OVERFLOW: 300.4 HRS — UNKNOWN SUBJECT` scanning the chipped starter pickaxe; projects its blueprint outline as a silent farewell at `00:15`.
+* **The Archon of Style:** Permanently archives favorite outfits in the *Orbital Transmog Vault* as **memory insurance** against the wipe.
+* **Archivist Zero:** Knows the truth and grieves every Seed; Loop 2+ line: *"Session recognized. Welcome back to Hardware."*
+* **M.Y.R.A.-04, Cmdr. K. Vance, Nav-Bot T0-B1 & M.R.N.-09:** Complete the Soul-Thread lineage echoes (*clink-clink* wrench, three-era 4-note chord unification, chipped-brass double-bell).
+* **Canonical *Echo-Vex* Log (`TIMESTAMP: SEED -03`):**
+  > *"If anyone finds this booth—don't touch the white gate. I'm serious. I built a ridge camp above the weir that didn't leak. Found a crew worth sitting quiet with. They tell you it's 'just storage.' It's not. You pack twelve slots and everything else goes dark. Let the rookie run through if they want. I'm staying here. Someone has to remember the third plank on the bridge."*
+
+### *Echo-Vex* 3-Phase Dogfight, *60s Migration* & Blended Ending (`CL-19`)
+* **3-Phase Dogfight:** **Phase 1 (*Perimeter Lock*):** Low-G Starfighter weave among debris → **Phase 2 (*Sea of Static Skim*):** Liquid-crystal slashes with copied *Vex* moves → **Phase 3 (*Unmasked Visor*):** *"Ha… still beat me to the finish line. Pack light, rookie."* → **P.I.P.** confesses being Vail's pruned kindness.
+* **Beat-by-Beat `00:60` Countdown:** `00:60` locks storage → `00:45` floor flakes away → `00:30` trophy Apex relic vs. keepsakes (**chipped pickaxe, spore-smudged mug, Toby's brass button, folded honey-bun wrap**) → `00:15` *UNIT-88* & *Curator* silent salute/bow → `00:05` *P.I.P.* docks warm → `00:00` white flash → `CLINK. CLINK. CLINK.` → warm drop of tropical rain on dry cave stone (`Seed #002`).
+* **Blended Finale Canon (`CL-19` / `SC-52` *Open Sky*):** Shattering the museum frame sends the *Seed Engine* into unscripted deep space (`AUTORESET: DISENGAGED. COURSE: UNLISTED.`), with **Vex** (un-tethered) and **P.I.P.** (*Unbound* dual halos) aboard and **Calder Vail** choosing to stay behind to steady the shutters. The 4-note motif sounds as a **departure bell**—and **one faint, unmapped real-space radio echo answers `…E4` from beyond the stars.**
+* **Act III Materials & Meals (`T10–T12`):** *T10 Lunar Titanium* → *T11 Purified Crystal / Glitch Alloy* → *T12 Quantum / Sovereign (Unbound)* · Meals: **Starlight Ration**, **Void-Berry Tart**, **Compressed Feast Cube**.

@@ -159,3 +159,13 @@ Rarity sits **above Unique (Gold)** with **Dual-Era Affixes** and **Rewrite Sock
 * **`SpectacleTelemetry` (`Resource` inside `meta_save.json`):** Passively records `{ loop_count, architect_clues_found, architect_stage, weapon_usage_counts, chrono_pause_ratio, preferred_era, spool_draw_rate, mastery_composite, defied_architect }` without requiring any player-facing telemetry clutter.
 * **`SpectacleGlintProp` (`Node3D` + Billboard Shader):** Lightweight reusable emissive twin-ring glint node dropped subtly into Act I/II/III backgrounds (fades gently when camera approaches inside `8 m`).
 * **`ScalingCalculator` (*Wax & Wane* Wave):** Exposes `get_enemy_threat(loop, zone_tier, player_power_tier, rank_type)` across **all** mobs, elites, mini-bosses, dungeon bosses, world bosses, and **Calder Vail** so upgrade plateaus always deliver crisp overpower satisfaction before the next crest rises.
+
+---
+
+## 8. NOVEL-CANON CROSS-ERA TWISTS & BLENDED FINALE (`CL-16`–`CL-19`)
+
+Locked during completion of the companion novel (`/novel/seed_walker_complete_first_draft.md`):
+* **Twist A — *The Scratched Cube* (`CL-16`):** The **Mk. II Alloy Cube** dropped in `SUB-LEVEL A` (`SC-22`) already carries the exact diagonal bevel notch from Gamer's starter pickaxe before Gamer ever owns one—physical proof that loops bleed backward into metal.
+* **Twist B — *The Spore-Smudge Mug* (`CL-17`):** **Saffron's** chipped clay mug holds a dried ring of *Spore-Mire* cyan spore-resin—the living biological filter tying *Spore-Mire → Canopy-Roofs → Hydro-Dome* together. Dismissed by **Vail** as *"+0.04% survivability"* clutter, it becomes the decisive anomaly that cracks **Vail's left Golden Spectacle lens** in the *White Atrium* (`SC-50`).
+* **Twist C — *The Needleless Compass* (`CL-18`):** **Vex's** brass compass sits empty because **Vail** tuned Vex's unwitting tether to track *Gamer* rather than north. Once Vex breaks the tether (`SC-47`), they hand the empty housing to Gamer by choice—and carry it beside *Toby's* dry brass button into deep space (`SC-52`).
+* **Blended Finale (`CL-19` — *Open Sky*):** Breaking the museum frame disengages resets (`AUTORESET: DISENGAGED. COURSE: UNLISTED.`), **Vail** remains behind by choice beside the un-pulled emergency lever to steady the shutters, **Vex** and *Unbound* **P.I.P.** stay aboard, the 4-note motif rings out as a **departure bell**, and one faint unmapped real-space echo answers **`…E4`** back from beyond the stars.

@@ -5,7 +5,7 @@
 **Total Outline:** **52 Scenes (`SC-01`–`SC-52`) + 6 Lean Interludes (`INT-01`–`INT-06`)**  
 **Working Target Word Count:** **~115,000 words** *(lean, kinetic prose per `CL-13` — heavily expanded across **Act II** & **Act III** to serve as a full design companion! Pairs with `/novel/act_ii_overworld_expansion_bible.md` and `/novel/act_iii_moon_expansion_bible.md`.)*
 
-### Three New Canon-Faithful Novel Twists *(Woven Into Scene Cards Below — Confirm to Lock into Canon Log!)*
+### Three Locked Canon-Faithful Novel Twists *(Synced into Stage 3 Canon Log: `CL-16`–`CL-18`)*
 1. **Twist A — *The Scratched Cube* (`SC-22` → `SC-35`):** The **Mk. II Alloy Cube** lifted out of `SECTOR 01 — SUB-LEVEL A` bears **the exact diagonal notch** from Gamer's starter pickaxe—*before* Gamer has ever owned a Mk. II Cube—hinting the Engine's loops leave ghosts in the metal.
 2. **Twist B — *The Spore-Smudge Mug* (`SC-03` → `SC-44` → `SC-50`):** The chipped clay mug from *Geode-Hearth* that Calder Vail mocks as useless sentiment (*"+0.04% survivability"*) carries a dried ring of *Spore-Mire* cyan spore-resin—the same biological signature keeping the *Canopy-Roofs* and *Hydro-Dome* breathable. Vail dismisses the very thread holding his bunker alive.
 3. **Twist C — *The Needleless Compass* (`SC-06` → `SC-22` → `SC-47`):** Vex's empty compass never pointed north because **Vail tuned Vex's unwitting tether to track *Gamer***—and in `SC-47`, when Vex snaps the tether free, they toss the empty housing to Gamer: *"Keep it. Doesn't need a needle anymore."*
@@ -208,9 +208,8 @@
 
 ---
 
-## Author Approval Needed to Lock Stage 5
+## Stage 5 Lock Note
 
-Please confirm before we move to **Stage 6 (Drafting & Continuity Audit — one scene at a time!)**:
-1. Are the **expanded Act II & Act III bibles** plus the **52 scene cards + 6 interludes** approved?
-2. Lock **Twists A, B, and C** (*Scratched Cube, Spore-Smudge Mug, Needleless Compass*) into the Stage 3 **Canon Log**?
-3. When we begin **Stage 6**, should we draft from **`INT-01` / `SC-01`**, *or* jump straight into an expanded **Act II / Act III** showcase scene first (e.g., **`SC-22` *Sub-Level A*** or **`SC-35` *Zero-G Flagon & The Echo Booth***)?
+**Stage 5 is locked canon** (`CL-01`–`CL-19`). Twists A, B, and C (*Scratched Cube, Spore-Smudge Mug, Needleless Compass*) are synced into `/novel/stage_03_story_bible_and_canon_log.md`.
+
+Active drafting progress is tracked in `/novel/README_NOVEL_PROGRESS.md` (**Stage 6**).

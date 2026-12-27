@@ -1,4 +1,4 @@
-export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'villain';
+export type ConceptCategory = 'map' | 'streets' | 'wilds' | 'frontier' | 'creatures' | 'gates' | 'instance' | 'dungeon' | 'villain' | 'jackets';
 
 export interface ConceptArtItem {
   id: string;
@@ -15,6 +15,7 @@ export interface ConceptArtItem {
   wardrobeNote: string;
   reviewPrompt: string;
   sourceDocId: string;
+  aspect?: 'video' | 'portrait';
 }
 
 export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
@@ -663,5 +664,105 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     reviewPrompt:
       'Establishes the escalating danger gradient as you travel out from Geode-Hearth toward dungeon gates.',
     sourceDocId: 'act1-frontier',
+  },
+  {
+    id: 'novel-jacket-front',
+    code: 'NJ-A',
+    category: 'jackets',
+    categoryLabel: 'Book Jackets',
+    variation: 'Front Cover',
+    title: 'Seed-Walker · Hardcover Front Jacket',
+    location: 'Companion Novel · Three-Layer Ascent',
+    weatherPhase: 'Geode-Hearth → New Babel → Moon',
+    imagePath: '/src/assets/images/novel_jacket_front_1798406016645.jpg',
+    alt: 'Hardcover front book cover art for Seed-Walker showing the voxel hero with notched pickaxe and glowing fairy-lantern P.I.P. ascending from golden Geode-Hearth godrays through neon skyscrapers toward a silver Moon framed by pearl-and-gold tri-circle arches beneath the embossed gold title SEED-WALKER',
+    summary:
+      'Flagship vertical front cover uniting the entire companion novel in one climb: Gamer and P.I.P. on wet Geode-Hearth basalt gazing upward through New Babel’s neon-rain skyline toward Crater-01 and the pearl-gold Tri-Circle arches.',
+    wardrobeNote:
+      'Matches locked warm-weather canon: light utility vest, rolled sleeves, amber goggles on brow, scarred starter pickaxe.',
+    reviewPrompt:
+      'Title placement, silhouette contrast, and vertical arc feel print-ready—want an author line or subtitle reserved beneath the title?',
+    sourceDocId: 'master-spec',
+    aspect: 'portrait',
+  },
+  {
+    id: 'novel-jacket-back',
+    code: 'NJ-B',
+    category: 'jackets',
+    categoryLabel: 'Book Jackets',
+    variation: 'Back Cover',
+    title: 'Seed-Walker · Hardcover Back Jacket',
+    location: 'Layer 0 · White Atrium Overlook',
+    weatherPhase: 'Milky-gold haze · Blurb negative space',
+    imagePath: '/src/assets/images/novel_jacket_back_1798406016386.jpg',
+    alt: 'Hardcover back book cover art showing floating crystal prisms containing cavern, neon city, and moon worlds above hovering golden spectacles and a tri-circle seal, with generous dark-amber negative space for jacket copy and a foreground ledge holding the chipped pickaxe, spore-smudged clay mug, and empty needleless brass compass',
+    summary:
+      'Paired back jacket anchored by generous negative space for synopsis blurbs. Features the three suspended world prisms, Calder Vail’s hovering Golden Spectacles over the tri-circle seal, and all three narrative relics along the ledge—including the properly empty needleless compass (CL-18) and glowing spore-smudged clay mug (CL-17).',
+    wardrobeNote:
+      'No character figure—keeps back-cover typography clean while foreshadowing the White Atrium reveal.',
+    reviewPrompt:
+      'Ready to typeset back-cover synopsis copy and optional barcode block inside the calm dark-amber middle band.',
+    sourceDocId: 'architect-villain',
+    aspect: 'portrait',
+  },
+  {
+    id: 'novel-jacket-inner-front',
+    code: 'NJ-C',
+    category: 'jackets',
+    categoryLabel: 'Book Jackets',
+    variation: 'Inner Jacket · Front',
+    title: 'Vertical Spine Cutaway Endpaper',
+    location: 'SUB-LEVEL B → A → ORBITAL CAP',
+    weatherPhase: 'Archival gold & cyan foil blueprint',
+    imagePath: '/src/assets/images/novel_jacket_inner_front_1798406017369.jpg',
+    alt: 'Collector edition inner book jacket endpaper illustration in brushed gold and cyan ink on warm pearl parchment depicting the three stacked worlds—Geode-Hearth cavern, New Babel city, and lunar Crater-01 dome—linked vertically by one continuous glowing cyan root-and-coolant line beneath interlocking tri-circle arches',
+    summary:
+      'Front endpaper / inner jacket plate mapping the entire vertical spine as a master cartographer’s cross-section: Geode-Hearth → New Babel → Crater-01 connected by the single glowing Spore-Mire / Canopy / Hydro-Dome living coolant filament (CL-05 & CL-06).',
+    wardrobeNote:
+      'Clean archival foil palette—zero readable clutter text, framed by subtle tri-circle corner seals and compass rose.',
+    reviewPrompt:
+      'Pairs naturally opposite the table of contents or opening prologue (INT-01: Before the Light).',
+    sourceDocId: 'master-spec',
+    aspect: 'portrait',
+  },
+  {
+    id: 'novel-jacket-inner-back',
+    code: 'NJ-D',
+    category: 'jackets',
+    categoryLabel: 'Book Jackets',
+    variation: 'Inner Jacket · Rear',
+    title: 'Keepsakes & Relics Endpaper',
+    location: 'Amber Flagon Oak / White Atrium Border',
+    weatherPhase: 'Amber godray flat-lay tableau',
+    imagePath: '/src/assets/images/novel_jacket_inner_back_1798406019155.jpg',
+    alt: 'Overhead flat-lay collector endpaper illustration on dark weathered oak framed in gold showing the notched starter pickaxe, chipped stoneware mug glowing with cyan spore resin, brass Hearth-Spool with mint quartz wire, folded honey-bun parchment wrap, worn brass button, three glowing Data-Cubes, cracked golden spectacles, and twin-halo lantern emblem',
+    summary:
+      'Rear endpaper flat-lay uniting the companion novel’s emotional spine: Bram’s notched starter pickaxe, Saffron’s spore-smudged mug, brass Hearth-Spool, folded honey-bun wrap, Toby’s brass button, all three Data-Cubes (Brass, notched Alloy, Prism), cracked left-lens Golden Spectacles (SC-50), and Unbound twin-halo P.I.P.',
+    wardrobeNote:
+      'Final-print polish note: erase the tiny red/blue needle inside the compass during print prep so it matches CL-18 (needleless).',
+    reviewPrompt:
+      'Ideal rear flap or closing endpaper plate right after SC-52 (Open Sky).',
+    sourceDocId: 'loops-inventory',
+    aspect: 'portrait',
+  },
+  {
+    id: 'novel-jacket-full-wrap',
+    code: 'NJ-E',
+    category: 'jackets',
+    categoryLabel: 'Book Jackets',
+    variation: 'Full Wrap Spread',
+    title: 'Hardcover Dust Jacket · Full Wrap (Back · Spine · Front)',
+    location: 'Complete Print Layout Preview',
+    weatherPhase: 'Continuous horizon · Milky-gold → Starlight',
+    imagePath: '/src/assets/images/novel_jacket_full_wrap_1798406020259.jpg',
+    alt: 'Flat panoramic wraparound hardcover dust jacket spread showing the back cover archway with three floating world prisms and glowing spectacles on the left, a dark obsidian-and-gold spine stamped with the interlocking tri-circle seal and tiny lantern in the center, and the front cover hero ascending from Geode-Hearth toward neon spires and moon under SEED-WALKER on the right',
+    summary:
+      'Panoramic wrap-around concept showing how back cover, obsidian-and-gold spine (tri-circle crest + tiny P.I.P. lantern dot), and front cover connect seamlessly under one continuous sky.',
+    wardrobeNote:
+      'Flat 16:9 press concept—keeps spine text clean for final vertical typography typesetting.',
+    reviewPrompt:
+      'Strong shelf presence—confirm spine width and whether to swap the right-panel front scene for NJ-A in final layout.',
+    sourceDocId: 'master-spec',
+    aspect: 'video',
   },
 ];

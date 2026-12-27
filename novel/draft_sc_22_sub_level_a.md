@@ -10,13 +10,13 @@
 
 Concrete overhead groaned every time a cargo tram rolled across the highway bridge. Dust drifted down into Kade’s welding bay, stinging Gamer’s tongue with iron and ozone.
 
-Gamer squeezed sideways through the rear bulkhead Kade had unlatched—stopping short of a cold, wet drop into maintenance catwalks. Behind them, Kade’s brass wrench clicked twice against a girder. *Clink-clink.* A warning Gamer recognized from another voice entirely, forty miles of stone down. *Don’t touch the pressure lock unless you fancy swimming,* Kade had muttered. *Auto-containment trips wet.*
+Gamer squeezed sideways through the rear bulkhead Kade had unlatched—stopping short of a cold, wet drop into maintenance catwalks. Behind them, the echo of Kade’s warning about the wet auto-containment lock faded quickly under roaring bridge traffic.
 
 P.I.P. drifted past Gamer’s ear, its sleek blue drone shell tilted down toward the dark grated floor. Its fairy wings were gone now, traded for a flat glass visor that hummed quiet when nervous.
 
 “Well gosh,” P.I.P. whispered. “Nobody’s swept this back hall since before the sky learned to rain. Watch your left boot, pal—oil’s slicker than a toad on polished brass.”
 
-Gamer didn’t drop right away. Their grip tightened on the starter pickaxe strapped along their hip—dulled at the heel, half-patched twice since Geode-Hearth, carrying a crooked diagonal notch near the spine from a mine-cart bolt. Ahead, beneath one dead amber bulb, a glass housing sat bolted to a pedestal: the **Gyro-Piston**.
+Gamer didn’t drop right away. Their grip tightened on the starter pickaxe strapped along their hip—dulled at the heel, half-patched twice since Geode-Hearth, carrying the same crooked diagonal notch near the spine it had worn when Gamer woke up in the dark. Ahead, beneath one dead amber bulb, a glass housing sat bolted to a pedestal: the **Gyro-Piston**.
 
 And balanced lightly on top of the railing beside it, boots dry despite ankle-deep bilge below, crouched **Capt. Vex**.
 

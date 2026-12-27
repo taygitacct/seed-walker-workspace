@@ -128,3 +128,9 @@ All project documents generated in this kit:
 * `seed_walker_act_i_frontier_creatures_bosses_sprite_prompts.md` — Sprite prompts for *Silt-Cross*, 7 camp keepers, 12 creatures, 5 mini-bosses, 4 dungeon & 2 world bosses, *Drill-Tank*, *Hearth-Spool* & *Golden Spectacles* (Part 2)
 * `seed_walker_act_ii_player_npc_sprite_prompts.md` — Sprite prompts for Act II player & NPCs
 * `seed_walker_act_iii_player_npc_sprite_prompts.md` — Sprite prompts for Act III player & NPCs
+
+### Companion Novel Deliverables & Expansion Sync (`/novel/` ↔ `/public/assets/novel/`)
+* **`act_ii_overworld_expansion_bible.md`** — Act II sourcebook (`G2-A/B/C` gates, 12 species + 4 elites, Vance cousins, *Leviathan-09* 3-phase choreography, `T6–T9` progression) — synced into `seed_walker_act_ii_overworld_script_d7d163c9.md`.
+* **`act_iii_moon_expansion_bible.md`** — Act III sourcebook (`G3-A/B/C` gates, 12 lunar species, canonical *Echo-Vex* audio log, 60s Migration beats, `T10–T12` progression) — synced into `seed_walker_act_iii_moon_finale_script_1fa6fc5b.md`.
+* **`stage_03_story_bible_and_canon_log.md`** — Locked canon **`CL-01`–`CL-19`** (Vertical Spine, Living Cooling Circuit, 4-Note Master Clock, *Twist A/B/C*, and *Blended Ending `CL-19`*) — twists & finale synced into `seed_walker_architect_villain_and_unbound_tier.md`.
+* **`seed_walker_complete_first_draft.md`** & **`book_jacket_copy.md`** — Compiled clean first-draft manuscript (**52 chapters + 6 interludes, ~46,211 prose words**) plus jacket blurb/flap copy paired with concept jackets **`NJ-A`–`NJ-E`**.

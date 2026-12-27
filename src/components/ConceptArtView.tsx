@@ -29,16 +29,19 @@ type ConceptFilter = 'all' | ConceptCategory;
 function ConceptImage({
   item,
   className = '',
+  inLightbox = false,
 }: {
   item: ConceptArtItem;
   className?: string;
+  inLightbox?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
+  const isPortrait = item.aspect === 'portrait';
 
   if (failed) {
     return (
       <div
-        className={`flex aspect-video w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-slate-800 via-slate-900 to-cyan-950/60 px-6 text-center text-slate-200 ${className}`}
+        className={`flex ${isPortrait ? 'aspect-[3/4] max-h-[600px] mx-auto' : 'aspect-video'} w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-slate-800 via-slate-900 to-cyan-950/60 px-6 text-center text-slate-200 ${className}`}
       >
         <ImageIcon className="h-6 w-6 text-amber-400/80" aria-hidden="true" />
         <span className="font-display text-sm font-semibold">{item.title}</span>
@@ -53,7 +56,11 @@ function ConceptImage({
       alt={item.alt}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      className={`aspect-video w-full object-cover bg-slate-900 ${className}`}
+      className={
+        isPortrait
+          ? `${inLightbox ? 'max-h-[75vh]' : 'max-h-[620px]'} aspect-[3/4] mx-auto w-auto object-contain bg-slate-950 ${className}`
+          : `aspect-video w-full object-cover bg-slate-900 ${className}`
+      }
     />
   );
 }
@@ -95,6 +102,10 @@ const FILTER_TABS: { id: ConceptFilter; label: string }[] = [
   {
     id: 'villain',
     label: `The Architect (${ACT1_CONCEPT_ART.filter((i) => i.category === 'villain').length})`,
+  },
+  {
+    id: 'jackets',
+    label: `Book Jackets (${ACT1_CONCEPT_ART.filter((i) => i.category === 'jackets').length})`,
   },
 ];
 
@@ -154,7 +165,7 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
           <p className="text-sm text-slate-600 max-w-5xl">
             Godot 4 visual reference pack across expansive maps, streets &amp; business fronts,
             wilds, benign &amp; malevolent creatures, the 3 initial dungeon gates, instanced hubs,
-            procedural dungeons, and The Architect endgame tier.
+            procedural dungeons, The Architect endgame tier, and companion novel concept book jackets.
           </p>
         </div>
 
@@ -193,7 +204,7 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
         className="rounded-lg border border-slate-200 bg-white overflow-hidden"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-          <div className="relative lg:col-span-8 bg-slate-950 flex items-center">
+          <div className="relative lg:col-span-8 bg-slate-950 flex items-center justify-center">
             <ConceptImage item={activeItem} />
             <button
               type="button"
@@ -301,10 +312,10 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
                     : 'border-slate-200 bg-white hover:border-slate-400'
                 }`}
               >
-                <div className="w-full overflow-hidden bg-slate-950">
+                <div className="w-full overflow-hidden bg-slate-950 flex items-center justify-center">
                   <ConceptImage
                     item={item}
-                    className="transition-transform duration-200 group-hover:scale-[1.02]"
+                    className={`${item.aspect === 'portrait' ? 'max-h-[420px]' : ''} transition-transform duration-200 group-hover:scale-[1.02]`}
                   />
                 </div>
                 <div className="p-4 space-y-1.5">
@@ -625,8 +636,8 @@ export function ConceptArtView({ onOpenDocument }: ConceptArtViewProps) {
               </button>
             </div>
 
-            <div className="overflow-hidden rounded-lg border border-white/10 bg-black">
-              <ConceptImage item={activeItem} />
+            <div className="overflow-hidden rounded-lg border border-white/10 bg-black flex items-center justify-center">
+              <ConceptImage item={activeItem} inLightbox />
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-4">

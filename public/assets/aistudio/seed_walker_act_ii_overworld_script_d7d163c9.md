@@ -136,3 +136,39 @@ With a sonic boom, the Hero blasts straight up—weaving past neon billboards, w
 - [x] **Scene 2:** Space Form (**Starfighter / Rocket Mech**) upgrade and zero-G lunar dungeons.
 - [x] **Scene 3:** Confronting **Echo-Vex** (the version of Vex who refused to reset).
 - [x] **Scene 4:** The **60-Second Active Inventory Packing Sequence** and seamless **Seed Migration** back into a brand-new Underworld Seed.
+
+---
+
+## ACT II EXPANSION SYNC *(From Companion Novel Bible & Canon `CL-05`–`CL-18`)*
+
+*Source: `/novel/act_ii_overworld_expansion_bible.md` & locked novel draft (`INT-03`–`04`, `SC-12`–`27`).*
+
+### Spatial Atlas, Verticality & *Era-Shift* Visuals (`New Babel Basin`, `~24 km`)
+* **`-40 m → 0 m` (*The Rift-Sea & Turnpike Trench*):** Half-submerged six-lane overpasses, buzzing highway billboards over bioluminescent tides, sunken subway vaults (`G2-A`), and harbor buoys pulsing the **4-note clock (`D4–A4–F#4–E4`)**.
+* **`0 m → +60 m` (*Downtown New Babel & Under-Bridge*):** Neon night markets, *The Neon Flagon*, *Lux & Scrap*, *"Sparks" Customs*, and highway piers hiding **`Under-Bridge Drydock`** and **`SECTOR 01 — SUB-LEVEL A`**.
+* **`+60 m → +240 m` (*The Canopy-Roofs & Sky-Tram Ring*):** Rooftop rope-bridge sky-gardens, neon greenhouses, crystal arches, and relay dishes pointed up at the Moon.
+* ***Era-Shift* Reskin Rule (`Bridget's Workbench`):** **Past** peels glass skyscrapers back to candlelit masonry watchtowers & brass cauldrons · **Present** is default neon-and-stone mashup · **Future** strips concrete to matte-white titanium, flickering holo-ads, and cold coolant vents.
+* **Loop 2+ *Displaced Weather*:** *Misplaced Monsoon*, *Gale Squall*, and *Static Tempest* (lightning off medieval spires, glitching *Robo-Crows*).
+
+### Three Monumental Act II Dungeon Thresholds (`G2-A` / `G2-B` / `G2-C`)
+| Gate ID & Name | District | Diegetic Console Prop | Signature Boss | Story Reveal & Loot Hook |
+| :--- | :--- | :--- | :--- | :--- |
+| **`G2-A` — *The Sunken Subway*** | Downtown Underground | **Turnstile Fare-Gate** (spits `"TRANSIT AXIS 00"` receipts) | **Line-04, The Commuter Chimera** (gargoyle-armored subway car screaming phantom station chimes) | Yields **Abyssal Capacitors** for *Bridget's Hydro-Core*; stabilizes *Sky-Tram* brakes (**Dispatcher Maren**). |
+| **`G2-B` — *The Glass Conservatory*** | *The Canopy-Roofs* | **Brass Hygrometer Pedestal** with glowing cyan vines | **Crowned Rook-Mother** (flock-intelligence Robo-Crow woven from billboard copper & mycelium) | Exposes the **5G root-splice** beaming health pings to the Moon (**Dr. Maya Moss**). Drops *Bio-Spice Core* & *Relay Feather*. |
+| **`G2-C` — *The Flooded Turnpike Vault*** | *The Drowned Turnpike* | **Submerged Toll-Booth Plinth** glowing cyan | **Buoy-Warden "Siren-02"** (barnacle-draped naval clock-tower tethered to tri-circle titanium cable) | Recovers **pre-Compression broadcast tape** (*"Layer Two Nominal. Awaiting Strato-Core Extraction."*) matching *Glass-Weir*'s bell. |
+
+*(Reserved Loop 2+/3+ slot: **`G2-D` — The Sky-Elevator Anchor** for Architect Trials.)*
+
+### Act II Bestiary (12 Species) & Named Elites
+* **Benign (6):** **Roof-Pigeon (*Neon*)**, **Puddle-Koi** (*Neon-Ramen* stock), **Cable-Gecko** (*Hearth-Spool* wick blend), **Lantern-Snail** (*Overclock Espresso* stabilizer), **Tram-Moth** (echoes *Lantern-Moth*), **Scrap-Crab**.
+* **Malevolent (6):** **Robo-Crow** (steals spores for Moon relay), **Fare-Hound** (lunges on chime cues), **Asphalt Mimic**, **Fog-Drifter**, **Rivet-Golem**, **Static-Courier** *(Loop 2+ — drops White-Framed receipts & Vail margin notes)*.
+* **Named Elites (4):** **Meter-Maid Null** (stamps `EXPIRED: SEED 01` in *Chrono-Pause*), **Splicer-Boss "Rebar"** (*Under-Bridge* wrench hoarder), **Old Iron-Fins** (armored *Puddle-Koi* swallowing ferry bells), **The Sky-Scribe** *(Loop 2+ billboard spire drone etching spectacles seals)*.
+
+### Deepened Subplots, Twists & *Leviathan-09* Phases
+* **Vance Cousins Bridge (*Bridget ↔ Kade*):** Both share **Kaelen Coal-Hand's** exact double-tap brass wrench habit (`clink-clink`). Sending Kade a repaired socket wrench unites both cousins to weld the *Strato-Core* launch rig.
+* **Safira's Unwritten Tab:** Her chalk tally behind the ramen cart gains a new hash-mark every Loop; on Loop 2+, paying exact change early rattles her.
+* **Living Cooling Circuit Proof (`CL-06`):** **Dr. Maya Moss** keeps a dying terrarium with an Underworld *Glow-Cap* rooted straight through the drain up into the rooftop **5G Moon relay**.
+* **Capt. Tobias & Vespera Lux:** Tobias's harbor buoy completes the 4th note (**`…E4`**) when he stops whistling; Vespera Lux confides at her *Sky-Gala* that she dreams in fabrics from *"places without suns."*
+* **Capt. Vex's `SUB-LEVEL A` Lock-In & Twists (`CL-03`, `CL-16`, `CL-18`):** Before the dock ambush, Vex gets trapped with Gamer inside the flooding `SUB-LEVEL A` airlock (Kade warns *"Auto-containment trips wet"*), drops a **brass rivet that chimes like polite glass** on impact, holds an **empty needleless compass** *(Twist C — tuned by Vail's unwitting tether to track Gamer)*, and witnesses the **Mk. II Alloy Cube** bearing Gamer's starter-pickaxe bevel notch *(Twist A)*.
+* **`Leviathan-09` 3-Phase Choreography:** **Phase 1 (*Surface Run*):** Hydro-Sub weaves neon mines, severs barnacled tow-chains, Vex's skiff shears in half → **Phase 2 (*Deep Dive*):** Bioluminescent trench with distorted underwater 4-note buoys → **Phase 3 (*Era-Shift Reveal*):** Flickering *Era-Shift* strips mythic scales away to reveal rusted lunar titanium ribbing stamped `STRATO-CORE`.
+* **Act II Materials & Meals (`T6–T9`):** *T6 Salvage Alloy* → *T7 Bio-Resin* → *T8 Abyssal Plate* → *T9 Strato-Core* · Meals: **Neon-Ramen**, **Overclock Espresso**, **Sky-Burger Deluxe**.
