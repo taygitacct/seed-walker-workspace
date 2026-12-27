@@ -10,6 +10,7 @@ To make *Seed-Walker* feel like a vast, living subterranean world rather than a 
 * **Deep Parallax Vistas:** Broken aqueducts, cascading distant waterfalls, terraced canyon ridges, and mist-veiled crystal outcrops receding far behind the playable path.
 * **Generous Staging Plazas:** Open stone causeways, wide trestle bridges, and broad gatehouse decks so the player immediately reads their small pixel-sprite silhouette against monumental voxel architecture.
 * **Unseen-Sun Lighting Continuity:** Milky-gold drifting cloud strata overhead diffuse daylight and volumetric godrays across vast distances with **no visible Sun disc**.
+* **Stacked Verticality & Multi-Level Dungeons:** Always frame a tempting ledge, hanging bridge, or lower chasm shaft in the player's view—carrying straight into `G-A` vertical mine-shafts, `G-B` flooded step-wells, and `G-C` stacked titanium catwalks.
 
 ---
 

@@ -13,7 +13,7 @@ export const RESOURCE_POOLS: ResourcePoolSpec[] = [
     id: 'hp',
     name: 'Health (HP)',
     role: 'Survivability & absorbing telegraphed hits',
-    recovery: 'Field Flask burst heal, meal HoTs, inns, Leech affixes',
+    recovery: 'Hearth-Spool burst Draw (Winds & Tin Blends), meal HoTs, inns, Leech affixes',
     balanceNote: 'Decoupled from casting so mana regen never grants free immortality.',
   },
   {

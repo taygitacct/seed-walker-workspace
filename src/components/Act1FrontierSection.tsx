@@ -67,8 +67,9 @@ export function Act1FrontierSection({ onOpenDocument }: Act1FrontierSectionProps
             Act I Frontier Atlas · 4 Side Towns, 7 Camps &amp; 7 Enemy Holds
           </h2>
           <p className="text-xs text-slate-600 max-w-3xl">
-            Scale target: <strong className="font-semibold text-slate-800">2.4 km × 2.4 km</strong> subterranean basin.
-            Click <strong className="font-semibold text-slate-800">Roll new Seed</strong> to reshuffle side-town layouts,
+            Scale target: <strong className="font-semibold text-slate-800">24 km × 24 km</strong> subterranean basin.
+            Wilds pull the camera wide to frame monumental vistas and world bosses, while towns and instanced hubs zoom
+            in tight to show off the articulated sprite work. Click <strong className="font-semibold text-slate-800">Roll new Seed</strong> to reshuffle side-town layouts,
             camps &amp; accent packs while keeping every resident the same—with enemy holds clustered tightly around
             G-A, G-B &amp; G-C.
           </p>
@@ -137,13 +138,13 @@ export function Act1FrontierSection({ onOpenDocument }: Act1FrontierSectionProps
 
               {/* Scale Ring Labels */}
               <text x="500" y="75" textAnchor="middle" fill="#94a3b8" fontSize="17" fontFamily="monospace" stroke="#0f172a" strokeWidth="5" paintOrder="stroke">
-                2.4 km Basin · Outer Gate Rings
+                24 km Basin · Outer Gate Rings
               </text>
               <text x="500" y="182" textAnchor="middle" fill="#64748b" fontSize="15" fontFamily="monospace" stroke="#0f172a" strokeWidth="5" paintOrder="stroke">
-                1.6 km Frontier
+                16 km Frontier
               </text>
               <text x="500" y="308" textAnchor="middle" fill="#64748b" fontSize="14" fontFamily="monospace" stroke="#0f172a" strokeWidth="5" paintOrder="stroke">
-                900 m Crossroads
+                9 km Crossroads
               </text>
 
               {/* High-density Enemy Hold Threat Halos around G-A / G-B / G-C */}

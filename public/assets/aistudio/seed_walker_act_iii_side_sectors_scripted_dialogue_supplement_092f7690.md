@@ -1,6 +1,6 @@
 # PROJECT: SEED-WALKER — SUPPLEMENTAL GUIDE VIII
 **Document Type:** Scripted Dialogue Scenes (Act III Lunar Side-Sectors Expansion)  
-**Pairs With:** `seed_walker_supplement_act3_expansion.md` & `seed_walker_act3_script.md`
+**Pairs With:** `seed_walker_act_iii_side_sectors_lineage_supplement.md` & `seed_walker_act_iii_moon_finale_script.md`
 
 ---
 

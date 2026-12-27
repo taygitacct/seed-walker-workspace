@@ -1,6 +1,6 @@
 # PROJECT: SEED-WALKER — SUPPLEMENTAL GUIDE IV
 **Document Type:** Scripted Dialogue Scenes (Act I Side-Towns Expansion)  
-**Pairs With:** `seed_walker_supplement_act1_expansion.md` & `seed_walker_act1_bible.md`
+**Pairs With:** `seed_walker_act_i_side_towns_lineage_supplement.md` & `seed_walker_story_bible_act_i_screenplay_package.md`
 
 ---
 
@@ -105,3 +105,125 @@ I collect rare trinkets from the *Surface Myths*—and frankly, if you're going 
 
 * **LOOP 2+ VARIATION (Vespera — If wearing a saved Transmog):**
   > **LADY VESPERA:** *(dropping her lorgnette, delighted)* *"Stop everything! That drape! That trim! Oh, I don't know which timeline you raided to find that look—but keep it on. Never, ever lose that hat."*
+
+---
+
+## SCENE E: *SILT-CROSS* — "TRANSIT AXIS 00"
+**EXT. *SILT-CROSS* — TRIPLE-ARCH DECK — "GODRAY MIDDAY"** *(tight bridge POV after wide chasm sweep)*
+
+Timber caravan wagons rattle over monumental stone arches suspended high above drifting river mist. Hanging lantern banners snap in the warm breeze. **MAREN SILT-WEAVER**—sleeveless linen vest, ledger satchel, rolled trousers—pulls a chipped **brass crossing-bell** beside the main toll gate: *CLANG-clink.* Beside her, young **JORIK BELL** pins fresh bounties onto a weathered contract board.
+
+**MAREN**  
+Four bridges, three moods, one pack-lizard with an attitude. Welcome to **Silt-Cross**, fresh boots—hope your soles are stitched tight.
+
+She taps her heel twice against a recessed bronze rivet gleaming flush between the bridge flagstones. It points dead straight along the canyon toward *Geode-Hearth*.
+
+**MAREN** *(CONT'D)*  
+Old builders laid these stones to exact right-angle bearings before my grandmother's grandmother carried a ledger. Wipe the soot off that plaque there—reads **`TRANSIT AXIS 00`**. Fancy dwarf talk for *"everything useful crosses right here."*
+
+**HERO *(thought)***  
+*That isn't a mason's mark. That's a survey pin.*
+
+**P.I.P.**  
+And look—same straight-line geometry as Orin's slate! Okay, I'm officially logging *"why does a fantasy bridge have highway coordinates?"*
+
+**MAREN**  
+Ring me a flat **12 Sun-Marks** whenever your boots get tired—my **Caravan Express** runs *Spore-Mire*, *Cinder-Shelf*, and *Glass-Weir* on the bell. Or talk to **Jorik** if you want a **Geode-Beetle** saddle and road work.
+
+*   **LOOP 2+ VARIATION (Maren — Crossing-Bell Anomaly):**
+    > **MAREN:** *(freezes, hand still off the cord as the brass bell rings a quiet second chime by itself)* *"...Wait a second. Did you hear that? Plain as glass. Almost sounded polite. I didn't touch the rope!"*
+    > **P.I.P. *(whispering)*:** *Nope, nope—definitely didn't like that second note. Let's keep walking.*
+
+---
+
+## SCENE F: GATE `G-A` — *THE BASALT MAW* (*FOREMAN GRATE*)
+**EXT. `G-A` TRESTLE PORTAL — "QUARTZ DUSK"**
+
+A massive timber-braced cliff portal crossed by a sweeping iron trestle bridge. In the foreground stands a **brass winch & signal bell** console *(Difficulty · Depth · Weather Drift · Era-Shift)*. The Hero pulls the lever—a resonant iron chime tumbles down into the abyss.
+
+**INT. *THE BASALT MAW* — FINAL BOSS SHAFT**
+
+Parallel rails shudder beneath dust clouds. A colossal segmented **rail-cart centipede** crowned by a swinging brass signal bell erupts straight out of the shaft wall—**FOREMAN GRATE, *THE IRON MILLIPEDE***.
+
+**THE WATCHER *(Narrator)***  
+*When the bell strikes the final shift, iron forgets it was ever meant to be moved by hands. Behold: the Foreman who never clocked out.*
+
+**HERO *(thought)***  
+*That's... a mine-cart wearing a centipede.*
+
+**P.I.P.**  
+Technically a centipede wearing a railway budget, and yes, I heard that too. Duck when the bell rings—and smack the uncoupled ore cars back into its nose!
+
+*(Defeat beat: The bell snaps free and chimes once cleanly. Clearing `G-A` awards a **Resonance Key**, lights the safe quarry road back to *Silt-Cross*, and unlocks *Maren* & *Bram*'s toast lines.)*
+
+*   **PRESENT ERA-SHIFT BEAT:** Faded painted lettering flashes beneath the rusted prow plate: **`LINE 01 — SUB-COMMUTER`**.
+
+---
+
+## SCENE G: GATE `G-B` — *THE SUNKEN WEIR ARCH* (*BELL-KEEPER OF WEIR ZERO*)
+**EXT. `G-B` FLOODED BASIN — "LANTERN-HOUR"**
+
+Half-submerged mushroom-draped stone arches stretch into misty water reflecting warm lanterns. The Hero turns the **carved stone rune-dial plinth**, sinking a quiet blue ring across the basin surface.
+
+**INT. *FUNGAL CATACOMBS* — WEIR ZERO CHAMBER**
+
+Ankle-deep water snaps flat as glass. A towering moss-clad guardian rises smoothly to its feet—wearing a cracked bronze **diving bell** helmet and gripping a barnacled anchor-halberd.
+
+**THE WATCHER *(Narrator)***  
+*Something waited beneath the water long before the towns agreed to call it a river.*
+
+**HERO *(thought)***  
+*Its helmet rings the same note as Glass-Weir.*
+
+**P.I.P.**  
+Yeah, let's not let it ring that note on our skull. Watch the wave ripples—and hit **Chrono-Pause** if it kneels to toll that bell!
+
+*(Defeat beat: The Bell-Keeper gently lowers to one knee and lets the chamber go silent. Clearing `G-B` awards a **Resonance Key** and silences the deep night clang beneath Toby's pier.)*
+
+*   **FUTURE ERA-SHIFT BEAT:** For a heartbeat, the bronze helmet clears into smooth white orbital glass laced with cyan coolant tubes.
+
+---
+
+## SCENE H: GATE `G-C` — *THE SPLIT-BULKHEAD DESCENT* (*ARCHON-PATCH "INDEX-NULL"*)
+**EXT. `G-C` SPLIT-BULKHEAD — "AMBER DAWN" / COOLANT MIST**
+
+A towering cracked stone cathedral arch peeled violently open to spotless **brushed-titanium blast doors** marked with **three interlocking circles** and leaking electric-cyan coolant. In the foreground hums a **brass-and-glass pressure terminal**.
+
+**INT. *LOWER VAULT / SUB-LEVEL B* — CONTAINMENT ROOM**
+
+Stone walls end abruptly at gleaming white tiles. A sleek floating construct assembled from rusted cathedral hinges and crisp titanium shutters glides forward, orbiting a spinning tri-circle aperture—**ARCHON-PATCH "INDEX-NULL"**.
+
+**THE WATCHER *(Narrator)***  
+*Politely, relentlessly, the room attempts to correct an error named You.*
+
+**INDEX-NULL**  
+*(flat, serene voice)*  
+`ERROR: Subject off-schedule. Returning to Layer 1.`
+
+**HERO *(thought)***  
+*...Did it just try to fold me away?*
+
+**P.I.P.**  
+I hate clean machines. Aim for the shutter seam when the square beams blink!
+
+*(Loop 2+ Twist: At 50% HP, Index-Null attempts to cancel the Hero's first **Chrono-Pause** with a polite **glass chime**—an unmistakable unseen fingerprint. Defeat beat: prints a crisp floating white paper slip reading **`STATUS: DEFERRED`** before powering down cleanly.)*
+
+---
+
+## SCENE I: FRONTIER CAMP KEEPERS & RESCUE VIGNETTES
+Short porch lines anchoring the `24 km` outer roads between towns:
+
+*   **Hobb the Lantern-Bearer *(`FC-1` · Glow-Trail Waystation)*:**
+    *   *Loop 1:* *"Good pace! Free bench by the pergola if your boots need drying, and my camp anvil patches dull blades to half-edge no charge."*
+    *   *Loop 2+:* *"Funny—I poured **two** cups of mint tea before I even saw your lantern on the road."*
+*   **Old Sal *(`FC-4` · Weir Angler's Pier near `G-B`)*:**
+    *   *Loop 1:* *"If the weir water turns flat as mirror glass, reel in and look up. Big bell's waking."*
+    *   *After `G-B`:* *"First quiet catch in twelve years. Take an extra Weir Roe—tell Toby to stop humming out loud."*
+*   **Scribe Penn *(`FC-7` · Bulkhead Watch Post near `G-C`)*:**
+    *   *Loop 1:* *"Orin thinks those hinges are old masonry. Masonry doesn't hiss blue steam."*
+    *   *Loop 2+:* *"Don't spread this around, okay? Crisp white chalk marks showed up outside my tent while I was banked for the night."*
+
+### Rotating `0 HP` Rescue Vignettes *(Zero Lost Gear / Zero Starvation Spiral)*
+*   **Hobb's Lantern Cart:** *"Found you face-down in a berry bush. Kept your pack intact—warm broth's right there, just shake the dirt out of your visor."*
+*   **Maren's Caravan Hitch:** *"Lizard dragged you half a mile before I noticed. Don't worry, docked you fifteen percent of loose chits only—never touch a Walker's tools."*
+*   **Vex *(pre-Core-Wyrm, sharp grin)*:** *"Tch. Embarrassing. Don't tell anybody I pulled you out—makes me look soft. Try dodging **before** the glow hits next time."*

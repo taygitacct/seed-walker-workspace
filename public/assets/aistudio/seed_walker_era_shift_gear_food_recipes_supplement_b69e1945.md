@@ -13,7 +13,7 @@ Equipping any **Era-Shift Gear** piece alters the player's local "Chrono-Bubble"
 | **Chrono-Lantern (Mk. I)** | Off-Hand / P.I.P. Mod | Act I *(Underworld)* | **Past Toggle** *(Fantasy)* | Turns modern ruined dungeons into pristine medieval keeps filled with **Sun-Ore** veins and ancient blacksmith loot. |
 | **Flicker-Goggles** | Helmet / Visor | Act II *(Overworld)* | **Present Toggle** *(Reality-Fiction)* | Reveals hidden "glitched" subway doors, neon supply crates, and invisible World Boss weak points inside fantasy caverns. |
 | **Temporal Wrench-Blade** | Main-Hand Weapon | Act II *(Overworld)* | **Micro-Rewind** *(Strike Effect)* | Hitting broken bridges, collapsed tunnels, or shattered shields temporarily rewinds them to their **intact** state for 8 seconds. |
-| **Flux-Cloak (AQ3D Transmog)** | Chest / Cosmetic | Act II–III *(Craftable)* | **Phase-Step** *(Defensive)* | Grants a brief dash that shifts the player half a second into the Future—passing cleanly through traps, lasers, and boss AoE rings. |
+| **Flux-Sash (AQ3D Transmog)** | Back / Light Sash | Act II–III *(Craftable)* | **Phase-Step** *(Defensive)* | Breathable woven shoulder-sash granting a brief dash that shifts the player half a second into the Future—passing cleanly through traps, lasers, and boss AoE rings. |
 | **Lunar Chrono-Core** | Off-Hand / Rig Core | Act III *(Moon)* | **Future Toggle** *(Sci-Fi)* | Shifts any Overworld or Underworld dungeon into its **Future Server State**—replacing stone walls with neon circuit blocks and dropping **Quantum-tier** upgrade mats. |
 | **The Architect's Key** | Quest / Key Item | Loop 3+ *(Multi-Loop)* | **Omni-Shift** *(True Ending)* | Aligns all three eras simultaneously at the **tri-circle doors** in Geode-Hearth, New Babel, and Crater-01. |
 
@@ -31,7 +31,7 @@ Food isn't just for healing—in *Seed-Walker*, every meal sold by the **Merchan
 | Meal Name | Key Ingredients | Stat Buff & Duration | Flavor / Lore Note |
 | :--- | :--- | :--- | :--- |
 | **Glow-Cap Stew** | 2x Glow Mushroom, 1x Cave Water | `+15% Mining Speed` & `+Stamina Regen` (10 min) | Warm, earthy, and faintly bioluminescent. Your starter dungeon fuel. |
-| **Ember-Beet Skewers** | 2x Ember-Beet, 1x Raw Cave-Meat | `+10% Melee Damage` & *Cold Resistance* (10 min) | Spicy enough to melt frost off your visor in deep crystalline caverns. |
+| **Ember-Beet Skewers** | 2x Ember-Beet, 1x Raw Cave-Meat | `+10% Melee Damage` & *Damp-Chill Resistance* (10 min) | Spicy enough to cut heavy subterranean steam and keep your visor clear in wet caverns. |
 | **Geode-Honey Bun** | 1x Crystal Honey, 2x Cave Wheat | `+20% Vehicle Armor` *(Drill-Tank)* (8 min) | Dense, crunchy, and surprisingly good for reinforcing your focus underground. |
 
 ### Act II: The Overworld (*Safira Chen's Food Truck*)
@@ -83,6 +83,6 @@ Every dungeon instance generates **fresh on the spot** when the player descends 
 ---
 
 ## OPEN IDEAS TO POLISH NEXT
-* [ ] **Cooking Minigame?** Decide if players cook instantly at campfires/stoves or do a quick rhythmic *timing bar* for "Perfect/Gold-Star" buff bonuses.
+* [x] **Cooking Process Locked:** Fast default ***"Let It Cool"*** vs. optional rhythmic ***"Lock In"*** timing beat in town kitchens (*Wilds = Basic cap*). See `seed_walker_healing_cooking_and_rng_scaling.md`.
 * [ ] **P.I.P. Snacks:** Can you feed P.I.P. batteries or spicy snacks to unlock temporary drone combat buffs?
 * [ ] **Dungeon Depth & Affix Weights:** Tune floors per dungeon (e.g., 3–4 short escalating floors vs. single deep dive), cursed drop chance, and identification fee/cooldown.

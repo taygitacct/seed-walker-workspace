@@ -35,6 +35,7 @@ Every side character you met underground has a direct descendant, clone, or digi
 | **The Engineer** *(The Under-Bridge)* | **Kaelen Coal-Hand** *(Cinder-Shelf)* | **Kade "Torque" Vance:** Bridget's estranged cousin. Wears a welding visor and **taps a brass wrench twice** before speaking. | Runs an underground hover-boat chop shop. Unlocks **Hydro-Sub Turbo Thrusters** and your second **Subspace Strap (+2 Slots)**. |
 | **The Ferryman** *(The Drowned Turnpike)* | **Toby Reed** *(Glass-Weir)* | **Captain Tobias:** A weathered coast-guard/smuggler patrolling the flooded highway in a patched yellow tugboat, humming the **4-note melody**. | Guides you through flooded instances and points out **Leviathan-09** patrol routes. Upgrades your **Hydro-Seal** to deep-sea grade. |
 | **The Collector** *(Downtown / Sky-Gala)* | **Lady Vespera** *(Geode-Hearth)* | **Vespera Lux:** A flashy tech-CEO & black-market fashion auctioneer operating out of a velvet-draped penthouse above New Babel. | Grades your active *AQ3D*-style transmog, sells **Neon/Cyber Cosmetics**, and unlocks the **Era-Shift Wardrobe** preview. |
+| **The Dispatcher** *(Sky-Tram Hub)* | **Maren Silt-Weaver** *(Silt-Cross)* | **Dispatcher Maren:** Calm New Babel Sky-Tram & monorail junction chief who still rings a chipped brass crossing-bell before departures. | Links side-district trams & fast-travel lanes; recognizes `TRANSIT AXIS 00` survey stamps directly beneath her terminal. |
 
 ---
 

@@ -100,9 +100,9 @@ Each body part targets **one clear gameplay lever** so players tailor *how the c
 | 1 | **Brain** | *Amber Cortex Rune* | **Chrono-Pause, Mastery XP & Recall** | Extends *Chrono-Pause* decision beat, boosts Mastery XP gain slightly, adds +1 queued skill slot | `2 → 5` |
 | 2 | **Eyes** | *Quartz Iris Lens* | **Sight, Weak Points & Secret Walls** | Expands cave light radius, highlights cracked secret walls & *Action Aim* weak points; synergizes with *Flicker-Goggles* | `1 → 4` |
 | 3 | **Ears** | *Hollow-Reed Drum* | **Audio Telegraphs & Threat Sense** | Amplifies subterranean *Rail-Burrower* rumbles, chest glints, & early *Architect* glass-chime warnings | `1 → 3` |
-| 4 | **Mouth** | *Spore-Mint Palate* | **Buffs, Potions & Banter** | Extends cooked meal duration, speeds *Field Flask* sip animation, unlocks extra NPC *Soul-Thread* dialogue quirks | `1 → 3` |
+| 4 | **Mouth** | *Spore-Mint Palate* | **Buffs, Hearth-Spool & Banter** | Extends cooked meal duration, speeds *Hearth-Spool* **Draw** animation, unlocks extra NPC *Soul-Thread* dialogue quirks | `1 → 3` |
 | 5 | **Lungs** | *Weir-Gill Bellows* | **Stamina Regen & Weather/Air** | Improves Stamina regen, resists *Displaced Weather* humidity/spore clouds, lengthens underwater/thin-air breath | `1 → 4` |
-| 6 | **Heart** | *Sun-Crystal Valve* | **Max HP, Flask Synergy & Recovery** | Increases base HP pool, boosts *Field Flask* burst heal potency, unlocks 1×/dungeon low-HP pulse (*Unbound*+) | `2 → 5` |
+| 6 | **Heart** | *Sun-Crystal Valve* | **Max HP, Hearth-Spool Synergy & Recovery** | Increases base HP pool, boosts *Hearth-Spool* **Draw** burst heal potency, unlocks 1×/dungeon low-HP pulse (*Unbound*+) | `2 → 5` |
 | 7 | **Muscles** | *Basalt Tendon Weave* | **Poise, Stagger & Carry Power** | Adds melee stagger resistance, reduces knockback in *Gale Squalls*, slightly raises mining cleave weight | `1 → 4` |
 | 8 | **Arms** | *Iron-Coil Brace* | **Swing/Cast Tempo & Guard** | Trims heavy weapon wind-up, strengthens off-hand block stability, steadies *Dual/Shield* poise | `1 → 4` |
 | 9 | **Legs** | *Spring-Vine Struts* | **Jump, Sprint & Verticality** | Raises sprint pace, jump clearance over chasms, & softens fall damage on terraced Act I canyon drops | `1 → 4` |

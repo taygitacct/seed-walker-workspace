@@ -84,7 +84,7 @@ export function rollFrontierSeed(seedNumber: number): FrontierSeedLayout {
     },
   ];
 
-  // Gate anchors rotate together cleanly so the 2.4km basin reshuffles per Seed
+  // Gate anchors rotate together cleanly so the 24km basin reshuffles per Seed
   const gatePositions = new Map<GateAnchorSpec['id'], { x: number; y: number; angle: number }>();
   for (const gate of GATE_ANCHORS) {
     const angle = (gate.baseAngleDeg + rotationDeg + (rng() - 0.5) * 14) % 360;

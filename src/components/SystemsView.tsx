@@ -16,6 +16,7 @@ import { SoundscapeSection } from './SoundscapeSection';
 import { CombatSystemSection } from './CombatSystemSection';
 import { CookingHealingSection } from './CookingHealingSection';
 import { GearImplantsSection } from './GearImplantsSection';
+import { HousingPetsSection } from './HousingPetsSection';
 
 interface SystemsViewProps {
   onOpenDocument: (docId: string) => void;
@@ -417,6 +418,8 @@ export function SystemsView({ onOpenDocument }: SystemsViewProps) {
       <SoundscapeSection onOpenDocument={onOpenDocument} />
 
       <CookingHealingSection onOpenDocument={onOpenDocument} />
+
+      <HousingPetsSection onOpenDocument={onOpenDocument} />
 
       <section className="space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">

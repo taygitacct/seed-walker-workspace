@@ -6,7 +6,7 @@
 
 ## PART 1: EXACT ACTIVE INVENTORY & DATA-CUBE RULES
 
-To make the 60-second **Seed Migration** climax on the Moon tense without frustrating players, carryover uses **3 strict tiers**:
+To make the 60-second **Seed Migration** climax on the Moon tense without frustrating players, carryover uses **3 strict tiers**. *(Thematic heart: you aren't just saving loot—each finished Seed archives lived warmth into the **Seed Engine** against **Calder Vail's** sterile museum, and every piece of **gear** you pack is physical proof that the townsfolk mattered.)*
 
 ### 1. Automatic Carryover (No Backpack Slot Cost)
 *   **Equipped Gear (16 Slots + 11 Body Implants):** **6 Armor** (*Hat/Helmet, Chest, Gloves, Pants, Boots, Back*) + **2 Weapons** (*Main-Hand, Off-Hand/Tool*) + **8 Jewelry/Accessories** (*Left Rings 1–2, Right Rings 1–2, Amulet, Trinkets 1–2, Charm*) + **11 installed Body Implants** *(also locks in your active **AQ3D-style Cosmetic Transmog** layer so you never lose your look; spare rings, trinkets, loose gems, and uninstalled implants still take Active Backpack slots).* See `seed_walker_gap_audit_gear_slots_and_implants.md`.
@@ -36,10 +36,10 @@ Because 12–24 slots is tight for a multi-hour crafting game, players can craft
 These lines trigger dynamically based on the player's **Loop Count** and **what they carried through the Migration Gate**.
 
 ### P.I.P. (Your AI Drone)
-*   **Loop 1 (First Drop):** *"Seed integrity at 98%. Good news: you just mined your first upgrade. Bad news: there's a ceiling above us."*
-*   **Loop 2 (Standard):** *"Seed integrity at 99%... wait. Why are my sensors pinging déjà vu? Oh, great. New Seed, same dirt. At least you remembered to pack the good boots this time."*
-*   **Loop 2 (Carrying Act III Moon Gear):** *"Hold on. Why does my scanner say you're holding a Lunar Plasma Pickaxe inside a Level 1 mud cave? Are we cheating? I feel like we're cheating."*
-*   **Loop 3+ (The Architect's Clues):** *"Three cycles. Same Sun-Ore, slightly sharper edges. Whoever is rewriting these Seeds isn't just resetting us—they're testing us."*
+*   **Loop 1 (First Drop):** *"Oh gosh—seed integrity at 98%, basically an A-plus! Good news: you just mined your first upgrade. Aw geez, bad news: there's a ceiling above us."*
+*   **Loop 2 (Standard):** *"Seed integrity at 99%... wait a minute! Why are my sensors tingling like déjà vu? Oh biscuits—new Seed, same dirt! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time."*
+*   **Loop 2 (Carrying Act III Moon Gear):** *"Well gosh—why does my scanner say you're holding a Lunar Plasma Pickaxe inside a Level 1 mud cave? Are we cheating? I feel like we're cheating... sorry, Mr. Cave!"*
+*   **Loop 3+ (The Architect's Clues):** *"Three cycles, pal. Same Sun-Ore, slightly sharper edges. Whoever's rewriting these Seeds isn't just resetting us—they're testing us. Good thing we stick together, huh?"*
 
 ### The Craftsman (`Bram` → `Bridget "Sparks"` → `UNIT-88`)
 *   **Bram the Geode-Smith (Act I):**

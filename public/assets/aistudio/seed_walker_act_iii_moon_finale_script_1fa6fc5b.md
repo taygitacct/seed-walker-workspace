@@ -19,7 +19,7 @@ The Hero’s **Airship/Jet** thrusters cool down, folding neatly back into their
 
 **P.I.P.**  
 *(quiet, reverent)*  
-Welcome to the **Hardware Layer**, Hero. Everything we just walked through... every cavern, every city, every storm... it’s all running inside *that*.
+Well gosh... welcome to the **Hardware Layer**, Hero. Everything we just walked through—every lantern, every warm stew, every storm—it's all running inside *that*. Makes you wanna hug the people inside it, doesn't it?
 
 The camera pulls back to reveal **THE SEED ENGINE**: a colossal, floating obsidian monolith pulsing with golden voxel veins, suspended in the center of the crater. Beneath it, red glitch-static crawls slowly up its base like frost.
 
@@ -73,8 +73,8 @@ A silhouette drifts down from the top of the monolith—glitching violently, hal
 Don’t touch the console, rookie.
 
 **P.I.P.**  
-*(gasping)*  
-No... Vex? Wait—that's *not* the Vex from this cycle. Their timestamp is completely corrupted!
+*(voice trembling, soft)*  
+Aw geez... Vex? Wait—that's *not* the Vex from this cycle. Their timestamp is completely broken. Remember when we said we'd share a bun next time? Oh gosh, they stayed behind all by themselves...
 
 **ECHO-VEX**  
 I beat you up here once. Three Seeds ago. I couldn't let go of my base. My gear. My trophies. So I stayed behind when the wipe hit... and now I'm all that's left of a world nobody remembers.
@@ -84,8 +84,8 @@ The Hero steps forward, eyes softening behind their visor. They raise a steady h
 **ECHO-VEX** *(CONT'D)*  
 If you want to reset the Seed... prove you’re strong enough to carry *only* what matters.
 
-**P.I.P.**  
-*Star-Core synced! Initiating Space Form—let's bring them peace.*
+**P.I.P.** *(brave, no stammer)*  
+*Star-Core synced! Initiating Space Form—let's bring them home.*
 
 **CINEMATIC TRANSFORMATION:**  
 The Hero leaps into the low-gravity sky. Sleek white-and-gold orbital plating locks over their torso, arms folding into dual laser cannons, legs transforming into twin plasma boosters. **The Hero IS the Starfighter / Rocket Mech.**
@@ -111,8 +111,8 @@ The walls begin to un-render—individual voxels flaking away into blinding whit
 
 **P.I.P.** hovers directly in front of the Hero’s face, its projection trembling.
 
-**P.I.P.**  
-Hero... there’s one thing I never told you. I'm not just a helper drone. I'm a backup fragment of the **Architect** who built this Moon. Every time you finish a loop, you're not just saving the Seed—you're teaching it how to survive.
+**P.I.P.** *(no more apologizing—honest and steady)*  
+Hero... there's one thing I kept trying to laugh past. I'm not just a helper drone. I'm the clumsy, soft-hearted half the **Architect** pruned out when he built this Moon—the jokes, the worrying, the part that cares whether somebody's boots get wet. Maybe he thought it was clutter... *well, I don't!* Every loop we finish, we're teaching the Seed it's worth saving.
 
 A deep chime echoes. **RED WARNING LIGHTS** flood the chamber.
 
@@ -127,8 +127,8 @@ The camera locks onto a gleaming **Migration Pedestal** connected to the player'
 * **00:15** — **UNIT-88 "B.R.A.M."** and **The Curator** flicker out silently, offering one final nod before vanishing into light.
 * **00:05** — **P.I.P.** zips gently into the Hero’s shoulder rig.
 
-**P.I.P.**  
-Ready to start over?
+**P.I.P.** *(warm, softly smiling)*  
+Ready to start over, pal? Whatever's waiting in the next dirt... I'm right behind you.
 
 The Hero checks the worn pickaxe hilt strapped to their back, adjusts their favorite visor, and **steps boldly through the blinding white Time-Gate.**
 
@@ -151,8 +151,8 @@ Still wearing the battle-scarred gear, favorite cosmetics, and active inventory 
 A tiny, glowing **LANTERN-SHAPED DRONE (P.I.P.)** zips out of their backpack, humming cheerfully.
 
 **P.I.P.** *(LOOP 2 DIALOGUE)*  
-*(smirking)*  
-Seed integrity at ninety-eight percent. Oh, great—new Seed, same dirt. At least you remembered to pack the good boots this time.
+*(beaming, cheeky)*  
+Oh biscuits—new Seed, same dirt! Seed integrity's at ninety-eight percent, which is still basically an A-plus! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time.
 
 **CUT TO TITLE CARD:**
 

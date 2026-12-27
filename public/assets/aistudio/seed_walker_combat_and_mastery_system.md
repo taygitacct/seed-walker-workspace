@@ -41,7 +41,7 @@ Switchable anytime from settings or a quick toggle—both share identical loot, 
 
 ## 3. GEAR-AS-CLASS & UNLIMITED WEAPON MASTERY
 
-Instead of locking players into permanent rigid classes, **your 6 equipped carryover slots define your build**—and every weapon family levels up **permanently with no hard level cap** across endless Seed Loops.
+Instead of locking players into permanent rigid classes, **your 16 equipped carryover slots (plus 11 body implants) define your build**—and every weapon family levels up **permanently with no hard level cap** across endless Seed Loops.
 
 ### Weapon Families (All Persist Across Seed Migration)
 | Family | Role & Rhythm | Signature Mastery Unlock Flavors | Vehicle Hotbar Echo |
@@ -81,14 +81,17 @@ Raw Power Bonus (%) = 65 * ln(1 + level / 8)
 * **Level 100:** `+169%` — strong, *not* godlike
 * **Level 300:** `+238%` — enduring climb without breaking the math (`+3000%` linear Superman bloat is impossible!)
 
-### Pillar 2 — Loop-Matched World & Threat Scaling
-Enemies scale alongside the current **Seed Loop**, **Dungeon Depth**, and **Gate Difficulty** using a matching smooth curve so early-act zones never turn into empty paper targets:
+### Pillar 2 — Loop-Matched *Wax & Wane* Scaling (All Enemies)
+Rather than flat rubber-banding, **all enemies** ride a **rhythmic *Wax & Wane* plateau wave** synced to your current **Seed Loop**, **Zone/Dungeon Tier**, and **Gear Progress**:
 
 ```
-Enemy Threat Multiplier = 1 + 0.52 * ln(1 + (loop - 1) * 0.9) + depthOffset + difficultyOffset
+LoopBase              = 1 + 0.52 * ln(1 + (loop - 1) * 0.9)
+WaveOffset            = +0.26 * cos(PI * (player_tier_progress - target_zone_tier))
+NormalMobThreat       = clamp(LoopBase + WaveOffset - 0.12, 0.55, 99.0)
 ```
 
-* **Resulting Player-vs-Enemy Ratio** naturally hovers between **~0.85× (Tense)** and **~1.40× (Crisp Veteran)** across loops—players feel *dramatically smoother and smarter* thanks to tool mastery, cancel windows, and *Sovereign* combos, **without ever trivially one-shotting the game.**
+* **Climb Phases (*"Need More Gear"*):** Pushing into a new ring, gate, Era-Shift, or Loop lifts enemies slightly ahead (`0.78×–0.92×` Hero ÷ Threat)—spurring mining, forging, cooking, and upgrades.
+* **Plateau Payoffs (*"Overpower Normal Mobs!"*):** Right after completing a new gear tier or mastery spike, **normal enemies fall cleanly below you (`1.45×–2.20×`)**, letting you genuinely sweep patrols and celebrate your work—while **Elites, Bosses, and *Calder Vail*** (scaled personally via his **Golden Spectacles** telemetry) stay sharp and tactical! See `seed_walker_architect_villain_and_unbound_tier.md`.
 
 ### Pillar 3 — Behavioral Escalation Over Pure HP Sponges
 Higher Loops add **new mechanics**, not just thicker health bars:

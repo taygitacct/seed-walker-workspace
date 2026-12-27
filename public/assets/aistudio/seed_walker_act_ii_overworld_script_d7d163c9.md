@@ -18,8 +18,8 @@ With a hiss of steam, the Drill-Tank plates fold back into the Hero’s backpack
 **P.I.P.** pops out of their chest plate. The cute fantasy "fairy-lantern" disguise flickers, glitches, and snaps away—revealing a sleek, floating **holographic HUD drone** with a digital visor.
 
 **P.I.P.**
-*(relieved, stretching)*
-Ugh, finally. Do you have any idea how itchy that fairy disguise was? Welcome to the **Culture Layer**, Hero. Centuries of human history and fiction, all mashed into one server. Try not to stare at the dragon on the billboard.
+*(relieved, stretching happily)*
+Well gosh—a real sky! I'm so proud of us! Do you have any idea how itchy that fairy disguise was? Welcome to the **Culture Layer**, Hero. Centuries of human history and fiction, all mashed into one server. Aw geez, try not to stare at the dragon on the billboard—he's working very hard!
 
 The camera sweeps up past the Hero’s wide-eyed face: neon skyscrapers sit shoulder-to-shoulder with medieval stone keeps, monorails weave through floating crystal arches, and a massive **World Boss health bar** pulses faintly over the distant ocean horizon.
 
@@ -53,8 +53,8 @@ The Hero grabs a steaming bowl, slurps a noodle, and flashes a grateful thumbs-u
 **SAFIRA** *(CONT'D)*
 Wait a minute... do I know you? You eat exactly like someone who owes me a tab.
 
-**P.I.P.** *(quietly, to the Hero)*
-Don't answer that. Just keep chewing.
+**P.I.P.** *(quietly, bobbing nervously behind the Hero's ear)*
+Oh biscuits—don't answer that, pal. Just keep chewing and smile politely!
 
 ---
 
@@ -94,8 +94,8 @@ Before Vex can leap back onto the skiff, the ocean erupts. A colossal, mechanica
 *(yelling as their skiff spirals away)*
 Okay—*again*, totally unfair! Take the shot, rookie! I’ll race you at the top!
 
-**P.I.P.**
-*Hydro-Core online! Time to get wet!*
+**P.I.P.** *(calling after Vex cheerily)*
+Bye, Capt. Vex! Safe landing! *(to the Hero, beaming)* *Hydro-Core online! Hope you remembered your water-wings—let's make a splash! ...Get it?*
 
 **CINEMATIC TRANSFORMATION:**
 The Hero dives straight off the pier. Mid-air, their articulated voxel armor snaps shut, legs streamlining into twin hydro-jets, arms locking into sleek torpedo pods. **The Hero IS the Hydro-Sub / Speedboat.**
@@ -117,8 +117,8 @@ You actually did it. Give me ten seconds.
 
 Sparks fly as Bridget fuses the Strato-Core directly into the Hero’s shoulder rig.
 
-**P.I.P.**
-*Warning: Atmosphere breach detected. Activating Airship / Jet Mode—you're cleared for takeoff.*
+**P.I.P.** *(warm, steady—zero stammer)*
+*Atmosphere breach detected! Activating Airship / Jet Mode—you're cleared for takeoff, pal. I knew we'd get this high!*
 
 **CINEMATIC TRANSFORMATION:**
 Sleek swept-back wings unfold from the Hero’s back; roaring thrusters ignite beneath their boots; their visor seals shut with a glowing HUD reflection of the **full Moon** hanging low over New Babel.
@@ -131,8 +131,8 @@ With a sonic boom, the Hero blasts straight up—weaving past neon billboards, w
 
 ---
 
-## NEXT STEPS (ACT III PREVIEW)
-- [ ] **Scene 1:** Landing on the Moon, meeting **UNIT-88 "B.R.A.M."**, **The Curator**, and **Archivist Zero**.
-- [ ] **Scene 2:** Space Form (**Starfighter / Rocket Mech**) upgrade and zero-G lunar dungeons.
-- [ ] **Scene 3:** Confronting **Echo-Vex** (the version of Vex who refused to reset).
-- [ ] **Scene 4:** The **60-Second Active Inventory Packing Sequence** and seamless **Seed Migration** back into a brand-new Underworld Seed.
+## ACT III STATUS (COMPLETED)
+- [x] **Scene 1:** Landing on the Moon, meeting **UNIT-88 "B.R.A.M."**, **The Curator**, and **Archivist Zero**.
+- [x] **Scene 2:** Space Form (**Starfighter / Rocket Mech**) upgrade and zero-G lunar dungeons.
+- [x] **Scene 3:** Confronting **Echo-Vex** (the version of Vex who refused to reset).
+- [x] **Scene 4:** The **60-Second Active Inventory Packing Sequence** and seamless **Seed Migration** back into a brand-new Underworld Seed.

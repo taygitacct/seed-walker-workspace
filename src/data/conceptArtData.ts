@@ -638,7 +638,7 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     imagePath: '/src/assets/images/concept_act1_camp_voxel_1798387533244.jpg',
     alt: '3D MagicaVoxel view of a cozy friendly camp on a dark basalt ridge overlooking a vast canyon with distant city bridge and waterfalls, featuring patched canvas tents, campfire stew cauldron, cyan spore planter crates, supply cart, Way-Lantern post, tiny villagers, and a resting purple Geode-Beetle',
     summary:
-      'Template for the 7 friendly frontier camps scattered across the 2.4 km basin: warm lanterns, campfire cooking (Let It Cool cap), herb planter beds, supply carts, and docile Geode-Beetles framed against distant waterfalls and city bridges.',
+      'Template for the 7 friendly frontier camps scattered across the 24 km basin: warm lanterns, campfire cooking (Let It Cool cap), herb planter beds, supply carts, and docile Geode-Beetles framed against distant waterfalls and city bridges.',
     wardrobeNote:
       'Camp keepers wear light rolled-sleeve vests, utility belts, wide sun hats, and boots.',
     reviewPrompt:

@@ -1,6 +1,6 @@
 # PROJECT: SEED-WALKER — SUPPLEMENTAL GUIDE IX
 **Document Type:** Act I Instanced Hubs Expansion (The Underworld)  
-**Focus:** Always-instanced Bar, Inn, Store, Appraisal Hall, and Vehicle Bay interiors designed to repeat across Act I settlements (*Geode-Hearth*, *Spore-Mire*, *Cinder-Shelf*, *Glass-Weir*) with tight flavor control.
+**Focus:** Always-instanced Bar, Inn, Store, Appraisal Hall, and Vehicle Bay interiors designed to repeat across Act I settlements (*Geode-Hearth*, *Spore-Mire*, *Cinder-Shelf*, *Glass-Weir*, *Silt-Cross*) with tight flavor control.
 
 ---
 
@@ -69,10 +69,10 @@ Every **Bar, Inn, Store, Appraisal Hall, and Vehicle Bay** in *Seed-Walker* load
 
 ## 3. ACT I INSTANCE MATRIX
 
-| Instance Archetype | Geode-Hearth | Spore-Mire | Cinder-Shelf | Glass-Weir |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bar / Tavern** | *The Amber Flagon* | *The Spore-Cap Tap* | *The Ember Mug* | *The Tide-Bell Tavern* |
-| **Inn / Rest** | *Hollow Geode Inn* | *Moss-Cap Lofts* | *Warm-Vent Bunks* | *Lantern Dock Inn* |
-| **Store / Armory** | *Pick & Cloak Outfitters* | *Myra's Dye Conservatory* | *Basalt Iron Exchange* | *Reed's Tackle & Gear* |
-| **Appraisal & Gate** | *Orin's Slate Parlor* | *Blinking Root Cellar* | *Deep-Shaft Office* | *Sunken Bell Archive* |
-| **Vehicle Bay** | *The Trestle Pit* | *(Raft Mooring Dock)* | *Quarry Rig Bay (`SUB-LEVEL B`)* | *Glass-Weir Slipway* |
+| Instance Archetype | Geode-Hearth | Spore-Mire | Cinder-Shelf | Glass-Weir | Silt-Cross |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Bar / Tavern** | *The Amber Flagon* | *The Spore-Cap Tap* | *The Ember Mug* | *The Tide-Bell Tavern* | *The Axle & Lantern* |
+| **Inn / Rest** | *Hollow Geode Inn* | *Moss-Cap Lofts* | *Warm-Vent Bunks* | *Lantern Dock Inn* | *Bridge-Span Bunks* |
+| **Store / Armory** | *Pick & Cloak Outfitters* | *Myra's Dye Conservatory* | *Basalt Iron Exchange* | *Reed's Tackle & Gear* | *Loom & Tack Outfitters* |
+| **Appraisal & Gate** | *Orin's Slate Parlor* | *Blinking Root Cellar* | *Deep-Shaft Office* | *Sunken Bell Archive* | *Transit Ledger Office* |
+| **Vehicle Bay** | *The Trestle Pit* | *(Raft Mooring Dock)* | *Quarry Rig Bay (`SUB-LEVEL B`)* | *Glass-Weir Slipway* | *Caravan Hitch Bay* |

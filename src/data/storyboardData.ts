@@ -93,9 +93,9 @@ export const STORYBOARD_FRAMES: StoryboardFrame[] = [
     alt: 'Cozy underground market lane with Bram the blacksmith hammering on the left and Saffron ladling glowing stew on the right',
     visualStyle: '2D Pixel Illustration',
     summary:
-      'Introduces the two Act I progression pillars side by side on the main cobblestone lane: Bram’s Gear & Upgrade Tree on the left and Saffron’s Glow-Cap Stew & cosmetic cloaks on the right.',
+      'Introduces the two Act I progression pillars side by side on the main cobblestone lane: Bram’s Gear & Upgrade Tree on the left and Saffron’s Glow-Cap Stew & cosmetic shoulder-scarves on the right.',
     scriptExcerpt:
-      'BRAM: "You call that a pickaxe? Looks like a spoon someone dropped in a lava chute." · SAFFRON: "First bowl of Glow-Cap Stew is on the house. Try the emerald cloak too."',
+      'BRAM: "You call that a pickaxe? Looks like a spoon someone dropped in a lava chute." · SAFFRON: "First bowl of Glow-Cap Stew is on the house. Try the emerald shoulder-scarf too."',
     gameplayNote:
       'Keeping the forge and food cart within one camera frame eliminates hunting for starter NPCs during the onboarding loop.',
     reviewNote:

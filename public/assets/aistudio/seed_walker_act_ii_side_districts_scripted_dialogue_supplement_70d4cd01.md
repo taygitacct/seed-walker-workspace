@@ -1,6 +1,6 @@
 # PROJECT: SEED-WALKER — SUPPLEMENTAL GUIDE VI
 **Document Type:** Scripted Dialogue Scenes (Act II Side-Districts Expansion)  
-**Pairs With:** `seed_walker_supplement_act2_expansion.md` & `seed_walker_act2_script.md`
+**Pairs With:** `seed_walker_act_ii_side_districts_lineage_supplement.md` & `seed_walker_act_ii_overworld_script.md`
 
 ---
 

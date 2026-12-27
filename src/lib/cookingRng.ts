@@ -37,7 +37,7 @@ const STANDARD_MEAL_AFFIXES = [
   '+8% Stamina Recovery',
   '+12% Monsoon Move Speed',
   '+6% Chrono-Charge Gain',
-  '+10% Field Flask Potency',
+  '+10% Hearth-Spool Potency',
   '+8% Loot Luck',
 ];
 

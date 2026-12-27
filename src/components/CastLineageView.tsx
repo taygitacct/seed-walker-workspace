@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { SOUL_THREAD_CAST, type SoulThreadMember } from '../data/canonData';
+import { LivingDialogueSection } from './LivingDialogueSection';
 
 interface CastLineageViewProps {
   onOpenDocument: (docId: string) => void;
@@ -213,6 +214,8 @@ export function CastLineageView({ onOpenDocument }: CastLineageViewProps) {
           </div>
         </section>
       )}
+
+      <LivingDialogueSection onOpenDocument={onOpenDocument} />
     </div>
   );
 }

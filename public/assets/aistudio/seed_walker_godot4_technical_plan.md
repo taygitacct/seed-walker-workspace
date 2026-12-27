@@ -1,100 +1,164 @@
-# PROJECT: SEED-WALKER — GODOT 4 TECHNICAL ARCHITECTURE PLAN
+# PROJECT: SEED-WALKER — GODOT 4 PRODUCTION BLUEPRINT v2
 
-**Document Type:** Engine Decision, Technical Architecture & Production Research  
-**Locked Engine:** **Godot 4** (Desktop / PC-First — GDScript primary, optional C# for heavy utilities)  
-**Locked Visual Direction:** **Hybrid 2.5D** — 3D Voxel Environments & Instanced Hubs + Multi-View Billboarded "3D" Sprites  
-**Status:** Active Blueprint (Pre-Production)
-
----
-
-## 1. ENGINE DECISION & HONEST ASSESSMENT
-
-*Seed-Walker* combines three-layered vertical voxel exploration, always-instanced town interiors (*The Amber / Neon / Zero-G Flagon*), Diablo 1–style procedural dungeon dives, branching Loop 2+ dialogue, and a **Hybrid 2.5D** presentation blending **3D voxel worlds** with **multi-view lit sprites**.
-
-### Why Godot 4 Fits Well
-* **Scene-First Instancing:** Godot's PackedScene architecture maps 1:1 to *Seed-Walker*'s always-instanced hubs (Bar, Inn, Store, Appraisal Hall, Vehicle Bay) and disposable procedural dungeon floors.
-* **Native HD-2D Tooling:** Built-in `Sprite3D` / `AnimatedSprite3D`, `Camera3D`, real-time `OmniLight3D` / `SpotLight3D`, `WorldEnvironment` (fog, glow, color grading per Era), and `AnimationPlayer` suit the 3D-voxel + sprite hybrid naturally.
-* **Lean & Open-Source:** Zero royalties, zero license thresholds, fast iteration, clean git-friendly text scene files (`.tscn` / `.tres`), and strong community RPG plugins.
-
-### Honest Trade-Offs & Risks to Manage Early
-* **Web/Browser Export Friction:** Multi-threaded C++ voxel addons (like Zylann's `godot_voxel`) require custom `wasm32` export templates and strict `SharedArrayBuffer` hosting headers (`COOP` / `COEP`). **Plan as PC / Steam-first**, keeping browser builds out of the critical path (or scoped down to non-threaded subsets).
-* **Sprite Production Is the True Bottleneck:** Hand-authoring **8 angles × animations × AQ3D-style modular cosmetics** multiplies asset volume quickly. Mitigate by **baking 8-direction sheets + normal maps from Blockbench/MagicaVoxel models** or limiting visible modular layers to high-impact silhouette slots (helmet/visor, cloak, weapon, palette swaps).
-* **No Out-of-the-Box Normal-Mapped Y-Billboard:** Godot 4's default `Sprite3D` needs a short custom `Spatial Shader` override and a shadow-proxy mesh workaround to avoid self-shadowing artifacts. Solve this **once in Week 1** as a reusable base character scene.
+**Document Type:** Day-1 Buildable Engine Architecture, Streaming Spec, Modular Vehicle System & Data Contracts  
+**Locked Engine:** **Godot 4.3+ (.NET Build — Standard Official Release)** · **Desktop / Steam-Deck PC-First**  
+**Locked Language Split:** **GDScript + C# (.NET)**  
+**Locked Visual Direction:** **Hybrid 2.5D** — 3D Voxel Environments (`24 km × 24 km`, `-120 m → +220 m` Verticality) + High-Detail Normal-Mapped Sprites + Full-Transform 3D Voxel `.glb` Vehicles  
+**Status:** Locked Production Blueprint (Pre-Production Complete)
 
 ---
 
-## 2. HYBRID 2.5D RENDERING & SPRITE PIPELINE
+## 1. LOCKED TECHNICAL DECISIONS SUMMARY
+
+| Pillar | Locked Choice | Why It Wins |
+| :--- | :--- | :--- |
+| **Language Split** | **GDScript + C# (.NET)** | **GDScript** drives UI, `Dialogue Manager`, `Phantom Camera`, shaders, audio & rapid scene wiring; **C#** powers `24 km` sector/voxel orchestration, procedural dungeon BSP/graph generation, loot/affix rolling, *Wax & Wane* scaling, `SpectacleTelemetry`, and 8-tag dialogue scoring. |
+| **`24 km` Precision** | **Origin-Shifting (`1 km × 1 km` streaming sectors)** on official Godot 4 .NET | Eliminates both CPU *and* GPU 32-bit float jitter at `12–24 km` with zero custom engine recompilation—keeps `godot_voxel` and all GDExtensions 100% plug-and-play. |
+| **Sprite Detail** | **High-Detail (`96×96`–`128×128` cast/hero · `128×128`–`192×192`+ bosses)** | Guarantees **expressive faces, eyebrows, hands, and fingers** in tight town/instance POVs and close-up acting beats. |
+| **Facing Angles** | **Tiered: 4 mirrored (dungeon/instanced trash) · 8 full (everything else)** | Cuts dungeon fodder art cost in half while giving **Hero, NPCs, ALL wilds benigns & malevolents, elites, mini-bosses, dungeon bosses, and world bosses** full 8-angle presence. |
+| **Hero Vehicles** | **True 3D super-high-quality voxel `.glb` rigs** (*Full *Final Fantasy* transformation*) | Hero **becomes** the vehicle (no peeking pilot sprite); handles vertical drilling, diving, banking, 6-DOF zero-G combat, dynamic headlights & **modular Loop 1→6+ upgrades/customization** seamlessly. |
+
+---
+
+## 2. `24 KM × 24 KM` STREAMING, ORIGIN-SHIFTING & VERTICALITY
+
+### A. Sector Grid & Floating-Origin Manager (`OriginShiftManager.cs`)
+* **Sector Size:** `1000 m × 1000 m` (`24 × 24` active basin grid = `576` logical sectors, indexed as `(int sx, int sz)` — world coordinates stored internally as `Vector3I / double` pair in C# save state!).
+* **Shifting Rule:** Whenever the player crosses `±500 m` from Godot's scene origin `(0, 0, 0)`, shift all loaded dynamic world root nodes (`VoxelTerrainRoot`, `ActorRoot`, `VfxRoot`, `WayLanternRoot`) by the inverse integer delta so the active sector stays inside **`[-500 m, +500 m]`**.
+  * *Why integer sector offsets?* Clean bit-exact shifts prevent cumulative drift across multi-hour sessions and endless Loops.
+* **Streaming Ring Tiers:**
+  * **Active Ring (`3×3` sectors around player):** Full `VoxelLodTerrain` collision, AI, `ProtonScatter` dressing, animated foliage, `8-dir` normal-mapped `Sprite3D`, dynamic lights.
+  * **Mid-Vista Ring (`5×5` sectors):** Low-LOD voxel mesh shell, simplified landmark silhouettes (*Silt-Cross* arches, camp lantern glow beacons, gate halos), no trash AI.
+  * **Far Parallax Horizon Ring (`~45 km`):** Baked lightweight `.glb` distant aqueducts, chasm rims, waterfalls & scrolling *"The Quilt"* diffused cloud ceiling — anchored gently in camera space to preserve breathtaking scale at low GPU cost.
+
+### B. Verticality Architecture (`-120 m` to `+220 m`)
+* **Multi-Tier Navigation:** Standard `NavigationRegion3D` meshes cover main terraces; **Grapple-Line anchors**, wooden ladders, jump vents, and carved voxel stairs bridge vertical jumps cleanly.
+* **Safe Fall-Cushion Rule:** `P.I.P.` triggers an automatic micro-thrust **wind-cushion** past safe fall heights (`> 14 m`), converting lethal drop frustration into snappy dust-puff landings so players *always* feel eager to climb and drop into ravines.
+* **Multi-Level Procedural Dungeons:** Room-and-corridor stitcher includes **vertical connector prefabs** (*shaft ladders/lifts* in `G-A`, *flooded step-wells* in `G-B`, *stacked titanium catwalks* in `G-C`) so dungeons echo the overworld's vertical thrill.
+
+---
+
+## 3. HYBRID 2.5D HIGH-DETAIL SPRITE & SHADER PIPELINE
 
 ### Core `Sprite3D` / `AnimatedSprite3D` Rules
-* **Billboard Mode:** Use **Y-Billboard** so characters pivot horizontally toward the camera without tilting backward under an angled third-person/isometric view.
-* **Texture Filtering:** Set to `Nearest` for crisp pixel silhouettes and clear readability against lit 3D voxel stone.
-* **Alpha Cut:** Set to **`Scissor`** or **`Opaque Pre-Pass`** (never soft alpha blend for opaque bodies) so sprites write cleanly into the depth buffer and stop clipping weirdly behind tavern tables or doorway frames.
-* **Shadow Casting Fix (Avoid Self-Shadowing):** Disable `Cast Shadow` on the visible `Sprite3D` itself. Attach an invisible, simplified capsule or low-poly plane child node set to **`Shadows Only`** (`cast_shadow = SHADOW_CASTING_SETTING_SHADOWS_ONLY`) so characters cast crisp, stable ground shadows without distorted self-shadow smears.
-* **Normal-Mapped Y-Billboard Shader:** Apply a custom `Spatial Shader` override (`render_mode cull_disabled, depth_prepass_alpha;`) that computes the Y-billboard `MODELVIEW_MATRIX` and applies `NORMAL_MAP = texture(normal_map, UV).rgb;` so *Sun-Crystal* amber, *New Babel* neon-cyan, and *Moon* starlight light each side of the sprite dynamically.
-  * *Texture Import Note:* Godot 4 expects **OpenGL-style normal maps** (green channel pointing up). Use uncompressed or Lossless compression on normal maps so blocky compression artifacts do not break rim lighting.
+* **Billboard Mode:** **Y-Billboard** with custom **Spatial Shader** (`render_mode cull_disabled, depth_prepass_alpha;`) computing camera-facing XZ basis plus `NORMAL_MAP = texture(normal_map, UV).rgb;` (OpenGL green-up, **Lossless** import!).
+* **Texture Filter & Alpha:** `Nearest` filtering for crisp pixel reads; **`Scissor` / `Opaque Pre-Pass`** (never soft blend on opaque bodies) so sprites sort cleanly behind tavern tables, bridges, and railings.
+* **Shadow Fix:** Disable `cast_shadow` on the visible `Sprite3D`; attach a hidden simplified capsule/plane child set to **`SHADOW_CASTING_SETTING_SHADOWS_ONLY`** so silhouettes cast grounded shadows with zero self-shadow smear.
 
-### Multi-View Facing & Paper-Doll Cosmetics
-* **Angle Selection Script:** On each frame (or when camera/facing changes), compute the signed angle between the camera forward vector (projected onto XZ) and the character's look vector. Map the result into **8 directional sectors** (or 4 mirrored directions for low-priority critters).
-* **Modular Cosmetic Compositing (*AQ3D*-Style):** Layer aligned sprite sheets (`Base Body → Hair → Visor/Helmet → Cloak/Pauldrons → Weapon → Boots`) with a **per-angle Z-order lookup table** (e.g., cloak renders *behind* torso facing south and *in front* facing north). Composite layers onto a cached texture/atlas when equipment changes rather than spawning excessive overlapping quads per NPC.
-* **Vehicles (*Drill-Tank*, *Hydro-Sub / Airship*, *Starfighter / Mech*):** Build hero vehicles as **true 3D voxel `.glb` meshes** (from Blockbench) for smooth 360° steering, terrain carving alignment, and dramatic contrast against the sprite cast—or bake **16-angle** sprite turnarounds if pure sprite uniformity is preferred later.
-* **Act I "Unseen-Sun" Diffused Ceiling & Godrays:** Keep the actual Sun disc/sky fully occluded behind a multi-layered translucent/emissive cloud-mist ceiling plane (animated scrolling noise shader in pale amber/gold), drive soft warm key illumination from a high angled `DirectionalLight3D`, and layer **volumetric godrays** using `WorldEnvironment` Volumetric Fog + `FogVolume` shafts (paired with lightweight additive/Fresnel godray cone meshes for consistent crisp shafts and smooth frame rates on modest GPUs).
-
----
-
-## 3. VOXEL WORLD, INSTANCED HUBS & ASSET PIPELINE
-
-### Tooling Breakdown
-| Asset Type | Recommended Tooling | Export Format | Godot 4 Target Node / System |
+### Resolution, Facing & Naming Matrix
+| Asset Tier | Target Frame Size | Facing Angles | Modular Layering |
 | :--- | :--- | :--- | :--- |
-| **Procedural Terrain & Caves (3 vertical layers)** | Zylann's **Godot Voxel Tools (`godot_voxel`)** GDExtension + `FastNoiseLite` | Runtime generated (seed-driven) | `VoxelTerrain` / `VoxelLodTerrain` |
-| **Instanced Hub Interiors & Props** | **MagicaVoxel** → Blender (optional cleanup/atlasing) | `.glb` (glTF 2.0) | Authored `.tscn` scenes (`Node3D` + `StaticBody3D`) |
-| **Vehicles, Bosses & Rigged Props** | **Blockbench** (native bone rigs & animations) | `.glb` (glTF 2.0) | `Skeleton3D` + `AnimationPlayer` |
-| **Multi-View "3D" Character Sprites** | Blockbench / MagicaVoxel turnarounds → batch render *(or pixel art + Laigter normal maps)* | `.png` atlas + `_n.png` normal map | Custom `MultiViewSprite3D` prefab |
-| **Organic Environmental Dressing** | **ProtonScatter** (in-engine addon) | Native Godot resources | `ProtonScatter` nodes (mushrooms, rubble, geodes, scrap) |
+| **Hero & Core Soul-Threads** *(Bram, Saffron, Orin, Vex, Maren, etc.)* | **`128×128`** *(optional `256×256` close-up facial rig / dialogue bust)* | **8 full directions** | Full *AQ3D*-style cached atlas (`Base → Hair → Visor → Vest/Sash → Weapon → Boots`) with per-angle Z-order LUT |
+| **Secondary Town & Camp NPCs** | **`96×96`** | **8 full directions** | Base + Accent Tint / Prop overlay |
+| **Wilds Benign & Malevolent Creatures** | **`96×96` – `128×128`** | **8 full directions** | Palette swap shader for **Era-Shift / Weather** mutations |
+| **Elites & Named Mini-Bosses** | **`128×128` – `160×160`** | **8 full directions** | Affix aura / chalk-mark decals (`Survey-Tagged`, `Over-Indexed`) |
+| **Dungeon & World Bosses** | **`192×192`+ *(or hybrid 3D `.glb` + FX)*** | **8 full directions** *(multi-part `.glb` allowed for *Core-Wyrm* / *Old Lantern-Back*)* | Weak-point emissive mask + Loop 4+ wireframe overlay |
+| **Dungeon / Instanced Trash Mobs** | **`96×96`** | **4 mirrored directions** *(saves ~50% art time!)* | Palette swap + simple telegraph ring |
 
-* **Modular Environmental Accent Packs (Replay Variety):** Keep base city and bridge geometry reusable while tagging prop-socket layers with Seed-driven **Accent Packs** (e.g., *Cyan Mushroom Pack*, *Amethyst Geode Pack*, *Golden Mineral Spire + Seafoam Crystal Pack*, *Copper Steam-Grate Dock Pack*) so replays and side settlements read visually fresh without rebuilding layouts.
-* **Time-Period Hub Continuity vs. Random Side Settlements:** Reuse the **main town's core blockout scene** across Acts (`Geode-Hearth` → `New Babel` → `Crater-01`), swapping era materials, minor side-street offsets, and optional **flair shop facade slots** per time period so players recognize "home" transformed across time. Assemble **smaller side towns and villages** (`Spore-Mire`, `Cinder-Shelf`, `Glass-Weir`, and Act II/III equivalents) from a **seed-randomized modular tile/street stitcher** so their layouts feel fresh every time period and loop.
-* *Note on Sprytile:* Community development on Blender's Sprytile slowed down; prefer **MagicaVoxel / Blockbench** or Blender's native grid snapping for new pipelines.
-
----
-
-## 4. RECOMMENDED GODOT 4 ADDONS & ARCHITECTURE
-
-* **Dialogue Manager (by Nathan Hoad):** Lightweight, script-like `.dialogue` syntax that reads cleanly like *Seed-Walker*'s existing screenplays. Stateless runtime (keeps game flags as single source of truth), built-in localization support, and direct GDScript hooks for **Era / Loop 2+ déjà vu branching**, inventory checks, and quest mutations. *(Alternative: **Dialogic 2** if a visual node/timeline editor is preferred later.)*
-* **Phantom Camera (by Ramokz):** Cinemachine-style plugin for `Camera3D`. Effortlessly blends from 3rd-person exploration follow-cam → close-up NPC/Flagon dialogue framing → vehicle camera offsets → World Boss reveals using priority weights and smooth tweens.
-* **Custom Resource-Driven Inventory & Diablo 1 Loot System:** Avoid rigid off-the-shelf RPG inventory plugins. Model `ItemBase`, `AffixDef`, `ItemInstance`, `DataCube`, and `EraShiftConfig` as **Godot `Resource` classes (`.tres`)** backed by JSON import tables. This maps cleanly to *Seed-Walker*'s unique rules:
-  * 16 equipped carryover slots (6 armor + 2 weapons + 8 jewelry) + transmog override layer
-  * 12–24 slot Active Backpack + non-nesting Mk. I / II / III Data-Cubes
-  * `Prefix + Base + Suffix` loot rolls (`Normal`, `Magic`, `Cursed / Volatile`, `Unique`), `Unidentified` flags, durability, and Era-shifted affix pools
-* **Scene Architecture for Always-Instanced Hubs:**
-  * Load every Bar, Inn, Store, Appraisal Hall, and Vehicle Bay as a dedicated `.tscn` sub-scene behind doorway/lift/airlock transitions (`SceneTree.change_scene_to_packed()` or background-threaded `ResourceLoader.load_threaded_request()`).
-  * Keep a thin **Hub State Manager** singleton (`Autoload`) holding town flavor tags (`biome`, `era`, `loop_count`, `merchant_stock_seed`, `repaired_flags`) so the same archetype scene reskins props, lighting (`WorldEnvironment`), audio buses, and NPC stock cleanly per settlement and Act.
-* **Procedural Dungeon Generator (Replayable Within Same Seed):**
-  * Instanced **3D voxel room-and-corridor stitcher** (authored voxel room templates from MagicaVoxel + deterministic BSP/graph connectors, stairwells/shafts, secret walls, shrines, and loot chests). Regenerates on every entry independent of the Act III Seed Migration reset.
-* **Dual Save System:**
-  * **`seed_save.json` (Ephemeral):** Chunk diffs, built structures, placed chests. Wiped after the 60-second Act III escape (with a rare archived structure snapshot tagged for future `Time-Echo Ruin` dungeon spawning).
-  * **`meta_save.json` (Persistent):** Loop count, blueprints, transmog archive, 6 equipped slots, Vehicle Core, Active Backpack, and compressed Data-Cubes.
-* **Displaced Weather System (Loop 2+ Unlock):** Dormant on Loop 1; activates on `loop_count >= 2` via a lightweight global `WeatherManager` Autoload driving `GPUParticles3D` diagonal rain/mist, wet-floor shader roughness overrides, `WorldEnvironment` humidity fog, puddle ripple decals, and instanced hub vent-rain cues (plus storm-weighted dungeon loot affixes).
-* **Adaptive Soundscape (`SoundscapeManager` Autoload):** Uses **Godot 4.3+'s native `AudioStreamSynchronized` + `AudioStreamInteractive`** with a 4-stem bus layout (`Ambience Bed`, `Harmonic Core`, `Rotating Melody A/B/C`, `Intensity & Weather Drift`), doorway low-pass automation for instanced hubs, and tag-based `.ogg` + `SoundscapeProfile` (`.tres`) pools so new tracks and Accent-Pack instruments drop in cleanly across replays. See **`seed_walker_act_i_soundscape_and_audio_plan.md`**.
-* **Combat, Chrono-Pause & Unlimited Mastery (`ChronoPauseManager` + `TargetingController`):** Instant toggle between `SOFT_LOCK_AQ3D` (default) and `ACTION_AIM` (optional), `Engine.time_scale` tactical pause/slow with audio low-pass shimmer and Loop 4+ Architect `override_pause()` hook, plus unbounded logarithmic `MasteryProfile` saved permanently in `meta_save.json` so endless replays stay balanced. See **`seed_walker_combat_and_mastery_system.md`**.
-* **4-Resource Pools, Cooking & Living Town Scaling (`ResourcePool` + `CookingStation`):** Tracks separated `hp`, `mana`, `stamina`, and `chrono_charge` signals; enforces `WILDS_CAMP` basic cap vs. `TOWN_KITCHEN` full RNG tiers & *"Lock In"* timing cues; persists unlocked recipe knowledge + Culinary Mastery in `meta_save.json` while ingredients, meals, and `CookingPot` gear stay in `seed_save.json` / Active Backpack carryover. See **`seed_walker_healing_cooking_and_rng_scaling.md`**.
-* **Expanded Gear Slots, Socketing & 11-Part Body Implants (`EquipmentLoadout` + `SocketContainer`):** Supports 6 Armor + 2 Weapons + 4 Rings (`L1/L2/R1/R2` Hand Polarity & Unique tags) + Amulet + 2 Trinkets + Charm, colorblind-safe socket shapes (`DIAMOND/CIRCLE/HEX/PRISM`), and 11 anatomical implants governed by `Resonance Load`. See **`seed_walker_gap_audit_gear_slots_and_implants.md`**.
+* **File Naming Convention:** `chr_<id>_<anim>_<dir>_<frame>.png` + `_n.png` normal map (e.g., `chr_maren_idle_se_00.png`, `chr_maren_idle_se_00_n.png`).
+* **Export Workflow:** MagicaVoxel / Blockbench turntable rig → automated orthographic batch-render script → SpriteSheet Packer (albedo + OpenGL normal + optional emissive mask packed identically) → imported via Godot `.tres` `MultiViewSpriteSheet`.
 
 ---
 
-## 5. PRODUCTION MILESTONES
+## 4. FULL-TRANSFORMATION VEHICLES & MULTI-LOOP CUSTOMIZATION
 
-- [ ] **M0 — Engine & Shader Spike (Week 1–2):** Set up Godot 4 project, configure `godot_voxel` GDExtension, and prove the reusable `MultiViewSprite3D` prefab (Y-billboard + custom normal-map shader + `Shadows Only` proxy capsule + 8-angle camera dot-product swapper).
-- [ ] **M1 — Data Schema & Asset Pipeline:** Convert core items, affixes, recipes, Data-Cube rules, and Act I hub matrices from workspace docs into JSON / `.tres` Resources; lock the Blockbench → 8-angle sprite + normal-map export script.
-- [ ] **M2 — Playable Act I Vertical Slice:** Cold open Sun-Ore mining → P.I.P. fairy-lantern intro → `Geode-Hearth` exterior → **1 instanced hub** (*The Amber Flagon*) → **1 regenerating procedural dungeon floor** with unidentified Diablo 1–style drops, P.I.P./Orin appraisal, and `Dialogue Manager` + `Phantom Camera` beats.
-- [ ] **M3 — Systems Expansion:** Era-Shift single-map toggle (`WorldEnvironment` + material/prop/loot swaps), AQ3D paper-doll transmog compositor, *Drill-Tank* transformation rig, and Data-Cube compression UI.
-- [ ] **M4 — Full Act I → III Loop & Seed Migration:** Scale to *New Babel*, *Crater-01*, the remaining instanced hubs, World Bosses, 60-second escape countdown, and Loop 2+ déjà vu flags.
+In the spirit of early *Final Fantasy*, **the Hero completely transforms into the vehicle**—no peeking pilot sprite needed—using **ultra-detailed 3D voxel `.glb` rigs** shaded with stepped-voxel PBR + subtle amber/cyan rim parity so they sit seamlessly beside the cast.
+
+### A. Modular Hardpoint Slots (All Vehicles Share `VehicleLoadout.tres`)
+| Hardpoint Slot | Functional Effect | Visual Swap on `.glb` Rig |
+| :--- | :--- | :--- |
+| **1. Hull / Chassis** | Armor, vertical ramp grip / hull pressure / zero-G turn poise | Geometry plates (*Basalt → Cinder Alloy → Titanium → Orbital White*) |
+| **2. Primary Rig Tool** | Boring power / torpedo arc / twin-plasma fire rate | Spinning *Sun-Ore* drill → *Phase-Drill* / hydro cannons / twin blasters |
+| **3. Propulsion** | Basin cruise (`m/s`), climb torque, nitro/boost burst | Heavy iron treads → piston treads / hydro-jets / tri-circle plasma boosters |
+| **4. Core / Energy Coil** | Fuel efficiency, **Chrono** sync, *Era-Shift* surge | Exposed glowing amber/cyan/prism core ribs along rear hull |
+| **5. Utility / Weather Rig** | Headlight throw, *Displaced Weather* wipers/stabilizers, scanner ping | Twin brass lamps, rain-deflector fins, roof *Survey* dish |
+| **6. Cosmetic Finish & VFX** | *Zero stat cheese* — pure replay prestige! | Era paints, decals, trail sparks, *tri-circle* halo rings |
+
+### B. Loop-Gated Evolution (Grows Every Playthrough)
+* **Loop 1:** Base **Drill-Tank** (Act I) → *Cinder-Shelf* **`SUB-LEVEL B` Titanium Nosecone** → **Hydro-Sub / Airship** (Act II) → **Starfighter** (Act III).
+* **Loop 2+:** Unlocks **Displaced Weather** chassis mods (mud-traction treads, storm-piercing amber-blue beams, rain-deflector cowls) + **Era-Shift** hull accents.
+* **Loop 3+:** Unlocks **Bay Display Pedestals** (*Anchor Terrace* / *Trestle Pit*), **Tri-Circle Stabilizer Rings**, and persistent **Vehicle Finish Archive** (survives Seed Migration!).
+* **Loop 4–6+ (*Unbound*):** Unlocks **Sovereign Wireframe Drills**, cross-era fused hulls, prismatic voxel dash afterimages, and *Corrected* boss-duel counter-rigs.
+* **Balance Rule:** Vehicle stats follow the exact same **sub-linear *Wax & Wane* scaling** as on-foot gear so upgrades feel thrilling without trivializing *Core-Wyrm*, *Leviathan-09*, or *Echo-Vex*.
 
 ---
 
-## 6. OPEN TECHNICAL DECISIONS
+## 5. ADAPTIVE `PHANTOM CAMERA` PRESETS
 
-- [ ] Confirm GDScript-only vs. GDScript + C# (.NET build) for procedural dungeon & meshing utilities.
-- [ ] Lock sprite bake resolution (e.g., `64×64` vs `96×96` per frame) and whether monsters use 8 directions or 4 mirrored directions.
-- [ ] Decide whether hero vehicles render as full 3D voxel `.glb` rigs or 16-angle pre-rendered sprite sheets.
-- [ ] Tune dungeon floor depth, cursed-item drop rate, and P.I.P. identification cost before M2.
+Smooth cubic tweens blend framing cleanly as players move between monumental wilds and expressive sprite-focused towns:
+
+| Preset Name | Target Distance | FOV | Pitch | Trigger / Purpose |
+| :--- | :--- | :--- | :--- | :--- |
+| **`CAM_WILDS_WIDE`** | `24–32 m` *(scales to `42 m` near World Bosses!)* | `58°` | `-20°` | Open `24 km` basin — frames waterfalls, cliffs, weather fronts & horizon landmarks |
+| **`CAM_TOWN_TIGHT`** | `9–12 m` | `42°` | `-16°` | *Geode-Hearth*, *Silt-Cross* & side towns — showcases faces, fingers, cosmetics & props |
+| **`CAM_INSTANCE_COZY`** | `6.5–8.5 m` | `38°` | `-14°` | *Amber Flagon*, *Inn*, *Parlor*, *Armory* — warm intimacy & Hearth-Spool close-ups |
+| **`CAM_DIALOGUE_ACTING`** | `3.2–4.2 m` *(over-shoulder)* | `32°` | `-6°` | Expressive eyebrows/hand gestures during key screenplay & *Watcher* beats |
+| **`CAM_VERTICAL_CLIMB`** | `16–20 m` *(looks slightly up/down)* | `52°` | `-8° → -34°` | Grapple lines, cliff climbs, *Old Lantern-Back* ascent & vertical dungeon shafts |
+| **`CAM_VEHICLE_CRUISE`** | `14–22 m` *(dynamic boost pull-back)* | `55°–68°` | `-18°` | *Drill-Tank*, *Hydro-Sub*, *Airship*, *Starfighter* speed & silhouette |
+
+---
+
+## 6. PROJECT STRUCTURE (`res://`) & AUTOLOAD BOOT ORDER
+
+```text
+res://
+├── addons/                     # godot_voxel, dialogue_manager, phantom_camera, proton_scatter
+├── autoload/                   # Exact boot order below!
+│   ├── SaveManager.cs          # meta_save.json + seed_save.json atomic writes
+│   ├── SeedManager.cs          # Deterministic RNG + OriginShiftManager (1 km sectors)
+│   ├── DayCycleManager.gd      # 24-min Unseen-Sun rhythm + weir tide signal
+│   ├── WeatherManager.gd       # Loop 2+ Displaced Weather (GPUParticles3D + shaders)
+│   ├── SoundscapeManager.gd    # 4-stem AudioStreamSynchronized + doorway low-pass
+│   ├── ChronoPauseManager.gd   # Engine.time_scale + queue buffer + Architect override
+│   ├── HubStateManager.cs      # Town flavor tags, vendor stocks, Echo continuity
+│   ├── DialogueBridge.cs       # Scores 8-tag Context Deck + calls Dialogue Manager
+│   └── InputRouter.gd          # Seamless Keyboard/Mouse <-> Controller/Steam Deck
+├── core/                       # C# engines: DungeonGenerator, LootRoller, ScalingCalculator
+├── data/                       # JSON source tables imported into .tres Resources
+├── dialogue/                   # .dialogue scripts (main scenes, side towns, barks)
+├── resources/                  # .tres schemas (items, affixes, residents, telemetry, vehicles)
+├── scenes/
+│   ├── actors/                 # MultiViewSprite3D base, Player, NPC, Bestiary, Bosses
+│   ├── vehicles/               # Modular .glb Drill-Tank, Hydro-Sub, Airship, Starfighter
+│   ├── hubs/                   # Geode-Hearth, 4 Side Towns, 5 Instanced Hub templates
+│   ├── world/                  # Streaming sector shell, Way-Lanterns, SpectacleGlintProp
+│   └── ui/                     # ThreeVoicePresenter, Hearth-Spool HUD, Inventory, Gate Console
+├── shaders/                    # y_billboard_normal.gdshader, quilt_ceiling.gdshader, voxel_rim.gdshader
+└── assets/                     # sprites/ (albedo + _n), voxels/ (.glb), audio/ (.ogg stems)
+```
+
+---
+
+## 7. DAY-1 DATA SCHEMAS (C# / `.TRES` CONTRACTS)
+
+* **`ItemBase.tres` / `ItemInstance`:** `{ id, slot (16 equipped + 11 implants), base_family, era_tag, rarity (NORMAL|MAGIC|CURSED|UNIQUE|SOVEREIGN), prefix_id, suffix_id, identified: bool, durability (0–100, never deletes), sockets: Array[SocketDef], transmog_id, era_shift_flags }`
+* **`ResidentProfile.tres`:** `{ npc_id, soul_thread_id, home_town, act_variants[3], marker_tag, portrait_sheet, greeting_deck_id, cross_npc_refs[] }`
+* **`DialogueContextDeck.cs` (8-Tag Scorer):** Scores authored `.dialogue` barks against `{ loop_stage, era_state, weather_id, player_tags[], recent_beat, affinity, cross_npc_flags[], world_milestones[] }` with a ring-buffer cooldown so lines feel organically "AI-alive" 100% offline.
+* **`SpectacleTelemetry.cs` (`meta_save.json`):** `{ loop_count, architect_stage, clues_found, golden_glints_seen, weapon_usage_counts, chrono_pause_ratio, spool_draw_rate, preferred_era, mastery_composite, defied_architect }`
+* **`ScalingCalculator.cs` (*Wax & Wane* Wave):** `GetEnemyThreat(loop, zoneTier, playerTier, rankType)` + `GetArchitectAdaptation(SpectacleTelemetry)` — returns exact overpower plateau bands for normal mobs (`1.45×–2.20×`) vs. tight boss/Vail bands (`0.85×–1.18×`).
+* **`EconomyConfig.tres` (*Sun-Marks*):** `{ income_mult_fn, luxury_mult_fn, flat_basic_ids[], free_patch_cap = 0.50, death_sm_loss_pct = 0.15, min_wallet_floor = 40 }`
+* **`VehicleLoadout.tres`:** `{ active_form, hull_id, tool_id, propulsion_id, core_id, utility_id, finish_id, unlocked_loop_mods[] }`
+* **`DungeonGateConfig.tres`:** `{ gate_id, tileset_id, tier (Survey|Delve|Abyssal|Apex), depth (2..5+), weather_mod, era_state, seed_override }`
+* **`SoundscapeProfile.tres`:** `{ zone, era, accent_pack, loop_min, weather_tag, stem_role (AMBIENCE|HARMONIC|MELODY_ABC|INTENSITY), stream_path }`
+
+---
+
+## 8. INPUT PARITY, PERFORMANCE BUDGET & VERTICAL SLICE CUTLINE
+
+### A. PC + Controller / Steam Deck Input Map
+* **Move / Camera:** `WASD` + Mouse **or** Left/Right Analog Sticks (auto-detects active device via `InputRouter.gd` and swaps glyph prompts instantaneously).
+* **Combat (`AQ3D` Soft Lock Default):** `LMB / X` Strike · `1–4 / Face+Shoulder` Skills · `Tab / R3` Cycle Lock · `Toggle Action Aim` in quick radial/settings.
+* **Signature Actions:** `Space / A` Jump & Grapple · `Shift / B` Dodge · `Q / LB` **Hearth-Spool Draw** · `F / RB` **Chrono-Pause** · `E / Y` Interact / *Sit-Chat-Share* · `V / Hold Select` **Vehicle Transform**.
+
+### B. Target Budgets (60 FPS · Mid-Range PC / Steam Deck)
+* **Active Sprite Atlas VRAM:** Keep town/active sector atlases `< 512 MB` (stream/evict unloaded side-town `128×128` sheets asynchronously on sector exit).
+* **Draw Calls:** `< 1,800` in wide wilds (`ProtonScatter` multi-mesh instancing + merged sector terrain).
+* **Audio:** Compressed `.ogg` streaming for `Ambience`/`Music` stems; in-memory `.wav` for combat/Hearth-Spool/bell foley.
+
+### C. Strict Build Cutlines (Prevent Scope Burn)
+* **Phase 1 — Playable Act I Vertical Slice *(M0–M2 · Ship This First!)*:**
+  * *M0 (Weeks 1–2):* Official Godot 4 .NET + `godot_voxel` + **`OriginShiftManager` (1 km test)** + `MultiViewSprite3D` (`y_billboard_normal` + `Shadows Only` proxy) + `Phantom Camera` wide↔tight blend + **Golden Spectacles** glint prop.
+  * *M1 (Weeks 3–4):* C# data layer (`ItemBase`, `ScalingCalculator`, `DialogueContextDeck`, `EconomyConfig`) + **1 Blockbench → 8-dir `128×128` atlas export script** + **1 base `.glb` *Drill-Tank* rig** morph test.
+  * *M2 (Weeks 5–8):* Pitch-black Cold Open → *Geode-Hearth* exterior + **`The Amber Flagon`** instance → `1 km` wilds strip (*FC-1 Glow-Trail*, *Hobb*, *Basalt Stalkers*, *Geode-Beetle*) → **`G-A` Floor 1** w/ `Dialogue Manager` Three-Voice UI, **Hearth-Spool**, free 50% patch, and 1 mini-boss (*Snag-Jaw*).
+* **Phase 2 — Full Act I Alpha:** Full `24 km × 24 km` grid, `-120 m → +220 m` vertical strata, all 4 side towns (*Spore-Mire, Cinder-Shelf, Glass-Weir, Silt-Cross*), 7 camps, 7 holds, `G-A/G-B/G-C`, 2 world bosses, and the *Core-Wyrm / Drill-Tank* climax.
+* **Phase 3 — Acts II–III, Loops 2–6+, *White Atrium* & Future Housing/Pets.**

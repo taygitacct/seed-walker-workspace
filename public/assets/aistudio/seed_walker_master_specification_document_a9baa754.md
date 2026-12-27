@@ -12,7 +12,8 @@
 *Seed-Walker* is a cinematic, multi-hour sandbox RPG designed to feel like a playable animated movie—blending the seeded exploration of *Minecraft*, the deep crafting and upgrade trees of *Terraria*, the expressive visible cosmetics of *AQ3D*, and the meta-narrative heart of *Free Guy* and *Ready Player One*.
 
 ### Core Pillars
-* **Solo Hero + Expressive AI Companion:** The player journeys solo alongside **P.I.P. (Personal Index Pod)**—an evolving AI drone that acts as scanner, crafting interface, comic relief, and emotional anchor across loops.
+* **Solo Hero + Expressive AI Companion (*P.I.P.*):** The player journeys solo alongside **P.I.P. (Personal Index Pod)**—modeled on the earnest, sweet-natured optimism of *Butters* (*South Park*). Happy to help, politely shrugging off *Vex*'s cynical jabs, armed with terrible rock puns and gentle pick-me-ups, and growing from a nervous little fairy-lantern into a deeply self-aware, fiercely loyal friend who eventually stands up to **Calder Vail** himself.
+* **Who the Hero/Heroine Is (*Free Guy* × *Ready Player One*):** No royal bloodline or prophecy—just an **ordinary, unscheduled sleeper (*"The Unlisted Boot"*)** accidentally woken early by a lonely **P.I.P.** They chase vertical shortcuts, hidden keys, **Vail's** tri-circle clues, and **GEAR!** out of pure joy of discovery (*Ready Player One*)—while genuinely falling in love with the towns and residents (*Free Guy*). Each **finished Seed** saves real lived warmth into the **Seed Engine** so humanity won't wake inside a sterile museum loop, completing the **4-Way Mirror**: **Vail** fears loss and *freezes* the world · **Vex** fears loss and *hoards* it · **P.I.P.** *cares anyway* · **The Seed-Walker** *packs light and carries proof of everyone forward*.
 * **The Great Compression (World Lore):** Humanity escaped a dying universe by building the **Seed Engine** on the Moon, compressing history, myths, and sci-fi tech into a three-layered regenerating voxel simulation.
 * **Time Travel = Gear Progression:** Rather than a confusing branching timeline, **Era-Shift Gear** lets the player toggle existing towns, dungeons, and World Bosses between **Past (Fantasy)**, **Present (Reality-Fiction)**, and **Future (Sci-Fi)** states on the same seeded map coordinates.
 * **"Be the Vehicle" Transformation:** Inspired by classic *Final Fantasy*, the player **merges with their rig** to become the vehicle (*Drill-Tank* → *Hydro-Sub / Airship* → *Starfighter / Rocket Mech*).
@@ -31,13 +32,15 @@
   * **Act III (Moon):** Stark silver starlight, matte-white and brushed-gold orbital plating, crimson glitch-static, and zero-G liquid-crystal basins.
 * **Echoed Main Hub vs. Randomized Side Settlements:** As the player advances forward through time (`Act I Underworld` → `Act II Overworld` → `Act III Moon`), the **main town** preserves the same recognizable core layout (grand entry bridge/approach, central plaza, forge/vehicle bay lane, Flagon & Inn corner), evolving with subtle side-street shifts, upgraded materials, and new era-specific flair shops per time period. By contrast, **smaller side towns, districts, and villages** generate with much higher layout randomization per time period and loop so every discovery feels fresh.
 * **Expansive Scale & Modular Accent Packs:** Exterior hubs, wilds routes, and dungeon approaches push horizons wide (deep terraced canyon vistas, distant aqueducts, waterfalls, and generous staging plazas) while swapping Seed-driven **Environmental Accent Packs** (*cyan mushrooms, amethyst geodes, golden mineral spires & seafoam crystals, copper steam grates*) across reusable skeletons for replay variety.
+* **Dynamic View Scaling Rule:** The camera pulls back cleanly across the **`24 km` outer wilds** to frame huge horizons, weather fronts, and roaming world bosses—then **glides smoothly into a tighter, closer POV inside towns and instanced hubs** to showcase the articulated pixel sprites, expressions, cosmetics, and props.
+* **Verticality Level-Design Pillar (Acts I–III):** Every biome, hub, and dungeon is built with **dramatic stacked elevation** so players constantly spot something higher or lower they want to reach—*Act I* canyon shelves, hanging bridges, deep coolant ravines & climbing *Old Lantern-Back*; *Act II* rooftop sky-gardens, under-bridges & flooded ocean trenches; *Act III* multi-ring zero-G orbital decks & the soaring *Seed Engine* monolith. Every vantage rewards curiosity with grapple anchors, voxel-carved shortcuts, hidden chests, rare ore seams, or quiet **Golden Spectacles** sightings overhead.
 
 ---
 
 ## 3. SCRIPT & THREE-ACT SYNOPSIS
 
 ### Act I: The Underworld (*The Foundation Layer — Fantasy*)
-* **Setting:** Main hub **Geode-Hearth** inside a huge **`2.4 km × 2.4 km`** subterranean basin, featuring **4 randomized side towns** with constant residents (**Spore-Mire**, **Cinder-Shelf**, **Glass-Weir**, and **Silt-Cross**), **7 friendly frontier camps**, and **7 enemy holds** clustered densely around `G-A/G-B/G-C`. See **`seed_walker_act_i_frontier_towns_camps_and_holds.md`**.
+* **Setting:** Main hub **Geode-Hearth** inside a vast **`24 km × 24 km`** subterranean basin, featuring **4 randomized side towns** with constant residents (**Spore-Mire**, **Cinder-Shelf**, **Glass-Weir**, and **Silt-Cross**), **7 friendly frontier camps**, and **7 enemy holds** clustered densely around `G-A/G-B/G-C`. See **`seed_walker_act_i_frontier_towns_camps_and_holds.md`**.
 * **Plot Beat:** The Hero awakens in pitch darkness, mines their first block of **Sun-Ore**, and meets **P.I.P.** (disguised as a fairy-lantern). Exploring the caverns, they upgrade gear with **Bram**, eat stat-buffing stews from **Saffron**, and discover unnatural tech leaking into the fantasy world (coolant pipes, a titanium bulkhead labeled `SECTOR 01 — SUB-LEVEL B`, and a pulsing harbor buoy).
 * **Climax:** Racing **Vex the Delver** into the Bedrock Sanctum, the Hero fuses with the Earth-Core to become the **Drill-Tank**, defeats the **Core-Wyrm**, and bores straight up through the cavern ceiling toward the surface.
 
@@ -51,7 +54,7 @@
 * **Plot Beat:** Arriving at the literal server-bunker holding the **Seed Engine**, the Hero reunites with the final AI/Sci-Fi counterparts (**UNIT-88 "B.R.A.M."**, **The Curator**, **Archivist Zero**, **M.Y.R.A.-04**, **Commander K. Vance**, and **Nav-Bot T0-B1**), completing the `SECTOR 01 — ORBITAL CAP` column and the 4-note melody mystery.
 * **Climax:** Transforming into the **Starfighter / Rocket Mech**, the Hero fights **Echo-Vex**—a tragic, glitching version of Vex who refused to reset in a previous Loop. As the Seed Engine formats, **P.I.P.** reveals it is a fragment of the original **Architect**. After the **60-second Active Inventory packing sequence**, the Hero steps through the Time-Gate into **Seed #002**.
 * **Loop 3+ Secret Ending:** Unlocking the **tri-circle doors** in Geode-Hearth, New Babel, and Crater-01 simultaneously opens the Architect's Observation Deck, letting the player pilot the Seed Engine into real deep space.
-* **Overarching Antagonist — Calder Vail (*The Architect*):** Hidden-hand mastermind who harvests player resets across Loops to freeze humanity in a static "Golden Build." Escalates from invisible chalk marks (Loop 1) → margin notes & weather errors (Loop 2) → silhouette & voice (Loop 3) → direct dungeon/weather interference (Loop 4–5) → face-to-face reveal inside **The White Atrium** (Loop 6+), unlocking the **Unbound Tier** (*Sovereign* prismatic-gold gear, *Loom-Weave* crafting, multi-era spliced Trials, *Mk. IV Prism-Cube*, and glowing halo/wireframe sprite sets). See **`seed_walker_architect_villain_and_unbound_tier.md`**.
+* **Overarching Antagonist — Calder Vail (*The Architect*):** Hidden-hand mastermind whose **trademark glowing Golden Spectacles** appear subtly across every Era as an unexplained cross-era monitoring relay—logging player habits (`SpectacleTelemetry`) so his final duel scales personally to your journey. All enemies follow a **Wax & Wane** wave (rewarding overpower plateaus on normal mobs between challenging climbs). Escalates from invisible chalk marks & lens glints (Loop 1) → margin notes & weather errors (Loop 2) → silhouette & voice (Loop 3) → direct dungeon/weather interference (Loop 4–5) → face-to-face reveal inside **The White Atrium** (Loop 6+), unlocking the **Unbound Tier** (*Sovereign* prismatic-gold gear, *Loom-Weave* crafting, multi-era spliced Trials, *Mk. IV Prism-Cube*, and glowing halo/wireframe sprite sets). See **`seed_walker_architect_villain_and_unbound_tier.md`**.
 
 ---
 
@@ -67,7 +70,7 @@
 * **Locked Bank Rule:** Old base structures and chests are wiped on migration, with a rare chance to respawn in future Seeds as a glitched **Time-Echo Ruin** dungeon.
 
 ### B. Era-Shift Gear & Food Mechanics
-* **Era-Shift Gear:** Items like the *Chrono-Lantern*, *Flicker-Goggles*, *Temporal Wrench-Blade*, *Flux-Cloak*, and *Lunar Chrono-Core* spend **Chrono-Charge** to toggle local map areas between Past, Present, and Future loot tables.
+* **Era-Shift Gear:** Items like the *Chrono-Lantern*, *Flicker-Goggles*, *Temporal Wrench-Blade*, *Flux-Sash*, and *Lunar Chrono-Core* spend **Chrono-Charge** to toggle local map areas between Past, Present, and Future loot tables.
 * **Food & Stat Buffs:** Era-themed meals (*Glow-Cap Stew*, *Neon-Ramen*, *Overclock Espresso*, *Starlight Ration*, *Compressed Feast Cube*) grant active buffs to mining speed, vehicle armor, swim/air boost, Era-Shift cooldown, and glitch-static resistance.
 
 ### C. Procedural Dungeons & Diablo 1–Style Itemization
@@ -81,9 +84,9 @@
 * **First Playthrough vs. Loop 2+:** On **Loop 1 (first playthrough)**, the simulation runs stable with clear atmospheric baselines so players read lighting, hubs, and dungeons cleanly. **Starting on Loop 2+ (after the first Seed Migration reset)**, temporal drift unlocks the **Displaced Weather System**—injecting *tropical-style bad weather* (warm torrential downpours, humid steam fog, gale gusts, dripping ceiling leaks, rippling puddles, and indoor vent spray inside instanced hubs) into non-tropical rocky, urban, and lunar settings.
 * **Gameplay Effects (Loop 2+):** Alters visibility and wet-floor sound cues, boosts *Spore/Water* dungeon affix weights and lightning/hydro loot procs, shifts NPC banter inside instanced Flagons/Inns, and introduces subtle storm-driven shortcuts or hazards without needing biome swaps.
 
-### E. Target Engine & Hybrid 2.5D Stack (Godot 4)
-* **Engine Choice:** **Godot 4** (Desktop / PC-first, open-source, GDScript primary with optional C# utilities). Selected for native scene-based instanced hubs, `Sprite3D` Y-billboarding, `WorldEnvironment` Era-Shift lighting, and strong indie RPG plugin support.
-* **Key Stack & Research:** Uses Zylann's `godot_voxel` GDExtension (procedural terrain), MagicaVoxel / Blockbench (`.glb` hubs, props, vehicles & 8-angle sprite turnarounds), **Dialogue Manager** (screenplay-style Loop/Era branching), **Phantom Camera** (cinematic framing), and custom normal-mapped Y-billboard shaders with `Shadows Only` proxy capsules. See **`seed_walker_godot4_technical_plan.md`** for full architecture, risks, and milestones.
+### E. Target Engine & Hybrid 2.5D Stack (Godot 4.3+ .NET)
+* **Engine Choice:** **Godot 4.3+ (.NET, Standard Official Build)** — **GDScript + C#** split on Desktop/Steam-Deck PC-first, using **Origin-Shifting (`1 km × 1 km` sectors)** for jitter-free `24 km × 24 km` worlds & `-120 m → +220 m` verticality.
+* **Key Stack & Visual Lock:** `godot_voxel` GDExtension, MagicaVoxel / Blockbench (`.glb` hubs, full-transform **modular Loop 1→6+ 3D voxel vehicles** with no peeking pilot, and **`96×96`–`128×128`+ high-detail sprites** — **4 mirrored** for dungeon/instanced trash, **8 full dirs** for hero, NPCs, all wilds, elites & bosses), **Dialogue Manager**, **Phantom Camera**, and custom normal-mapped Y-billboard shaders. See **`seed_walker_godot4_technical_plan.md`**.
 
 ### F. Soul-Thread Recurring Cast Matrix
 | Archetype | Act I (Underworld) | Act II (Overworld) | Act III (Moon) |
@@ -96,27 +99,32 @@
 | **Engineer** *(Side)* | Kaelen Coal-Hand | Kade "Torque" Vance | Commander K. Vance |
 | **Ferryman** *(Side)* | Toby Reed | Captain Tobias | Nav-Bot T0-B1 |
 | **Collector** *(Side)* | Lady Vespera | Vespera Lux | The Archon of Style |
+| **Dispatcher** *(Side)* | Maren Silt-Weaver | Dispatcher Maren | Relay-Keeper M.R.N.-09 |
 
 ---
 
 ## 5. LOCAL PROJECT FILE INDEX
 
 All project documents generated in this kit:
-* `seed_walker_spec_doc.md` — **This document** (Master Spec & Index)
-* `seed_walker_master_plan.md` — Original concept pitch & 3-Act structural comparison
+* `seed_walker_master_specification_document.md` — **This document** (Master Spec & Index)
+* `seed_walker_master_plan_original_concept_outline.md` — Original concept pitch & 3-Act structural comparison
+* `seed_walker_act_i_completion_and_godot_roadmap.md` — Act I audit, 4-track gap closure plan & Godot 4 roadmap
+* `seed_walker_act_i_world_rules_and_economy_spine.md` — **Sun-Marks** anti-Superman economy, zero-starvation/broken-gear safety nets, *Unseen-Sun* daily cycle, sandbox crafting ladder, `24 km` traversal math, Sanctum unlock, death/rescue & FTUE
 * `seed_walker_architect_villain_and_unbound_tier.md` — Overarching villain (*Calder Vail / The Architect*), Loop 1→6+ reveal arc & Unbound endgame tier
-* `seed_walker_act1_bible.md` — Core mythology, Soul-Thread cast & Act I main screenplay
-* `seed_walker_act2_script.md` — Act II main screenplay (New Babel & Water/Air forms)
-* `seed_walker_act3_script.md` — Act III main screenplay (Moon finale & 60s Seed Migration)
-* `seed_walker_supplement_loops_and_inventory.md` — Carryover rules, Data-Cubes & Loop 2+ déjà vu dialogue
-* `seed_walker_supplement_gear_and_food.md` — Era-Shift Gear catalog & Food/Buff recipes
+* `seed_walker_story_bible_act_i_screenplay_package.md` — Core mythology, Soul-Thread cast & Act I main screenplay
+* `seed_walker_act_ii_overworld_script.md` — Act II main screenplay (New Babel & Water/Air forms)
+* `seed_walker_act_iii_moon_finale_script.md` — Act III main screenplay (Moon finale & 60s Seed Migration)
+* `seed_walker_loops_d_j_vu_inventory_rules_supplement.md` — Carryover rules, Data-Cubes & Loop 2+ déjà vu dialogue
+* `seed_walker_era_shift_gear_food_recipes_supplement.md` — Era-Shift Gear catalog & Food/Buff recipes
 * `seed_walker_godot4_technical_plan.md` — Godot 4 engine choice, Hybrid 2.5D sprite/voxel pipeline, addons & milestones
 * `seed_walker_combat_and_mastery_system.md` — Real-time AQ3D core + optional Chrono-Pause, dual targeting, unlimited weapon mastery & anti-Superman scaling
-* `seed_walker_healing_cooking_and_rng_scaling.md` — Separated HP/Mana/Stamina/Chrono-Charge pools, Field Flasks, Let It Cool vs Lock In cooking, Town vs Wilds caps, RNG recipe scaling & living town progression
+* `seed_walker_healing_cooking_and_rng_scaling.md` — Separated HP/Mana/Stamina/Chrono-Charge pools, Hearth-Spool (*Mint-Coil* → *Pulse-Tin*) recovery & Tin Blends, Let It Cool vs Lock In cooking, Town vs Wilds caps, RNG recipe scaling & living town progression
 * `seed_walker_gap_audit_gear_slots_and_implants.md` — Act I gap audit vs. AQ3D/Terraria/WoW/Minecraft/RPO/Free Guy, 14+2 gear slots, gem socketing & 11-part body implants
-* `seed_walker_supplement_act1_expansion.md`, `seed_walker_supplement_act1_side_dialogue.md`, `seed_walker_act_i_instanced_hubs_supplement.md`, `seed_walker_act_i_bestiary_and_dungeon_gates.md`, `seed_walker_act_i_frontier_towns_camps_and_holds.md` & `seed_walker_act_i_soundscape_and_audio_plan.md` — Act I side towns, dialogue, instanced hubs, wilds bestiary, dungeon gates, huge-scale frontier atlas & adaptive soundscape plan
-* `seed_walker_supplement_act2_expansion.md`, `seed_walker_supplement_act2_side_dialogue.md` & `seed_walker_act_ii_instanced_hubs_supplement.md` — Act II side districts, dialogue & instanced hubs
-* `seed_walker_supplement_act3_expansion.md`, `seed_walker_supplement_act3_side_dialogue.md` & `seed_walker_act_iii_instanced_hubs_supplement.md` — Act III side sectors, dialogue & instanced hubs
-* `seed_walker_act1_npcs_sprites.md` — Sprite prompts for Act I player & NPCs
-* `seed_walker_act2_npcs_sprites.md` — Sprite prompts for Act II player & NPCs
-* `seed_walker_act3_npcs_sprites.md` — Sprite prompts for Act III player & NPCs
+* `seed_walker_housing_and_pet_system_future_plan.md` — Future Loop 3+ Anchor Terrace housing, 6-creature menagerie, 4-slot pet tack, egg incubator & full Material Rebirth sinks
+* `seed_walker_act_i_side_towns_lineage_supplement.md`, `seed_walker_act_i_side_towns_scripted_dialogue_supplement.md`, `seed_walker_act_i_instanced_hubs_supplement.md`, `seed_walker_act_i_bestiary_and_dungeon_gates.md`, `seed_walker_act_i_frontier_towns_camps_and_holds.md`, `seed_walker_act_i_living_dialogue_and_enemy_lore.md` & `seed_walker_act_i_soundscape_and_audio_plan.md` — Act I side towns, dialogue, instanced hubs, wilds bestiary, dungeon gates, huge-scale frontier atlas, three-voice narration, dynamic NPC banter, named boss lore & adaptive soundscape plan
+* `seed_walker_act_ii_side_districts_lineage_supplement.md`, `seed_walker_act_ii_side_districts_scripted_dialogue_supplement.md` & `seed_walker_act_ii_instanced_hubs_supplement.md` — Act II side districts, dialogue & instanced hubs
+* `seed_walker_act_iii_side_sectors_lineage_supplement.md`, `seed_walker_act_iii_side_sectors_scripted_dialogue_supplement.md` & `seed_walker_act_iii_instanced_hubs_supplement.md` — Act III side sectors, dialogue & instanced hubs
+* `seed_walker_act_i_player_npc_sprite_prompts.md` — Sprite prompts for Act I player & NPCs (Part 1)
+* `seed_walker_act_i_frontier_creatures_bosses_sprite_prompts.md` — Sprite prompts for *Silt-Cross*, 7 camp keepers, 12 creatures, 5 mini-bosses, 4 dungeon & 2 world bosses, *Drill-Tank*, *Hearth-Spool* & *Golden Spectacles* (Part 2)
+* `seed_walker_act_ii_player_npc_sprite_prompts.md` — Sprite prompts for Act II player & NPCs
+* `seed_walker_act_iii_player_npc_sprite_prompts.md` — Sprite prompts for Act III player & NPCs

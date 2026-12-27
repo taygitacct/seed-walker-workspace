@@ -53,7 +53,7 @@ Append this to any prompt below to keep all characters visually consistent acros
 ### Old Man Orin *(The Chronicler)*
 * **Soul-Thread Trait:** Blind cave-cartographer with humming chalk maps and serene wisdom.
 * **Prompt:**
-  > `Elderly blind cave cartographer NPC, gentle wise smile, pale cloudy expressive eyes, long wispy white voxel beard and hair, thin articulated neck and fingers gently tracing glowing blue chalk runes on a floating slate map tablet, wearing a heavy tattered indigo scholar's robe with crystal prayer beads, wooden walking staff tucked under arm, soft ethereal cyan glow, high-density voxel pixel art character sprite, clean silhouette, dark background`
+  > `Elderly blind cave cartographer NPC, gentle wise smile, pale cloudy expressive eyes, long wispy white voxel beard and hair, thin articulated neck and fingers gently tracing glowing blue chalk runes on a floating slate map tablet, wearing a lightweight woven indigo scholar's vest over a breathable rolled-sleeve linen tunic with crystal prayer beads, cropped slate trousers, light boots, wooden walking staff tucked under arm, soft ethereal cyan glow, high-density voxel pixel art character sprite, clean silhouette, dark background`
 
 ### Vex the Delver *(The Rival / Foil)*
 * **Soul-Thread Trait:** Cocky grin, nimble silhouette, twin crystal daggers, treasure-hunter flair.

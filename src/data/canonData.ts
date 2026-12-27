@@ -381,7 +381,7 @@ export const FOOD_RECIPES: FoodRecipeItem[] = [
     actLabel: 'Act I',
     vendor: 'Saffron the Peddler',
     ingredients: '2x Ember-Beet, 1x Raw Cave-Meat',
-    buff: '+10% Melee Damage & Cold Resistance',
+    buff: '+10% Melee Damage & Damp-Chill Resistance',
     duration: '10 min',
     note: 'Spicy enough to melt frost off your visor in deep caverns.',
   },
