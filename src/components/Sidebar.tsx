@@ -62,6 +62,7 @@ export function Sidebar({
 }: SidebarProps) {
   const [collapsed, setCollapsed] = useState<Record<DocCategory, boolean>>({
     master: false,
+    novel: false,
     scripts: false,
     expansions: false,
     systems: false,

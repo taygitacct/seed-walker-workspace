@@ -17,6 +17,7 @@ Inspired by the cold, clinical inevitability of *The Matrix*'s Architect—paire
 * **Connection to Existing Lore:**
   * **P.I.P.** is canonically a severed backup fragment of the Architect—retaining the nervous sweetness, terrible jokes, earnest optimism, cheerful eagerness to help, and stubborn empathy Vail pruned from himself (so when the polite little helper who used to thank rude scavengers for their "feedback" finally stands up to his own cold creator in Loop 6+, it hits as the emotional heart of the finale).
   * **Echo-Vex** refused to reset *specifically* because they sensed Vail's edits draining meaning out of each loop.
+  * **Vex's Unwitting Tether *(Canon Tag — Later Playthrough Reveal)*:** **Vex** isn't merely lucky to leap across Acts ahead of era-echoes—their uncanny stamina, grapple survival, and layer-jumping power actually stem quietly from **The Watcher / Calder Vail**, granted **without Vex's knowledge** (turning Vex into an unwitting stress-test benchmark and opening major later-loop story branches when Vex discovers the strings).
   * **The Unseen "Watcher" Narrator** is neutral-feeling in Loop 1, gradually slipping into Vail's exact clinical cadence in Loop 2–3+.
   * **The Tri-Circle Doors** across *Geode-Hearth*, *New Babel*, and *Crater-01* are Vail's sealed observation hatches.
 

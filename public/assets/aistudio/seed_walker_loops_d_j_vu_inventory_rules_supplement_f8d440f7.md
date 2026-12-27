@@ -102,3 +102,8 @@ The **Displaced Weather System** reinforces the sensation that time is slipping 
 ### Open Tuning Decisions
 - [ ] Decide weather cycle duration (per real-time minutes vs. per dungeon/hub transition).
 - [ ] Confirm whether players can temporarily clear or lock local weather using **Era-Shift Gear** (e.g., *Chrono-Lantern* stabilizing humidity).
+
+### Author Canon Tags *(Synced From Companion Novel Architecture)*
+- **Player-Controlled Loop & Story Advancement:** While the companion novel compresses multi-loop escalation (*Loop 1 full climb → Loop 2 accelerated Displaced Weather rupture → Loop 3 White Atrium finale*), **in-game players always retain direct control over when to advance major story milestones and Seed Migration / loop transitions**—never forced forward mid-exploration.
+- **First-Playthrough-Only Memory Flashes:** Gamer's 3 brief somatic pre-pod flashes (one per Act) play **only on Loop 1** to deepen discovery without bloating replays.
+- **Vex's Hidden Power Source:** Vex unknowingly draws their layer-jumping ability from **Calder Vail (*The Watcher*)**, unlocking fresh Vex arc beats on later playthroughs once discovered.
