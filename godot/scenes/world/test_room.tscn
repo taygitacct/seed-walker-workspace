@@ -1,0 +1,377 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/input_debug_hud.tscn" id="1_hud"]
+[ext_resource type="PackedScene" path="res://scenes/actors/hero.tscn" id="2_hero"]
+[ext_resource type="Script" path="res://scenes/world/camera_rig_controller.gd" id="3_rig"]
+[ext_resource type="Script" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="4_pchost"]
+[ext_resource type="Script" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="5_pcam3d"]
+[ext_resource type="PackedScene" path="res://scenes/actors/billboard_actor_8dir.tscn" id="6_bb"]
+[ext_resource type="PackedScene" path="res://scenes/actors/training_dummy.tscn" id="7_dummy"]
+[ext_resource type="PackedScene" path="res://scenes/ui/vitals_hud.tscn" id="8_vhud"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+sky_top_color = Color(0.72, 0.66, 0.56, 1)
+sky_horizon_color = Color(0.88, 0.8, 0.66, 1)
+ground_bottom_color = Color(0.28, 0.25, 0.22, 1)
+ground_horizon_color = Color(0.55, 0.49, 0.42, 1)
+
+[sub_resource type="Sky" id="Sky_env"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_room"]
+background_mode = 2
+sky = SubResource("Sky_env")
+ambient_light_source = 3
+ambient_light_energy = 0.65
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
+size = Vector3(60, 1, 60)
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(60, 1, 60)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_floor"]
+albedo_color = Color(0.42, 0.39, 0.35, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ledge"]
+albedo_color = Color(0.76, 0.58, 0.32, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tall"]
+albedo_color = Color(0.68, 0.34, 0.28, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gap"]
+albedo_color = Color(0.36, 0.52, 0.46, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_stair"]
+albedo_color = Color(0.56, 0.52, 0.46, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l08"]
+size = Vector3(3.5, 0.8, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l08"]
+size = Vector3(3.5, 0.8, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l12"]
+size = Vector3(3.5, 1.2, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l12"]
+size = Vector3(3.5, 1.2, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l135"]
+size = Vector3(3.5, 1.35, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l135"]
+size = Vector3(3.5, 1.35, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l22"]
+size = Vector3(3.5, 2.2, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l22"]
+size = Vector3(3.5, 2.2, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_plat"]
+size = Vector3(4, 1.4, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_plat"]
+size = Vector3(4, 1.4, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_step"]
+size = Vector3(4, 0.35, 1.0)
+
+[sub_resource type="BoxMesh" id="BoxMesh_step"]
+size = Vector3(4, 0.35, 1.0)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_deck"]
+size = Vector3(6, 2.1, 5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_deck"]
+size = Vector3(6, 2.1, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pillar"]
+size = Vector3(0.6, 3.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pillar"]
+size = Vector3(0.6, 3.6, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lintel"]
+size = Vector3(3.8, 0.55, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_door"]
+albedo_color = Color(0.84, 0.68, 0.34, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_doorway"]
+size = Vector3(2.8, 3.2, 0.6)
+
+[node name="TestRoom" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_room")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 14, 0)
+shadow_enabled = true
+
+[node name="Floor" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("BoxShape3D_floor")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("BoxMesh_floor")
+surface_material_override/0 = SubResource("StandardMaterial3D_floor")
+
+[node name="Hero" parent="." instance=ExtResource("2_hero")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 6)
+
+[node name="Ledges" type="Node3D" parent="."]
+
+[node name="Ledge_08" type="StaticBody3D" parent="Ledges"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.4, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ledges/Ledge_08"]
+shape = SubResource("BoxShape3D_l08")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ledges/Ledge_08"]
+mesh = SubResource("BoxMesh_l08")
+surface_material_override/0 = SubResource("StandardMaterial3D_ledge")
+
+[node name="Ledge_12" type="StaticBody3D" parent="Ledges"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.6, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ledges/Ledge_12"]
+shape = SubResource("BoxShape3D_l12")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ledges/Ledge_12"]
+mesh = SubResource("BoxMesh_l12")
+surface_material_override/0 = SubResource("StandardMaterial3D_ledge")
+
+[node name="Ledge_135" type="StaticBody3D" parent="Ledges"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.675, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ledges/Ledge_135"]
+shape = SubResource("BoxShape3D_l135")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ledges/Ledge_135"]
+mesh = SubResource("BoxMesh_l135")
+surface_material_override/0 = SubResource("StandardMaterial3D_ledge")
+
+[node name="Ledge_22_Blocked" type="StaticBody3D" parent="Ledges"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.1, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ledges/Ledge_22_Blocked"]
+shape = SubResource("BoxShape3D_l22")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ledges/Ledge_22_Blocked"]
+mesh = SubResource("BoxMesh_l22")
+surface_material_override/0 = SubResource("StandardMaterial3D_tall")
+
+[node name="Gaps" type="Node3D" parent="."]
+
+[node name="GapPlat_A" type="StaticBody3D" parent="Gaps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.7, -10)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Gaps/GapPlat_A"]
+shape = SubResource("BoxShape3D_plat")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Gaps/GapPlat_A"]
+mesh = SubResource("BoxMesh_plat")
+surface_material_override/0 = SubResource("StandardMaterial3D_gap")
+
+[node name="GapPlat_B_25m" type="StaticBody3D" parent="Gaps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0.7, -10)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Gaps/GapPlat_B_25m"]
+shape = SubResource("BoxShape3D_plat")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Gaps/GapPlat_B_25m"]
+mesh = SubResource("BoxMesh_plat")
+surface_material_override/0 = SubResource("StandardMaterial3D_gap")
+
+[node name="GapPlat_C_40m" type="StaticBody3D" parent="Gaps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.7, -10)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Gaps/GapPlat_C_40m"]
+shape = SubResource("BoxShape3D_plat")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Gaps/GapPlat_C_40m"]
+mesh = SubResource("BoxMesh_plat")
+surface_material_override/0 = SubResource("StandardMaterial3D_gap")
+
+[node name="Stairs" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -2)
+
+[node name="Step1" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.175, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step1"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step1"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Step2" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step2"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step2"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Step3" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, -2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step3"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step3"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Step4" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.225, -3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step4"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step4"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Step5" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.575, -4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step5"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step5"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Step6" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.925, -5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Step6"]
+shape = SubResource("BoxShape3D_step")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Step6"]
+mesh = SubResource("BoxMesh_step")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="Deck" type="StaticBody3D" parent="Stairs"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, -8)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/Deck"]
+shape = SubResource("BoxShape3D_deck")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Stairs/Deck"]
+mesh = SubResource("BoxMesh_deck")
+surface_material_override/0 = SubResource("StandardMaterial3D_stair")
+
+[node name="InputDebugHud" parent="." instance=ExtResource("1_hud")]
+
+[node name="TestDoorway" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 2.5)
+
+[node name="TriggerShape" type="CollisionShape3D" parent="TestDoorway"]
+shape = SubResource("BoxShape3D_doorway")
+
+[node name="LeftPillar" type="StaticBody3D" parent="TestDoorway"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.65, 0.2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestDoorway/LeftPillar"]
+shape = SubResource("BoxShape3D_pillar")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestDoorway/LeftPillar"]
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_door")
+
+[node name="RightPillar" type="StaticBody3D" parent="TestDoorway"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, 0.2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestDoorway/RightPillar"]
+shape = SubResource("BoxShape3D_pillar")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestDoorway/RightPillar"]
+mesh = SubResource("BoxMesh_pillar")
+surface_material_override/0 = SubResource("StandardMaterial3D_door")
+
+[node name="Lintel" type="MeshInstance3D" parent="TestDoorway"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+mesh = SubResource("BoxMesh_lintel")
+surface_material_override/0 = SubResource("StandardMaterial3D_door")
+
+[node name="DoorLabel" type="Label3D" parent="TestDoorway"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+billboard = 1
+text = "DOORWAY: WILDS <-> TOWN"
+font_size = 32
+
+[node name="CameraHud" type="CanvasLayer" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="CameraHud"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -390.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 58.0
+grow_horizontal = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="CameraHud/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="CameraPresetLabel" type="Label" parent="CameraHud/PanelContainer/MarginContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Camera: CAM_WILDS_WIDE (28m, 58° FOV, -20°)"
+
+[node name="CameraRig" type="Node3D" parent="."]
+script = ExtResource("3_rig")
+hero_path = NodePath("../Hero")
+doorway_path = NodePath("../TestDoorway")
+status_label_path = NodePath("../CameraHud/PanelContainer/MarginContainer/CameraPresetLabel")
+
+[node name="MainCamera" type="Camera3D" parent="CameraRig"]
+current = true
+fov = 58.0
+
+[node name="PhantomCameraHost" type="Node" parent="CameraRig/MainCamera"]
+script = ExtResource("4_pchost")
+
+[node name="CamWildsWide" type="Node3D" parent="CameraRig" node_paths=PackedStringArray("follow_target")]
+transform = Transform3D(1, 0, 0, 0, 0.939693, 0.34202, 0, -0.34202, 0.939693, 0, 0, 0)
+script = ExtResource("5_pcam3d")
+priority = 20
+follow_mode = 6
+follow_target = NodePath("../../Hero")
+follow_offset = Vector3(0, 1.5, 0)
+spring_length = 28.0
+collision_mask = 1
+
+[node name="CamTownTight" type="Node3D" parent="CameraRig" node_paths=PackedStringArray("follow_target")]
+transform = Transform3D(1, 0, 0, 0, 0.961262, 0.275637, 0, -0.275637, 0.961262, 0, 0, 0)
+script = ExtResource("5_pcam3d")
+priority = 10
+follow_mode = 6
+follow_target = NodePath("../../Hero")
+follow_offset = Vector3(0, 1.5, 0)
+spring_length = 10.5
+collision_mask = 1
+
+[node name="TestBillboardActor" parent="." instance=ExtResource("6_bb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 4.5)
+
+[node name="TrainingDummy" parent="." instance=ExtResource("7_dummy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0, 4.5)
+
+[node name="VitalsHud" parent="." instance=ExtResource("8_vhud")]
+hero_path = NodePath("../Hero")

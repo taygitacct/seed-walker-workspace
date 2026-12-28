@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "timing": {
+    "light_hitstop_ms": 24,
+    "heavy_hitstop_ms": 65,
+    "break_bar_hitstop_ms": 120,
+    "input_buffer_ms": 140,
+    "coyote_time_ms": 120,
+    "ledge_mantle_height_m": 1.35,
+    "safe_fall_cushion_m": 14.0,
+    "dodge_iframe_ms": 220,
+    "parry_window_ms": 200,
+    "stagger_break_normal_sec": 2.5,
+    "stagger_break_boss_sec": 4.5,
+    "stagger_damage_mult": 1.35
+  },
+  "hero": {
+    "max_hp": 160,
+    "max_stamina": 100,
+    "stamina_regen_per_sec": 22.0,
+    "light_damage": 25,
+    "light_stamina_cost": 12,
+    "light_cooldown_sec": 0.34,
+    "heavy_damage": 48,
+    "heavy_stamina_cost": 28,
+    "heavy_cooldown_sec": 0.68,
+    "heavy_hold_threshold_sec": 0.32,
+    "attack_range_m": 2.35,
+    "attack_radius_m": 1.15,
+    "walk_speed_mps": 6.0,
+    "sprint_speed_mps": 9.5
+  },
+  "enemies": {
+    "geode_beetle": {
+      "id": "EN-B01",
+      "name": "Geode-Beetle",
+      "max_hp": 95,
+      "damage": 0,
+      "move_speed_mps": 3.2,
+      "windup_sec": 0.0
+    },
+    "basalt_stalker": {
+      "id": "EN-M01",
+      "name": "Basalt Stalker",
+      "max_hp": 100,
+      "damage": 35,
+      "move_speed_mps": 5.8,
+      "windup_sec": 0.65
+    },
+    "snag_jaw": {
+      "id": "EN-BS01",
+      "name": "Snag-Jaw",
+      "max_hp": 1800,
+      "damage": 40,
+      "move_speed_mps": 5.4,
+      "windup_sec": 0.85
+    }
+  },
+  "ai_rules": {
+    "detection_range_m": 14.0,
+    "detection_cone_deg": 110.0,
+    "proximity_hearing_m": 5.0,
+    "leash_distance_m": 28.0,
+    "leash_regen_pct_per_sec": 15.0,
+    "max_simultaneous_melee": 2
+  }
+}

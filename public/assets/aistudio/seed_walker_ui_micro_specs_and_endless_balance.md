@@ -20,7 +20,7 @@ Turns the optional *Vex* treasure-race courses (Act I canyon rail-runs, Act II *
      * **Ahead:** `▼ -1.42s` *(Emerald + downward chevron)*
      * **Matched:** `● ±0.05s` *(Cream/Pearl dot)*
      * **Behind:** `▲ +0.68s` *(Amber + upward chevron)*
-  4. **Personal Best (`PB`) Micro-Line:** Shows saved best split from `meta_save.json` (hidden on first attempt).
+  4. **Personal Best (`PB`) Micro-Line:** Shows saved best split from `meta_archive.json` (hidden on first attempt).
   5. **Ghost Visibility Toggle:** Mirrors `Options → Gameplay & Safety → Rival Race Ghost (On / Off)`.
 
 ### B. Ghost Behavior, Safety & Post-Race Horn Card
@@ -84,7 +84,7 @@ Lets players capture *Dream Snapshots* across all 3 Acts, *White Atrium*, and *L
 Completing the final two checklist bullets from `seed_walker_menus_options_and_autosave_plan.md` §5:
 
 ### A. `Loop 10+` *Countess* Stinger & Credits Replay UI (`Seed Archive → Echoes`)
-* **Visibility Rule:** Hidden (zero spoiler silhouette!) until **`countess_awakened == true`** in `meta_save.json` (earned after clearing *The White Atrium* on `Loop 10+`).
+* **Visibility Rule:** Hidden (zero spoiler silhouette!) until **`countess_awakened == true`** in `meta_archive.json` (earned after clearing *The White Atrium* on `Loop 10+`).
 * **Obsidian-Crimson Wax Row:**
   * `Replay Open Sky Ending` (`SC-51 → SC-52`)
   * `Replay "…E4" Post-Credits Stinger` (`SC-53 — The Countess has woken.`)

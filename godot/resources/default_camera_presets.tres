@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CameraPresetsResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/camera_presets.gd" id="1_cam_presets"]
+
+[resource]
+script = ExtResource("1_cam_presets")
+wilds_wide_distance = 28.0
+wilds_wide_fov = 58.0
+wilds_wide_pitch_deg = -20.0
+town_tight_distance = 10.5
+town_tight_fov = 42.0
+town_tight_pitch_deg = -16.0
+blend_duration_sec = 0.85
+yaw_offset_deg = 0.0

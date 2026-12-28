@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="HeroMovementConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/hero_movement_config.gd" id="1_cfg"]
+
+[resource]
+script = ExtResource("1_cfg")
+walk_speed = 6.0
+sprint_speed = 9.5
+ground_accel = 36.0
+ground_decel = 30.0
+air_accel = 14.0
+rotation_speed = 12.0
+jump_velocity = 8.4
+gravity = 20.0
+coyote_time_sec = 0.12
+jump_buffer_sec = 0.14
+mantle_max_height = 1.35
+mantle_forward_check = 0.72
+mantle_duration_sec = 0.22
+dodge_speed = 14.0
+dodge_duration_sec = 0.26
+dodge_iframe_sec = 0.22
+dodge_cooldown_sec = 0.45
+sprint_hold_threshold_sec = 0.24
+mouse_sensitivity = 0.004
+stick_look_speed = 2.6
+min_pitch_deg = -55.0
+max_pitch_deg = 20.0

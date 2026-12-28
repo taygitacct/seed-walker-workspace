@@ -408,7 +408,7 @@ export function GearImplantsSection({ onOpenDocument }: GearImplantsSectionProps
               Gear Socketing &amp; Colorblind-Safe Shapes
             </h3>
             <p className="text-xs text-slate-600 mt-0.5">
-              Town bench unsockets cleanly; wilds swaps shatter the old gem to save your item.
+              Town bench unsockets cleanly; wilds swaps return the old gem to your pack (never shatter).
             </p>
           </div>
 

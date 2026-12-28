@@ -85,7 +85,7 @@ Per Profile Slot (`user://saves/slot_0X/`):
 ### B3. Shop & Vendor `Buyback` Tab *(Accident Protection)*
 * Every vendor across all Acts (*Pick & Cloak Outfitters*, *Lux & Scrap Emporium*, *The Archive Exchange*, plus side-town & camp traders) includes a dedicated **`Buyback`** tab right beside `Buy` and `Sell`.
 * **Exact `100%` Price Refund:** Re-buy accidentally sold gear, ingredients, or relics for the **exact same `SM` / `CC` / `PS`** you received—zero "oops tax."
-* **Rolling Recovery Buffer:** Holds the last **`20` sold items** (persisted inside `seed_save.json` so you don't lose the safety net if you pause, quit, or auto-save right after selling!). Preserves exact affixes, sockets, dyes, and *Honed Polish* wear.
+* **Rolling Recovery Buffer:** Holds the last **`20` sold items** (persisted inside `live_save.json` so you don't lose the safety net if you pause, quit, or auto-save right after selling!). Preserves exact affixes, sockets, dyes, and *Honed Polish* wear.
 * **Instant `Undo Last Sale` + High-Rarity Guard:** Shows a brief one-click **`Undo`** button right after selling, and requires a short hold-to-sell guard (or Favorite lock) for **`Unique` / `Sovereign` / `Anchored`** gear.
 
 
@@ -121,7 +121,7 @@ Per Profile Slot (`user://saves/slot_0X/`):
 * **Jukebox / Sound Test (*The Flagon* Gramophone & `Seed Archive`):** Unlocks tracks automatically as you visit zones—play any Act I / II / III **5-stem adaptive cue** *(toggle stems live!)* and compare *Toby's* `D4–A4–F#4–E4` across all 3 eras.
 * **Steam Deck Sleep / Resume & Steam Cloud Sync Audit:**
   * On OS suspend/wake: cleanly mute-fade and re-sync audio stream buffers (no crackle!), **pause `10 min` wilds auto-save timer** and *Unseen-Sun* clock drift while suspended, and flush atomic writes on sleep trigger.
-  * **Steam Cloud Target Paths:** Sync `settings.json`, `meta_save.json`, `seed_save.json`, and `pre_migration_autosave/` safely per slot (skipping bloated transient caches).
+  * **Steam Cloud Target Paths:** Sync `settings.json`, `live_save.json`, `meta_archive.json`, and `pre_migration_autosave/` safely per slot (skipping bloated transient caches).
 
 ---
 

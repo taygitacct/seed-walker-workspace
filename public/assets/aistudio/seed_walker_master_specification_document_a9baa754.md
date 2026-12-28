@@ -63,7 +63,7 @@
 
 ### A. Active Inventory & Data-Cube Carryover Rules
 * **Automatic Carryover (0 Slot Cost):** **16 Equipped Gear Slots** (6 Armor + 2 Weapons + 8 Jewelry: 4 rings, amulet, 2 trinkets, charm — plus active Transmog look), **11 installed Body Implants** (*Resonance Load* rules), highest Vehicle Core (auto-scales to Drill-Tank underground until surface fuel is reached), and P.I.P. Core Memory (blueprints, learned recipes & Loop count). See **`seed_walker_gap_audit_gear_slots_and_implants.md`**.
-* **Active Backpack Grid:** **12 Base Slots** (upgradeable to **24 Slots** via *Subspace Straps* from the Engineer lineage). Stacks cap at 99 for raw materials/food; gear takes 1 slot.
+* **Split Bag & Carryover Grid:** **`36`-slot Field Bag** during active play; **`12 Base Slots`** (upgradeable to **`24 Slots`** via *Subspace Straps* from the Engineer lineage) applies **only to the Migration Pack** at the Act III finale. Stacks cap at **`999` raw materials / `99` food & consumables / `1` gear**.
 * **Data-Cubes (Item Compression):**
   * *Mk. I Brass Cube (Act I):* Holds 16 stacks of raw materials (requires Bram's anvil to decompress).
   * *Mk. II Alloy Cube (Act II):* Holds 12 items of any type (no nesting).

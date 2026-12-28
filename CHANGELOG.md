@@ -8,6 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed — Step 0.4 Atomic Save & Canon Clash Cleanup
+* Finished syncing remaining `meta_save.json` / `seed_save.json` mentions to atomic **`live_save.json`** + Migration-only **`meta_archive.json`** (keeping locked `pre_migration_autosave`) across `seed_walker_menus_options_and_autosave_plan.md`, `ARCHITECTURE.md`, `seed_walker_pre_godot_todo_and_staples_plan.md`, `seed_walker_ui_cross_act_matrix.md`, `seed_walker_ui_micro_specs_and_endless_balance.md`, and `seed_walker_ui_ux_and_pip_guide_spec.md`.
+* Fixed last drifted canon lines: `seed_walker_master_specification_document_a9baa754.md` stacks (`999` raw / `99` food / `1` gear + `36`-slot Field Bag vs. `12–24` Migration Pack), `GearImplantsSection.tsx` (wilds gem swap returns old gem, never shatters), and *Static Tempest* unlock (`Loop 4+`) in `canonData.ts`, `audioData.ts`, `livingDialogueData.ts`, and `seed_walker_act_iii_moon_finale_script_1fa6fc5b.md`.
+
 ### Changed — Step 0.1 Build Decisions (`BUILD_PROGRESS.md` & Godot `4.7.2`)
 * Created `BUILD_PROGRESS.md` recording the locked decision sheet from `GEMINI_BUILD_GUIDE.md` (recommendations accepted): **Godot `4.7.2` (standard build)**, **GDScript only** for the vertical slice, **`~5 × 5 km`** Act I map *(origin shifting dropped for now)*, **`36`-slot Field Bag** *(`12–24` limit applies only to Migration Pack)*, simple place/remove building in slice, ranged family deferred until after the slice, one preset hero in slice, single-player only, grey-box first + 1 full outfit sprite/voxel test, **`12–15 hrs` Loop 1 / `6–8 hrs` repeats**, and balance targets (`climb 0.85 / matched 1.2 / overpowered 1.8 / boss 1.05`).
 * Synced `AGENTS.md`, `CANON_GLOSSARY.md`, and added a slice-override header to `public/assets/aistudio/seed_walker_godot4_technical_plan.md`. Left `novel/`, `public/assets/novel/`, and `src/` untouched.

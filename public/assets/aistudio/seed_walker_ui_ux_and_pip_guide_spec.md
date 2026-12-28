@@ -71,7 +71,7 @@ Every interface and interaction in *Seed-Walker* reinforces four player feelings
   * **`Transmog`** — *AQ3D*-style Wardrobe Archive, **Dye Vials**, *Achievement Titles*, and **Emote Wheel** config
 
 ### C. Hubs, Crafting, Appraisal, Cooking & *Outer Wilds* Rumor Map
-* **Vendor & Forge (`Pick & Cloak` / `Bram`):** *Monster Hunter*-style material checklist + live mannequin preview + clear **`Flat Basic`** vs. **`Scaled Luxury`** currency tags + dedicated **`Buyback` tab** (`100%` exact refund, last **`20`** sold items persisted in `seed_save.json`, instant **`Undo Last Sale`** prompt, and hold-to-sell guard on `Unique / Sovereign / Anchored` gear!). *Bram*'s Anvil displays two unmistakable actions: **`Free Patch → 50%`** beside **`Honed Polish → 100% (+5% Edge)`**.
+* **Vendor & Forge (`Pick & Cloak` / `Bram`):** *Monster Hunter*-style material checklist + live mannequin preview + clear **`Flat Basic`** vs. **`Scaled Luxury`** currency tags + dedicated **`Buyback` tab** (`100%` exact refund, last **`20`** sold items persisted in `live_save.json`, instant **`Undo Last Sale`** prompt, and hold-to-sell guard on `Unique / Sovereign / Anchored` gear!). *Bram*'s Anvil displays two unmistakable actions: **`Free Patch → 50%`** beside **`Honed Polish → 100% (+5% Edge)`**.
 * **Orin's Appraisal Desk:** *Diablo 1* face-down wax-sealed parcels (`Free P.I.P. Slow Scan` vs. `Instant Batch ID`) flipping with rarity-matched Soundscape stings.
 * **Cooking (`Town Kitchen` vs. `Wilds Campfire`):** Wilds shows a compact **`Basic Cap · ×1`** card with instant **`Let It Cool`**. Town Kitchen / Anchor Terrace adds the **Cooking Pot slot**, **Tin Blend refresh**, `Plain → Sovereign` rarity bar, and **`Lock In`** (optional warm circular timing ring synced to hearth audio!).
 * **Diegetic Dungeon Gate Consoles (`G-A / G-B / G-C / G-D`):** Monumental threshold dial UI exposing **4 knobs** (`Difficulty` · `Depth` · `Weather Drift` · `Era-Shift`) plus loot-odds preview & *Wax & Wane* `Climb / Plateau` chevron.
@@ -102,7 +102,7 @@ Because *Seed-Walker*'s Act III **Seed Migration** wipes bases/chests while keep
 
 ### Backlog Hook: Out-of-Game Menus & Auto-Save System *(Next Design Pass)*
 * **Title / Landing Screen & Out-of-Game Options Menu** (will house: *Safe Packing Mode* toggle, *P.I.P. Dwell Duration*, *Reduced Rain/Flash*, *Own/Ally Buff VFX* sliders, *Colorblind Shapes*, *Key Rebinds*, and *UI Scale*).
-* **Auto-Save & Checkpoint Architecture** (`meta_save.json` vs. `seed_save.json` vs. locked `pre_migration_autosave` slot + manual safe-exit save rules inside hubs, dungeons & *Migration Console*).
+* **Auto-Save & Checkpoint Architecture** (`live_save.json` atomic commit + `meta_archive.json` at Migration + locked `pre_migration_autosave` slot + manual safe-exit save rules inside hubs, dungeons & *Migration Console*).
 
 ---
 
@@ -158,5 +158,5 @@ Ready to wire cleanly once real `24 km` maps and procedural dungeons are authore
 
 ## 8. NEXT DESIGN LOOPS
 * **Out-of-Game Menus:** Title / Continue / Seed Archive / Options Menu (housing *Safe Packing Mode*, *P.I.P. Dwell*, VFX & accessibility sliders).
-* **Auto-Save & Checkpoint Architecture:** Full spec for `meta_save.json`, `seed_save.json`, `pre_migration_autosave`, and safe quit-resume handling.
+* **Auto-Save & Checkpoint Architecture:** Full spec for `live_save.json`, `meta_archive.json`, `pre_migration_autosave`, and safe quit-resume handling.
 * **Additional UI Mockups (Optional Next Batch):** *Chrono-Pause* ring + *Calder Vail* Override, Dual-Tab *Atlas + Outer Wilds Rumor Map*, and *Bram*'s Forge / *Orin*'s Appraisal Desk.

@@ -348,7 +348,7 @@ export const ACT1_ENEMY_LORE: NamedEnemyLore[] = [
   {
     name: 'Over-Indexed',
     tier: 'elite',
-    location: 'Loop 2+ Static Tempest',
+    location: 'Loop 4+ Static Tempest',
     species: 'Leak-Wraith',
     lore: 'Corrupted cache fragment caught between eras near Sub-Level B pipes.',
     signatureBeat: '1-frame Present/Future silhouette flicker; boosted Unique odds.',

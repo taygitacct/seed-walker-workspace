@@ -178,7 +178,7 @@ When players forge the **Chrono-Key** across multiple loops and unlock the **tri
 * **`0 m → +80 m` (*Crater-01 Outpost & Launch-Deck Zero*):** *Zero-G Flagon*, *Quiet Orbit Pods*, *Archive Exchange*, *Archivist Zero's Sanctum*, **Bay-88**, and titanium launch rails housing **`SECTOR 01 — ORBITAL CAP`**.
 * **`+80 m → +260 m` (*The Hydro-Dome & Seed Engine Monolith*):** Cracked geodesic sphere with zero-G mushroom soil spheres completing the **Living Cooling Circuit** (*Spore-Mire → Canopy-Roofs → Hydro-Dome*) above the obsidian monolith.
 * ***Layer 0* (*The White Atrium*, Loop 3+):** Infinite pearl-white tile, zero dust/humidity, wireframe tri-circle arches framing miniature **Past / Present / Future** prisms.
-* ***Era-Shift* & Loop 2+ Weather:** *Past* bolts oak tavern furniture onto lunar steel · *Present* wraps rings in New Babel neon racks · *Future* reveals raw data-frames. Loop 2+ brings **Humid Drift** (warm tropical condensation dripping off brushed gold plating) & **Static Tempest** over the *Sea of Static*.
+* ***Era-Shift* & Displaced Weather:** *Past* bolts oak tavern furniture onto lunar steel · *Present* wraps rings in New Babel neon racks · *Future* reveals raw data-frames. Loop 2+ brings **Humid Drift** (warm tropical condensation dripping off brushed gold plating); **Static Tempest** unlocks **`Loop 4+`** over the *Sea of Static*.
 
 ### Three Monumental Act III Dungeon Thresholds (`G3-A` / `G3-B` / `G3-C`)
 | Gate ID & Name | Sector | Diegetic Console Prop | Signature Boss | Story Reveal & Loot Hook |

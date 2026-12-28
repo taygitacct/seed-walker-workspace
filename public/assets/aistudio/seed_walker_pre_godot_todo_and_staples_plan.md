@@ -9,7 +9,7 @@
 
 ## 1. ALREADY LOCKED & PROTECTED *(DO NOT RE-SPEC)*
 * **Auto-Save Cadence & Sanity Checks:** `10 min` wilds timer (reset by checkpoints), safe-zone/town entry (`45–60s` cooldown), dungeon enter/exit, mini-boss/dungeon boss thresholds, pre-world-boss ring, debounced post-shop save, locked `pre_migration_autosave`, and First-Time Migration Warning Gate (`seed_walker_menus_options_and_autosave_plan.md`).
-* **Shop `Buyback` Tab:** Exact `100%` refund, `20`-item persisted buffer in `seed_save.json`, instant `Undo Last Sale`, hold-to-sell guard on `Unique / Sovereign / Anchored` gear.
+* **Shop `Buyback` Tab:** Exact `100%` refund, `20`-item persisted buffer in `live_save.json`, instant `Undo Last Sale`, hold-to-sell guard on `Unique / Sovereign / Anchored` gear.
 * **UI/UX Shell & P.I.P. Guide:** Hybrid A+B HUD, Live Paper-Doll Stage, *Lantern-Line & Visor Compass* guide, all-acts skin matrix (`UI-1`–`UI-14`).
 
 ---

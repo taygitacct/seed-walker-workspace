@@ -397,7 +397,7 @@ export const ACT3_SOUNDSCAPE_CUES: SoundscapeCue[] = [
     zone: 'The Sea of Static (−60 m → 0 m)',
     palette: 'Liquid-crystal granular shimmer, sunken rack hum, celesta buoys',
     stems: 'T0-B1 merges Toby’s hum, Tobias’s whistle & buoy ping into full D4–A4–F#4–E4 chord',
-    evolution: 'Loop 3+ Static Tempest whips crackling amber-cyan mirror lightning across basin.',
+    evolution: 'Loop 4+ Static Tempest whips crackling amber-cyan mirror lightning across basin.',
   },
   {
     id: 'act3-wilds-hydro',

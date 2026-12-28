@@ -491,7 +491,7 @@ export const DISPLACED_WEATHER_STATES: DisplacedWeatherState[] = [
   },
   {
     name: 'Static Tempest',
-    unlock: 'Loop 3+',
+    unlock: 'Loop 4+',
     visual: 'Amber/cyan lightning flickers and crackling ozone static fog.',
     effect: 'Raises Cursed/Volatile & Unique relic drop rates; triggers Echo-Vex alerts.',
   },

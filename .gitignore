@@ -7,9 +7,10 @@ coverage/
 .env*
 !.env.example
 
-# Godot 4.3+ (.NET)
+# Godot 4.7+ (standard) & legacy .NET caches
 .godot/
 godot/.godot/
+godot/*.exe
 .mono/
 godot/.mono/
 godot/export_presets.cfg

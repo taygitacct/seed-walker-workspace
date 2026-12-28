@@ -79,8 +79,8 @@ Companion Novel (novel/*.md)
 * **World Scale:** `24 km × 24 km` basin (`-120 m → +220 m` verticality) via **`1 km × 1 km` Origin-Shifting sectors** (`OriginShiftManager.cs`), zero float jitter.
 * **Rendering:** Hybrid 2.5D — `godot_voxel` terrain + Y-billboard normal-mapped `Sprite3D` (`Shadows Only` proxy capsule) + full-transform 3D voxel `.glb` vehicles (no peeking pilot).
 * **Persistence (`user://saves/slot_0X/`):**
-  * `meta_save.json` *(permanent across Loops)*
-  * `seed_save.json` *(current Seed + `Buyback` 20-item buffer + Seed-local Town Investments)*
+  * `live_save.json` *(single atomic commit with monotonic `commit_version` — complete live character + active Seed + `Buyback` 20-item buffer + Seed-local Town Investments)*
+  * `meta_archive.json` *(permanent cross-loop archive promoted only at Seed Migration)*
   * `pre_migration_autosave/` *(locked snapshot captured before Act III Seed Migration)*
   * `backups/` *(rolling 3-copy atomic write ring)*
   * `settings.json` *(global 5-tab Options, synced for Steam Cloud)*

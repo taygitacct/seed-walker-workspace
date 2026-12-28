@@ -192,7 +192,7 @@ public sealed class AutoSavePolicy {
     public bool SkipWhenDeadOrInvalidState { get; init; } = true;
 }
 
-// ShopBuybackEntry — persisted inside seed_save.json (max 20 items, 100% exact refund)
+// ShopBuybackEntry — persisted inside live_save.json (max 20 items, 100% exact refund)
 public sealed record ShopBuybackEntry(
     string ItemInstanceJson,
     int RefundAmount,
