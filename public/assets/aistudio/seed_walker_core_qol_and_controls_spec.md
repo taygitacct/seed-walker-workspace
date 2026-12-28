@@ -7,34 +7,40 @@
 
 ---
 
-## 1. CANONICAL CONTROLS & INPUT MAP *(Resolves Tech Plan vs. UI/UX Conflict)*
+## 1. CANONICAL CONTROLS & INPUT MAP *(Single-Page Conflict-Free Reference)*
 
-This table is the **single source of truth** mirrored across `Godot 4 Tech Plan`, `UI/UX & P.I.P. Guide`, and `InputRouter.gd`. Players can rebind every action in **Options → Controls & Input**.
+This table is the **single source of truth** mirrored across `Godot 4 Tech Plan`, `UI/UX & P.I.P. Guide`, `CANON_GLOSSARY.md`, and `InputRouter.gd`. Players can rebind every action in **Options → Controls & Input** *(and swap `A` Interact ↔ `Space/A` Jump preset anytime)*.
 
 | Action ID (`InputRouter`) | Keyboard / Mouse Default | Controller / Steam Deck Default | Purpose & Notes |
 | :--- | :--- | :--- | :--- |
-| **`move`** | `WASD` | Left Stick | Smooth camera-relative movement |
+| **`move`** | `WASD` | Left Stick | Smooth camera-relative movement (`L3` toggle Sprint) |
 | **`camera_look`** | Mouse / `Right-Drag` *(free in Action Aim)* | Right Stick | Orbit / look; soft lock dampens drift |
-| **`primary_strike`** | `LMB` | `X` *(Square)* | Basic weapon / tool combo |
-| **`skill_1`–`skill_4`** | `1` · `2` · `3` · `4` | `Y`/`B` combo or Hold `LT` + Face *(configurable)* | 4 active weapon/vehicle skills |
+| **`primary_strike`** | `LMB` *(tap)* | **`X`** *(Square)* | Basic weapon / tool combo · *Build Mode:* **Remove Block** |
+| **`heavy_attack`** | `Hold LMB` *(or `MMB`)* | **`Y`** *(Triangle)* | Charged heavy strike / shield-breaker · *Build Mode:* **Place Block** |
+| **`block_parry`** | **`RMB`** *(hold / tap)* | **`LB`** *(hold / tap)* | Hold = **Block**, Tap = **Parry** *(Shield / weapon guard)* |
+| **`offhand_pulse`** | **`Z`** | **`LT + LB`** | Triggers **Off-Hand / Era-Lantern** active trait |
+| **`skill_1`–`skill_4`** | `1` · `2` · `3` · `4` | **Hold `LT` + `X / Y / A / B`** | Clean modifier layer — zero clash with Interact or Dodge! |
 | **`target_cycle`** | `Tab` | `R3` | Cycles `AQ3D` soft lock target |
-| **`jump_grapple`** | `Space` | `A` *(Cross)* | Jump; taps grapple near anchors |
-| **`dodge`** | `Shift` | `B` *(Circle)* | Step-dodge w/ i-frames *(toggle/hold Sprint)* |
-| **`interact`** | **`E`** | **`Y`** *(Triangle)* | Universal talk / doors / stations / *Sit-Chat-Share* |
-| **`hearth_spool_draw`** | **`Q`** | **`LB`** | Emergency **Hearth-Spool / Mint-Coil / Pulse-Tin** burst |
-| **`chrono_pause`** | **`F`** | **`RB`** | Tactical **`Chrono-Pause`** slow-mo ring (`1.0 → 0.08`) |
+| **`interact`** | **`E`** | **`A`** *(Cross — bottom button)* | Universal talk / doors / stations / pickups *(context confirm)* |
+| **`jump_grapple`** | `Space` | **`Hold A`** *(or `B`-swap preset)* / auto-grapple | Jump; taps grapple near anchors *(separate dedicated Jump option in Controls!)* |
+| **`dodge`** | `Shift` | **`B`** *(Circle)* | Step-dodge w/ i-frames *(hold = Sprint; menu Back)* |
+| **`hearth_spool_draw`** | **`Q`** | **`RB`** | Emergency **Hearth-Spool / Mint-Coil / Pulse-Tin** burst |
+| **`chrono_pause`** | **`F`** | **`RT`** | Tactical **`Chrono-Pause`** slow-mo ring (`1.0 → 0.08`) |
 | **`era_shift_pulse`** | **`R`** | **`D-Pad Left`** | Active **Era-Shift** (*Past / Present / Future*) toggle |
+| **`build_mode_toggle`** | **`B`** *(`Scroll` rotate, `Ctrl+Z` undo)* | **`D-Pad Right`** *(`LB/RB` rotate, Hold = Undo)* | Enters **Act I Build Mode** (`10–15` starter block palette) |
+| **`quick_food_tonic`** | **`X`** *(or `5`)* | **`D-Pad Down`** *(in combat/wilds)* | Consumes slotted **Food / Tonic / Remedy** immediately |
 | **`vehicle_transform`** | **`V`** | **Hold `Select / View`** | Morphs Hero into **Drill-Tank / Hydro-Sub / Airship / Starfighter** |
-| **`pip_guide`** | **`G`** *(+ Hover Dwell / Double-Click on P.I.P.)* | **`D-Pad Up`** | Summons **P.I.P. Lantern-Line & Visor Compass** |
-| **`dialogue_log`** | **`L`** *(or box icon)* | **`D-Pad Down`** *(while talking)* | Opens scrollable **Transcript / History** |
-| **`menu_inventory`** | **`I`** | `View / Back` *(Quick Tab)* | Opens **Bag (`Pack` + `Data-Cubes`)** |
+| **`pip_guide`** | **`G`** *(+ Hover Dwell / Double-Click on P.I.P.)* | **`D-Pad Up`** *(Hold = Snapshot)* | Summons **P.I.P. Lantern-Line & Visor Compass** |
+| **`dialogue_log`** | **`L`** *(or box icon)* | **`D-Pad Down`** *(while talking)* | Opens scrollable **Transcript / History** (`150` lines) |
+| **`race_restart`** | **`Backspace`** *(near gate)* | **Hold `Menu / Start`** *(near gate)* | Instant race retry — **separated from `R` Era-Shift!** |
+| **`menu_inventory`** | **`I`** | `View / Back` *(Quick Tab)* | Opens **Bag (`Field Bag` + `Migration Pack` + `Data-Cubes`)** |
 | **`menu_character`** | **`C`** | *Quick Tab / Shoulder Cycle* | Opens **Live Paper-Doll Stage (`16` Gear + `11` Implants + `Transmog`)** |
 | **`menu_journal`** | **`J`** | *Quick Tab* | Opens **Journal (`Active Quests / Contracts`)** + **Rumor Ledger** toggle |
 | **`menu_craft`** | **`K`** | *Quick Tab* | Opens **Field / Station Craft** view |
-| **`menu_map`** | **`M`** | `D-Pad Right` / *Quick Tab* | Opens **`24 km` Atlas & Way-Lanterns** |
+| **`menu_map`** | **`M`** | *Quick Tab* | Opens **`12–16 km` Atlas & Way-Lanterns** |
 | **`pause_menu`** | **`Esc`** | **`Menu / Start`** | Opens Pause Menu (Save status, Options, Unstuck) |
 
-*Note:* The **Hybrid A+B micro-strip** at the bottom of the HUD displays **`Bag [I]` · `Gear [C]` · `Craft [K]` · `Journal [J]` · `Map [M]` · `P.I.P. [G]`** — matching this exact table 100%.
+*Note:* The **Hybrid A+B micro-strip** at the bottom of the HUD displays **`Bag [I]` · `Gear [C]` · `Craft [K]` · `Journal [J]` · `Map [M]` · `Build [B]` · `P.I.P. [G]`** — matching this exact table 100%. **Controller Pad Test Gate:** Validate this full layout on a physical Xbox/Steam Deck pad *before* writing `InputRouter.gd`!
 
 ---
 

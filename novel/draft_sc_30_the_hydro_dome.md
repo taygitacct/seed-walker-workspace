@@ -18,7 +18,7 @@ A cracked geodesic dome arched huge overhead, patched clumsily with strips of go
 
 Between the floating spheres drifted two **Zero-G Spore-Drifters**—soft luminous mushroom jellies trailing silky ribbons, bouncing lazily off the curved panes like slow lanterns—while an origami-white **Orbital Tern** perched crooked inside a flickering overhead sunlamp.
 
-“Aw geez,” P.I.P. muttered, tilting slowly until it hovered completely upside down over Gamer’s left shoulder. “Gravity barely clocked in up here. Look at my fins—I feel like a minnow in a jar.”
+“Oof, dizzy,” P.I.P. muttered, tilting slowly until it hovered completely upside down over Gamer’s left shoulder. “Gravity barely clocked in up here. Look at my fins—I feel like a minnow in a jar.”
 
 Gamer clipped a magnetic tether off the railing onto their belt before stepping onto the narrow glass bridge. One careless push off the steel rim and you floated ten yards into someone’s fern patch.
 

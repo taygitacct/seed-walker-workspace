@@ -33,7 +33,7 @@
 | **Dispatcher** | Maren Silt-Weaver | Dispatcher Maren | Relay-Keeper M.R.N.-09 |
 
 * **Protagonist:** *The Unlisted Seed-Walker* (novel name: **Gamer**, `they/them`); **3 somatic memory flashes** on **Loop 1 only**.
-* **Companion:** **P.I.P.** (*Personal Index Pod*) — earnest, sweet-natured AI (*Butters*-inspired); fairy-lantern → cyan HUD drone → orbital drone → dual-halo *Unbound* rig.
+* **Companion:** **P.I.P.** (*Personal Index Pod*) — earnest, sweet-natured, slightly flustered AI with original warm quirks; fairy-lantern → cyan HUD drone → orbital drone → dual-halo *Unbound* rig.
 * **Antagonists:** **Calder Vail (*The Architect*)** — trademark **Golden Spectacles** relay, Loop 1→6+ escalation, Vex's unwitting golden tether. **The Countess** — Loop 10+ post-credits trigger (*"The Countess has woken."*).
 
 ---
@@ -45,11 +45,14 @@
 | **Currencies** | Act I: **`Sun-Marks (SM)`** · Act II: **`Cred-Chips (CC)`** · Act III: **`Prism-Scrip (PS)`** |
 | **Spool Evolution** | **`Hearth-Spool`** (`Tin Blends`) → **`Mint-Coil`** (`Spice Pods`) → **`Pulse-Tin`** (`Vapor Cores`) → **`Prism-Tin`** (`L6+`) |
 | **Resource Pools** | **`HP` · `MP` · `ST` · `CHR`** — **strictly separated** |
-| **Carryover Slots** | **`16` Equipped Gear** (`6` Armor + `2` Weapons + `8` Jewelry) + **`11` Body Implants** + **`12–24` Active Backpack** + **`Mk. I–IV` Data-Cubes** (non-nesting) |
-| **Vehicle Morph** | *Drill-Tank* → *Hydro-Sub / Airship* → *Starfighter / Rocket Mech* (full transformation `.glb`, no peeking pilot) |
-| **Zero-Punishment Locks** | No lethal starvation · Gear never breaks (`50%` Free Patch / `100%` Honed Polish) · Shop **`Buyback` tab** (`20` items, `100%` refund) · First-Time Migration Pause + locked **`pre_migration_autosave`** · Free Way-Lantern warp + **`Way-Knot`** dungeon recall |
-| **Auto-Save Cadence** | `10 min` wilds timer (reset on checkpoint) · Town/safe zone (`45–60s` cooldown) · Dungeon enter/exit · Mini-boss/boss threshold · Pre-world-boss ring (`2 min` cooldown) · Debounced post-shop (`1.5s`) |
-| **Canonical Keybinds** | `E/Y` Interact · `Q/LB` Hearth-Spool · `F/RB` Chrono-Pause · `R/D-Pad Left` Era-Shift · `V/Hold Select` Vehicle · `G/D-Pad Up` P.I.P. Guide · `L/D-Pad Down` Dialogue Log · `1–4` Skills · `Tab/R3` Target · `I/C/J/K/M` Menus |
+| **World & Hero Render** | Act I **`~5 × 5 km` playable basin** *(no origin shifting for now)* · **Grey-box first** *(test 1 full outfit as sprites & as voxel model)* · **Godot `4.7.2` (standard build), GDScript only for slice** *(see `BUILD_PROGRESS.md`)* |
+| **Carryover & Split Bag** | **`16` Equipped Gear** + **`11` Body Implants** + **`36`-slot Field Bag** *(play)* / **`12–24` Migration Pack** *(finale only)* + **`Mk. I–IV` Data-Cubes** · Stacks: **`999` raw / `99` food / `1` gear** |
+| **Save & Options Locks** | **Atomic `live_save.json`** *(single `commit_version`)* + **`meta_archive.json`** at Migration + locked **`pre_migration_autosave`** · **`5-tab` Options** · Lossless wilds gem swap (returns to pack) · ***Static Tempest* `Loop 4+`** |
+| **Weapon Families (`7`)** | Heavy Blade, Dual Daggers, Polearm, Wrench-Hammer, Crystal Focus, **Ranged (Bow / Bolt-Launcher / Thrown — deferred until after the slice)**, Shield / Era-Lantern |
+| **Vehicle Morph** | *Drill-Tank* *(2-min loaner in Hour 1!)* → *Hydro-Sub / Airship* → *Starfighter / Rocket Mech* (full transformation `.glb`, no peeking pilot) |
+| **Zero-Punishment Locks** | No lethal starvation · Gear never breaks (`50%` Free Patch / `100%` Honed Polish) · Shop **`Buyback` tab** (`20` items, `100%` refund) · First-Time Migration Pause · Free Way-Lantern warp + **`Way-Knot`** recall |
+| **Auto-Save Cadence** | `10 min` wilds timer (`live_save.json`, reset on checkpoint) · Town/safe zone (`45–60s` cooldown) · Dungeon enter/exit · Mini-boss/boss threshold · Pre-world-boss ring (`2 min` cooldown) · Debounced post-shop (`1.5s`) |
+| **Canonical Keybinds** | `E/A` Interact · `LMB/X` Strike · `Hold LMB/Y` Heavy · `RMB/LB` Block/Parry · `Z/LT+LB` Off-Hand · `1–4 / LT+Face` Skills · `Q/RB` Hearth-Spool · `F/RT` Chrono-Pause · `R/D-Pad L` Era-Shift · `B/D-Pad R` Build Mode · `X/D-Pad D` Quick Food · `V/Hold Select` Vehicle · `G/D-Pad U` P.I.P. · `L` Log · `Backspace/Hold Menu` Race Restart · `I/C/J/K/M` Menus |
 
 ---
 

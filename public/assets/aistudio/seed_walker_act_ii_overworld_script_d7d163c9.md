@@ -19,7 +19,7 @@ With a hiss of steam, the Drill-Tank plates fold back into the Hero’s backpack
 
 **P.I.P.**
 *(relieved, stretching happily)*
-Well gosh—a real sky! I'm so proud of us! Do you have any idea how itchy that fairy disguise was? Welcome to the **Culture Layer**, Hero. Centuries of human history and fiction, all mashed into one server. Aw geez, try not to stare at the dragon on the billboard—he's working very hard!
+Well gosh—a real sky! I'm so proud of us! Do you have any idea how itchy that fairy disguise was? Welcome to the **Culture Layer**, Hero. Centuries of human history and fiction, all mashed into one server. Oh, sparks—try not to stare at the dragon on the billboard—he's working very hard!
 
 The camera sweeps up past the Hero’s wide-eyed face: neon skyscrapers sit shoulder-to-shoulder with medieval stone keeps, monorails weave through floating crystal arches, and a massive **World Boss health bar** pulses faintly over the distant ocean horizon.
 

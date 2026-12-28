@@ -17,7 +17,7 @@ To make the 60-second **Seed Migration** climax on the Moon tense without frustr
 ### 2. The Active Backpack (Fixed Slot Grid)
 *   **Base Capacity (Loop 1 → Loop 2):** **12 Active Slots** (Hotbar + Pack).
 *   **Upgradeable Capacity:** Finding *Subspace Straps* or beating optional World Bosses expands this up to **24 Slots** max by Loop 3+.
-*   **Stack Limits:** Raw ores/food cap at **99 per slot**; high-tier crafted gear/relics take **1 full slot each**.
+*   **Stack Limits:** Raw materials & ores cap at **`999` per slot**; food/consumables cap at **`99` per slot**; gear/relics/cubes take **`1` full slot each**. *(During exploration, the **Field Bag** holds `36–48` slots; the curated **`12–24` slot Migration Pack** governs Act III carryover!)*
 *   **The "Locked Bank" Rule:** All chests, storage vaults, mannequins, and base blocks in your old Seed are **wiped** when the gate closes (though your abandoned base has a small chance to spawn in a future Seed as a glitched **Time-Echo Ruin** you can raid).
 
 ### 3. Data-Cubes (Item Compression Mechanic)
@@ -36,7 +36,7 @@ Because 12–24 slots is tight for a multi-hour crafting game, players can craft
 These lines trigger dynamically based on the player's **Loop Count** and **what they carried through the Migration Gate**.
 
 ### P.I.P. (Your AI Drone)
-*   **Loop 1 (First Drop):** *"Oh gosh—seed integrity at 98%, basically an A-plus! Good news: you just mined your first upgrade. Aw geez, bad news: there's a ceiling above us."*
+*   **Loop 1 (First Drop):** *"Oh gosh—seed integrity at 98%, basically an A-plus! Good news: you just mined your first upgrade. Tiny snag, though: there's a ceiling above us."*
 *   **Loop 2 (Standard):** *"Seed integrity at 99%... wait a minute! Why are my sensors tingling like déjà vu? Oh biscuits—new Seed, same dirt! Heck of a day to start fresh, huh? At least you remembered to pack the good boots this time."*
 *   **Loop 2 (Carrying Act III Moon Gear):** *"Well gosh—why does my scanner say you're holding a Lunar Plasma Pickaxe inside a Level 1 mud cave? Are we cheating? I feel like we're cheating... sorry, Mr. Cave!"*
 *   **Loop 3+ (The Architect's Clues):** *"Three cycles, pal. Same Sun-Ore, slightly sharper edges. Whoever's rewriting these Seeds isn't just resetting us—they're testing us. Good thing we stick together, huh?"*
@@ -97,7 +97,7 @@ The **Displaced Weather System** reinforces the sensation that time is slipping 
 | **Humid Drift** | Rising steam vapor, glistening wet stone, warm mist beams | Subtle damp-step audio; minor +stamina regen in caverns |
 | **Misplaced Monsoon** | Diagonal warm downpour, puddle ripples, roaring rock-vent rain | Reduced sight range; boosts water/storm dungeon affixes & rare fish/spore spawns |
 | **Gale Squall** | Horizontal mist, swaying hanging lamps, splashing ceiling fissures | Stronger knockback/wind sway; exposes cracked ceiling shafts and secret loot glints |
-| **Static Tempest** *(Loop 3+)* | Amber/cyan lightning flickers, crackling ozone static | Higher *Cursed / Volatile* & *Unique* relic roll chance; boosts Echo-Vex glitch alerts |
+| **Static Tempest** *(Loop 4+ / `>125%` Beacon)* | Amber/cyan lightning flickers, crackling ozone static | Higher *Cursed / Volatile* & *Unique* relic roll chance; boosts Echo-Vex glitch alerts |
 
 ### Open Tuning Decisions
 - [ ] Decide weather cycle duration (per real-time minutes vs. per dungeon/hub transition).

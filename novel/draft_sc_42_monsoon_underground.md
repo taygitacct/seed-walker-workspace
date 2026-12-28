@@ -62,7 +62,7 @@ Gamer turned in the drumming downpour, gaze dropping to the **empty needleless c
 
 Vex laughed—short, clipped, spooked beneath the swagger. “*Last time?* We haven’t met, mole-rat! Who’s keeping the stopwatch on you?”
 
-“Aw geez,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
+“Oh, pebbles,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
 
 Vex didn’t smile. Their eyes swept Gamer’s battered **24-slot Subspace Strap**, the cracked visor, the calm certainty across Gamer’s shoulders. They stepped half a pace sideways onto dry cobble, testing the angle as if waiting for Gamer to flinch. Gamer didn’t.
 

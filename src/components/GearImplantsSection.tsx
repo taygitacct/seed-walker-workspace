@@ -482,7 +482,7 @@ export function GearImplantsSection({ onOpenDocument }: GearImplantsSectionProps
           <div className="border-t border-slate-200 pt-3 space-y-2 text-xs text-slate-600">
             <p>
               <span className="font-semibold text-slate-900">Town vs. Wilds:</span>{' '}
-              Unsocketing at Bram / Bridget / UNIT-88 is lossless; swapping in the wilds shatters the old gem to protect your gear.
+              Unsocketing at Bram / Bridget / UNIT-88 is lossless; swapping in the wilds returns the old gem to your pack (blocked safely if full).
             </p>
             <p>
               <span className="font-semibold text-slate-900">3-to-1 Merging:</span>{' '}

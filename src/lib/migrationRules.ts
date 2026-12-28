@@ -11,8 +11,12 @@ export interface PackItem {
   compressedCount?: number;
 }
 
-export const BASE_BACKPACK_SLOTS = 12;
-export const MAX_BACKPACK_SLOTS = 24;
+export const FIELD_BAG_BASE_SLOTS = 36;
+export const FIELD_BAG_MAX_SLOTS = 48;
+export const RAW_MATERIAL_STACK_CAP = 999;
+export const CONSUMABLE_STACK_CAP = 99;
+export const BASE_BACKPACK_SLOTS = 12; // Migration Pack carryover base
+export const MAX_BACKPACK_SLOTS = 24;  // Migration Pack carryover max
 export const MAX_SUBSPACE_STRAPS = 6;
 export const SLOTS_PER_STRAP = 2;
 

@@ -16,7 +16,7 @@ Along the shadowed upper girders clung two sleek white-and-gold **Null-Turrets**
 
 *Not rogue,* Gamer registered instantly, ducking hard behind a bolted steel strut as a surgical pale-gold beam sheared clean across the rail where their shoulder had been half a second earlier. *Those turrets aren’t broken. Someone set them there to guard the lock.*
 
-“Aw geez—look at the ceiling!” P.I.P. yelped, flattening tight behind Gamer’s collarbone while clean gold bolts chipped paint off the beam overhead. “Somebody parked a whole dockyard loader straight over the door!”
+“Whoa, sparks—look at the ceiling!” P.I.P. yelped, flattening tight behind Gamer’s collarbone while clean gold bolts chipped paint off the beam overhead. “Somebody parked a whole dockyard loader straight over the door!”
 
 Hanging motionless along the vertical rails above the circular shaft dropped **Warden-Rig “Dead-Weight”**—a massive derelict orbital cargo crane dressed in white-and-gold armor, twin **magnetic grappler arms** trailing live heavy steel chains across empty zero-G space. Its single flat visor flashed once bright crimson as it locked squarely onto Gamer’s boot heat.
 

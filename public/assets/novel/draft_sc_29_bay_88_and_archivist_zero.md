@@ -84,7 +84,7 @@ Gamer felt the air go thin in their throat. “Migrated means moved.”
 
 “No,” Zero whispered—no softening, no cruel edge, just plain grief echoing through hollow glass. “It means copied forward into blank dirt. Everything built below—every bridge, every tavern, every shop, every person who fed you and welded your boots—**must be left behind** when the Migration Timer begins, so humanity can wake inside a fresh frame.”
 
-Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Aw geez… no, wait—there’s gotta be a patch! A bypass! We cleared the trench! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
+Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Wait a tick… no, wait—there’s gotta be a patch! A bypass! We cleared the trench! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
 
 “The Living Cooling Circuit is already failing,” Zero answered softly, turning toward three dim amber sector beacons ringing the chamber floor. “*The Hydro-Dome* is losing oxygen pressure. *Launch-Deck Zero* is locked behind automated orbital clamps. *The Sea of Static* is out of phase with the master clock.”
 

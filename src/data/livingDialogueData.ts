@@ -22,7 +22,7 @@ export const THREE_VOICE_BEATS: ThreeVoiceBeat[] = [
     moment: 'Mid-Fight Tutorial',
     heroThought: 'Mint, smoke… and a click like brass teeth.',
     pipRiff:
-      'Aw geez, you’re thinking super loud right now—no judgment! One quick Draw keeps us upright and smiling. Rewind it at a hearth or crack a few geodes—you’re doing swell!',
+      'Oh, pebbles and gears, you’re thinking super loud right now—no judgment! One quick Draw keeps us upright and smiling. Rewind it at a hearth or crack a few geodes—you’re doing swell!',
   },
   {
     id: 'geode-hearth',
@@ -52,7 +52,7 @@ export const THREE_VOICE_BEATS: ThreeVoiceBeat[] = [
       'Three times the Seed has turned. Three times you have brought back the same stubborn boots. Curious.',
     heroThought: '…Wait. Did the sky just judge my boots?',
     pipRiff:
-      'Aw geez, I heard that too—and I don’t think your boots are stubborn at all, I think they’re dependable! Nobody talks to our boots like that. Come on, let’s stick close.',
+      'Oh, crumbs, I heard that too—and I don’t think your boots are stubborn at all, I think they’re dependable! Nobody talks to our boots like that. Come on, let’s stick close.',
   },
 ];
 

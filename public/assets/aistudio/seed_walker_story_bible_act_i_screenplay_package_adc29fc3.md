@@ -38,7 +38,7 @@ When the original universe began dying, humanity built the **Seed Engine** on th
 | **The Dispatcher** *(Transit / Ways)* | **Maren Silt-Weaver** | **Dispatcher Maren** | **Relay-Keeper M.R.N.-09** | Rings a chipped brass **crossing-bell** before every road/tram/launch gate; tracks rumors across all towns. |
 
 *   **The Protagonist — *The Unlisted Seed-Walker* (*Free Guy* × *Ready Player One*):** No "Chosen One" destiny—just an ordinary, unscheduled sleeper accidentally woken early by a lonely **P.I.P.** Driven equally by pure joy of exploration, secrets, vertical climbs, and **GEAR!** (*Ready Player One*) *and* genuine love for the "background" folks of every town (*Free Guy*). Each **finished Seed** archives lived warmth so humanity won't wake inside a cold museum—making the **60-second pack** personal: carried gear is the only physical proof those towns ever knew you.
-*   **The AI Follower — P.I.P. (Personal Index Pod):** Earnest, sweet-natured, slightly flustered helper (*Butters*-inspired)—always ready with a groan-worthy joke or gentle pick-me-up, politely brushes off *Vex*'s snark, and grows with the player. Disguises itself as a glowing fairy-lantern in Act I, drops the act as a proud HUD drone in Act II, and reveals its true nature as the Architect's discarded kindness in Act III.
+*   **The AI Follower — P.I.P. (Personal Index Pod):** Earnest, sweet-natured, slightly flustered helper—always ready with a groan-worthy joke or gentle pick-me-up, politely brushes off *Vex*'s snark, and grows with the player. Disguises itself as a glowing fairy-lantern in Act I, drops the act as a proud HUD drone in Act II, and reveals its true nature as the Architect's discarded kindness in Act III.
 *   **Three-Voice Narration Rule:** **Hero *(thought)*** = brief 5–9 word sensory italics · **P.I.P.** = politely apologizes for peeking at unspoken thoughts, cheers you on, drops goofy puns · **THE WATCHER *(Narrator)*** = calm, storybook voice reserved for landmark reveals, first boss cards, and tri-circle mysteries (subtly converging with *Calder Vail* on Loop 2–3+).
 
 ---
@@ -62,7 +62,7 @@ A tiny, flickering **LANTERN-SHAPED DRONE (P.I.P.)** zips out of the Hero's back
 
 **P.I.P.**  
 *(whispering, frantic)*  
-Oh gosh—that's really nice! Sorry, sorry, I didn't mean to peek at your thoughts again! Your visor blinked all dreamy. Seed integrity's at ninety-eight percent, which is basically an A-plus! Good news: you just mined your first upgrade. Aw geez—bad news: there's a bedrock ceiling above us... and something heavy on the other side just loaded in. Let's pocket it before the ceiling sneezes, okay?
+Oh gosh—that's really nice! Sorry, sorry, I didn't mean to peek at your thoughts again! Your visor blinked all dreamy. Seed integrity's at ninety-eight percent, which is basically an A-plus! Good news: you just mined your first upgrade. Tiny snag—there's a bedrock ceiling above us... and something heavy on the other side just loaded in. Let's pocket it before the ceiling sneezes, okay?
 
 A deep tremor shakes loose pebbles from the roof. The Hero wipes dust from their cheek, lets out a determined smirk, and slips a glowing crafted visor over their brow.
 
@@ -111,7 +111,7 @@ Clip this to your belt. Thumb the lid, pull a quick **Draw**—warm vapor, insta
 *Mint, smoke... and a click like brass teeth.*
 
 **P.I.P.**  
-Aw geez, you're thinking super loud right now—no judgment! One quick **Draw** keeps us upright and smiling, zero babysitting potions. Oh, and peek at that stove: **"Let It Cool"** cooks fast when we're rushing; **"Lock In"** on the bubble beat rolls richer tiers when we've got a quiet minute. You're doing swell!
+Oh, pebbles and gears, you're thinking super loud right now—no judgment! One quick **Draw** keeps us upright and smiling, zero babysitting potions. Oh, and peek at that stove: **"Let It Cool"** cooks fast when we're rushing; **"Lock In"** on the bubble beat rolls richer tiers when we've got a quiet minute. You're doing swell!
 
 Near the doorway, a slate **Dungeon Bounty Chalkboard** lists *`G-A: Basalt Maw — Rail-Burrower Shift Surge (+Sun-Marks)`*.
 

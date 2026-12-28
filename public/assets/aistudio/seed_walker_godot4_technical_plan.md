@@ -1,10 +1,12 @@
 # PROJECT: SEED-WALKER — GODOT 4 PRODUCTION BLUEPRINT v2
 
+> **Build-Slice Override (`BUILD_PROGRESS.md`, Step 0.1):** For the playable Act I vertical slice (`M0–M2`), use **Godot `4.7.2` (standard build)**, **GDScript only** (add C# later only if speed demands it), and an Act I map of **`~5 × 5 km` without origin shifting for now**. Hero starts **grey-box** (testing one full outfit as sprites and as a voxel model). Older `4.3.0.stable .NET`, `12–16 km / 24 km`, and C# references below are retained as historical full-game context until revised.
+
 **Document Type:** Day-1 Buildable Engine Architecture, Streaming Spec, Modular Vehicle System & Data Contracts  
-**Locked Engine:** **Godot 4.3+ (.NET Build — Standard Official Release)** · **Desktop / Steam-Deck PC-First**  
-**Locked Language Split:** **GDScript + C# (.NET)**  
-**Locked Visual Direction:** **Hybrid 2.5D** — 3D Voxel Environments (`24 km × 24 km`, `-120 m → +220 m` Verticality) + High-Detail Normal-Mapped Sprites + Full-Transform 3D Voxel `.glb` Vehicles  
-**Status:** Locked Production Blueprint (Pre-Production Complete)
+**Locked Engine (Slice Override):** **Godot `4.7.2` (standard build)** *(formerly pinned `4.3.0.stable .NET`)* · **Desktop / Steam-Deck PC-First**  
+**Locked Language (Slice Override):** **GDScript only** *(add C# later only if speed demands it)*  
+**Locked Visual Direction:** **3D Voxel World (`~5 × 5 km` Act I slice basin; no origin shifting for now) + Grey-box first (test 1 outfit as sprites and voxel model) + Full-Transform 3D Voxel `.glb` Vehicles**  
+**Status:** Locked Production Blueprint (Pre-M0 Verified Plan; see `BUILD_PROGRESS.md` for active slice overrides)
 
 ---
 
@@ -12,18 +14,19 @@
 
 | Pillar | Locked Choice | Why It Wins |
 | :--- | :--- | :--- |
-| **Language Split** | **GDScript + C# (.NET)** | **GDScript** drives UI, `Dialogue Manager`, `Phantom Camera`, shaders, audio & rapid scene wiring; **C#** powers `24 km` sector/voxel orchestration, procedural dungeon BSP/graph generation, loot/affix rolling, *Wax & Wane* scaling, `SpectacleTelemetry`, and 8-tag dialogue scoring. |
-| **`24 km` Precision** | **Origin-Shifting (`1 km × 1 km` streaming sectors)** on official Godot 4 .NET | Eliminates both CPU *and* GPU 32-bit float jitter at `12–24 km` with zero custom engine recompilation—keeps `godot_voxel` and all GDExtensions 100% plug-and-play. |
-| **Sprite Detail** | **High-Detail (`96×96`–`128×128` cast/hero · `128×128`–`192×192`+ bosses)** | Guarantees **expressive faces, eyebrows, hands, and fingers** in tight town/instance POVs and close-up acting beats. |
-| **Facing Angles** | **Tiered: 4 mirrored (dungeon/instanced trash) · 8 full (everything else)** | Cuts dungeon fodder art cost in half while giving **Hero, NPCs, ALL wilds benigns & malevolents, elites, mini-bosses, dungeon bosses, and world bosses** full 8-angle presence. |
+| **Engine Pin & Spike 0** | **Pinned Godot `4.3.0.stable .NET`** — **Day 1 Spike 0 proves C# ↔ `godot_voxel` interop** | `godot_voxel`'s docs warn C# support for C++ GDExtensions is not well defined. **Fallback Ladder:** (1) keep voxel calls in GDScript wrapper, (2) thin bridge API, (3) custom engine build. |
+| **Language Split** | **GDScript + C# (.NET)** | **GDScript** drives UI, `Dialogue Manager`, `Phantom Camera`, shaders, audio & voxel wrapper if needed; **C#** powers `DungeonGenerator`, `LootRoller`, `ScalingCalculator`, `SpectacleTelemetry`, `SaveManager` (`live_save.json`), and 8-tag dialogue scoring. |
+| **`12–16 km` Basin Precision** | **Origin-Shifting (`1 km × 1 km` streaming sectors)** on official Godot `4.3.0.stable .NET` | Preserves sweeping basin scale (`12–16 km` playable core filled with encounters/flavor + `24 km` parallax vista ring) with zero float jitter. |
+| **Hero Rendering *(Locked!)*** | **True 3D Voxel Hero + Pixel-Style Shader** | Eliminates ~32,000 sprite frames / ~133 MB per armor set! Matches `.glb` vehicles seamlessly, supports all **16 visible gear slots**, and makes character-creator options cheap. |
+| **NPC / Creature Rendering** | **3D Voxel models (recommended for cast) or high-detail `Sprite3D` (`96–128 px`)** | Test 1 full outfit/creature end-to-end before M1; never mix conflicting silhouette styles inside close-ups. |
 | **Hero Vehicles** | **True 3D super-high-quality voxel `.glb` rigs** (*Full *Final Fantasy* transformation*) | Hero **becomes** the vehicle (no peeking pilot sprite); handles vertical drilling, diving, banking, 6-DOF zero-G combat, dynamic headlights & **modular Loop 1→6+ upgrades/customization** seamlessly. |
 
 ---
 
-## 2. `24 KM × 24 KM` STREAMING, ORIGIN-SHIFTING & VERTICALITY
+## 2. `12–16 KM` PLAYABLE BASIN STREAMING, ORIGIN-SHIFTING & VERTICALITY
 
 ### A. Sector Grid & Floating-Origin Manager (`OriginShiftManager.cs`)
-* **Sector Size:** `1000 m × 1000 m` (`24 × 24` active basin grid = `576` logical sectors, indexed as `(int sx, int sz)` — world coordinates stored internally as `Vector3I / double` pair in C# save state!).
+* **Sector Size:** `1000 m × 1000 m` (`12 × 12` to `16 × 16` playable basin grid = `144–256` active sectors, framed by a `24 km` distant horizon vista ring — world coordinates stored internally as `Vector3I / double` pair in C# save state!).
 * **Shifting Rule:** Whenever the player crosses `±500 m` from Godot's scene origin `(0, 0, 0)`, shift all loaded dynamic world root nodes (`VoxelTerrainRoot`, `ActorRoot`, `VfxRoot`, `WayLanternRoot`) by the inverse integer delta so the active sector stays inside **`[-500 m, +500 m]`**.
   * *Why integer sector offsets?* Clean bit-exact shifts prevent cumulative drift across multi-hour sessions and endless Loops.
 * **Streaming Ring Tiers:**
@@ -104,7 +107,7 @@ Smooth cubic tweens blend framing cleanly as players move between monumental wil
 res://
 ├── addons/                     # godot_voxel, dialogue_manager, phantom_camera, proton_scatter
 ├── autoload/                   # Exact boot order below!
-│   ├── SaveManager.cs          # meta_save.json + seed_save.json atomic writes
+│   ├── SaveManager.cs          # Atomic live_save.json (monotonic commit_version) + meta_archive.json at Migration
 │   ├── SeedManager.cs          # Deterministic RNG + OriginShiftManager (1 km sectors)
 │   ├── DayCycleManager.gd      # 24-min Unseen-Sun rhythm + weir tide signal
 │   ├── WeatherManager.gd       # Loop 2+ Displaced Weather (GPUParticles3D + shaders)
@@ -145,20 +148,24 @@ res://
 
 ## 8. INPUT PARITY, PERFORMANCE BUDGET & VERTICAL SLICE CUTLINE
 
-### A. PC + Controller / Steam Deck Input Map
-* **Move / Camera:** `WASD` + Mouse **or** Left/Right Analog Sticks (auto-detects active device via `InputRouter.gd` and swaps glyph prompts instantaneously).
-* **Combat (`AQ3D` Soft Lock Default):** `LMB / X` Strike · `1–4 / Face+Shoulder` Skills · `Tab / R3` Cycle Lock · `Toggle Action Aim` in quick radial/settings.
-* **Signature Actions:** `Space / A` Jump & Grapple · `Shift / B` Dodge · `Q / LB` **Hearth-Spool Draw** · `F / RB` **Chrono-Pause** · `R / D-Pad Left` **Era-Shift** · `G / D-Pad Up` **P.I.P. Guide** · `E / Y` Interact / *Sit-Chat-Share* · `V / Hold Select` **Vehicle Transform** · `L / D-Pad Down` Dialogue Log · `I / C / J / K / M` Menus *(full table locked in `seed_walker_core_qol_and_controls_spec.md`)*.
+### A. PC + Controller / Steam Deck Input Map *(Synced to `Core QoL & Controls`)*
+* **Move / Camera:** `WASD` + Mouse **or** Left/Right Analog Sticks (`L3` Sprint toggle, `R3` Cycle Lock; auto-detects active device via `InputRouter.gd`).
+* **Combat (`AQ3D` Soft Lock Default):** `LMB / X` Strike · `Hold LMB / Y` Heavy Attack · `RMB / LB` **Block / Parry** · `Z / LT+LB` Off-Hand Pulse · `1–4 / LT+Face` Skills · `X (or 5) / D-Pad Down` Quick Food/Tonic · `Tab / R3` Cycle Lock.
+* **Signature Actions:** `Space / Hold A` Jump & Grapple · `Shift / B` Dodge · `Q / RB` **Hearth-Spool Draw** · `F / RT` **Chrono-Pause** · `R / D-Pad Left` **Era-Shift** · `B / D-Pad Right` **Build Mode** · `G / D-Pad Up` **P.I.P. Guide** · `E / A` Interact · `V / Hold Select` **Vehicle Transform** · `L / D-Pad Down (talking)` Dialogue Log · `Backspace / Hold Menu (gate)` Race Restart · `I / C / J / K / M` Menus *(full single-page matrix locked in `seed_walker_core_qol_and_controls_spec.md`)*.
 
 ### B. Target Budgets (60 FPS · Mid-Range PC / Steam Deck)
-* **Active Sprite Atlas VRAM:** Keep town/active sector atlases `< 512 MB` (stream/evict unloaded side-town `128×128` sheets asynchronously on sector exit).
+* **Active Character/Prop VRAM:** Keep active sector meshes, textures, and any optional `Sprite3D` sheets `< 512 MB` (3D voxel hero dramatically cuts RAM vs. 133 MB/set 2D sheets!).
 * **Draw Calls:** `< 1,800` in wide wilds (`ProtonScatter` multi-mesh instancing + merged sector terrain).
+* **Steam Deck Text Readability:** Minimum **`12 px` recommended (`9 px` hard floor)** at `1280 × 800` across HUD and dense paper-doll screens.
 * **Audio:** Compressed `.ogg` streaming for `Ambience`/`Music` stems; in-memory `.wav` for combat/Hearth-Spool/bell foley.
 
-### C. Strict Build Cutlines (Prevent Scope Burn)
-* **Phase 1 — Playable Act I Vertical Slice *(M0–M2 · Ship This First!)*:**
-  * *M0 (Weeks 1–2):* Official Godot 4 .NET + `godot_voxel` + **`OriginShiftManager` (1 km test)** + `MultiViewSprite3D` (`y_billboard_normal` + `Shadows Only` proxy) + `Phantom Camera` wide↔tight blend + **Golden Spectacles** glint prop.
-  * *M1 (Weeks 3–4):* C# data layer (`ItemBase`, `ScalingCalculator`, `DialogueContextDeck`, `EconomyConfig`) + **1 Blockbench → 8-dir `128×128` atlas export script** + **1 base `.glb` *Drill-Tank* rig** morph test.
-  * *M2 (Weeks 5–8):* Pitch-black Cold Open → *Geode-Hearth* exterior + **`The Amber Flagon`** instance → `1 km` wilds strip (*FC-1 Glow-Trail*, *Hobb*, *Basalt Stalkers*, *Geode-Beetle*) → **`G-A` Floor 1** w/ `Dialogue Manager` Three-Voice UI, **Hearth-Spool**, free 50% patch, and 1 mini-boss (*Snag-Jaw*).
-* **Phase 2 — Full Act I Alpha:** Full `24 km × 24 km` grid, `-120 m → +220 m` vertical strata, all 4 side towns (*Spore-Mire, Cinder-Shelf, Glass-Weir, Silt-Cross*), 7 camps, 7 holds, `G-A/G-B/G-C`, 2 world bosses, and the *Core-Wyrm / Drill-Tank* climax.
-* **Phase 3 — Acts II–III, Loops 2–6+, *White Atrium* & Future Housing/Pets.**
+### C. Strict Build Cutlines *(Spike 0 → Combat-First M0 → M2 Demo Cutline)*
+* **Phase 1 — Playable Act I Vertical Slice *(M0–M2 · Week counts are targets until Spike 0 & M0 clear!)*:**
+  * *Spike 0 (Day 1–2):* Pin **Godot `4.3.0.stable .NET`** + verify every addon (`godot_voxel`, `dialogue_manager`, `phantom_camera`, `proton_scatter`) + **prove C# terrain read/write/collision** (or activate GDScript voxel wrapper fallback immediately).
+  * *M0 — One Minute of Play + Combat Feel:* `OriginShiftManager` (`1 km` test) + **3D Voxel Hero (pixel-style shader)** + **1 live `Basalt Stalker` enemy** (so combat feel, Block/Parry, and TTK are tested on Day 1!) + `Phantom Camera` wide↔tight blend + **Golden Spectacles** glint prop.
+  * *M1:* C# data layer (`ItemBase`, `ScalingCalculator` w/ derived threat, `SaveManager` atomic `live_save.json`, `DialogueContextDeck`, `EconomyConfig`) + **1 Blockbench/MagicaVoxel hero gear swap test** + **1 base `.glb` *Drill-Tank* loaner rig** morph test.
+  * *M2:* Pitch-black Cold Open → *Geode-Hearth* exterior (rented room + 2 planters!) + **`The Amber Flagon`** → `2–3 km` wilds strip (*FC-1 Glow-Trail*, *Hobb*, *Basalt Stalkers*, *Geode-Beetle*, **2-minute loaner Drill-Tank beat**) → **Training Vault (`G-0` / nearby `G-A` Floor 1)** w/ `Dialogue Manager` Three-Voice UI, **Hearth-Spool**, free 50% patch, and *Snag-Jaw*.
+  * **Blind Playtest + Demo Cutline:** After M2, run a **5-player blind playtest** (players who never read the bible). Public demo ends cleanly on the **first full vehicle transformation**.
+* **Phase 2 — Full Act I Alpha:** Full **`12–16 km` playable basin** (framed by `24 km` vistas), `-120 m → +220 m` vertical strata, all 4 side towns (*Spore-Mire, Cinder-Shelf, Glass-Weir, Silt-Cross*), 7 camps, 7 holds, `G-0/G-A/G-B/G-C`, 2 world bosses, Act I Build Mode (`10–15` blocks), and the *Core-Wyrm / Drill-Tank* climax.
+* **Phase 3 — Acts II–III, Loops 2–6+, *White Atrium* & *Anchor Terrace*:** *Held until the first playable minute feels genuinely great.*
+*

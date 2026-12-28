@@ -44,7 +44,7 @@ Gamer picked it up cautiously. Warm brass, light as a pocket watch, engraved wit
 
 *Mint, smoke… and a click like brass teeth.*
 
-“Aw geez, you’re thinking super loud right now—no judgment!” P.I.P. bounced happily beside Gamer’s shoulder, peeking sideways at the simmering hearth kettle. “Oh, and quick tip for later: **‘Let It Cool’** cooks fast when we’re rushing out the door, and **‘Lock In’** right on the bubble beat rolls richer tiers when we’ve got a quiet minute! Best first tavern ever, huh?”
+“Oh, pebbles and gears, you’re thinking super loud right now—no judgment!” P.I.P. bounced happily beside Gamer’s shoulder, peeking sideways at the simmering hearth kettle. “Oh, and quick tip for later: **‘Let It Cool’** cooks fast when we’re rushing out the door, and **‘Lock In’** right on the bubble beat rolls richer tiers when we’ve got a quiet minute! Best first tavern ever, huh?”
 
 “Not bad,” Gamer admitted softly, clipping the brass **Hearth-Spool** cleanly onto their left belt loop and tucking Saffron’s **chipped clay mug** safely inside the outer leather sling of their pack—the faint cyan ring clicking soft once against the buckle.
 

@@ -59,19 +59,18 @@ Players should feel **risk, reward, and pride in maintenance**—never miserable
 
 ---
 
-## 2. UNIFIED ANTI-SUPERMAN SCALING MATRIX
+## 2. UNIFIED DERIVED SCALING MATRIX (*Grinder-Friendly, All Systems Active Act I*)
 
-Every growth lever shares one calm logarithmic spine so **skill, gear synergy, cooking mastery, and smart builds** feel awesome—while never flattening early Act I tension into trivial one-shots:
+All 16 gear slots, 11 body implants, 4 resource pools, durability/patch-polish, sockets, ring polarity, cooking, and Era-Shift are **live from Act I** with bonuses scaling alongside progression. Enemy threat derives from **expected** Hero Power (`Mastery × Gear Pool`) divided by the target ratio—so normal progression feels balanced, **and grinding hard legitimately lets you feel "god-tier" for a level or zone**:
 
-| Loop | Weapon Mastery *(at typical rank)* | Enemy Threat Mult | Income Mult | Luxury Cost Mult | Target Feel *(Hero ÷ Threat)* |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Loop 1** | `+8% → +40%` *(Lv 1–7)* | `1.00×` | `1.00×` | `1.00×` | `0.95× – 1.25×` *(Wonder & Discovery)* |
-| **Loop 2** | `+53% → +80%` *(Lv 10–18)* | `1.33×` | `1.28×` | `1.30×` | `1.05× – 1.32×` *(Confident Return)* |
-| **Loop 5** | `+129%` *(Lv 50)* | `1.79×` | `1.67×` | `1.72×` | `1.08× – 1.35×` *(Sharp Tactical Flow)* |
-| **Loop 10** | `+169%` *(Lv 100)* | `2.15×` | `1.97×` | `2.05×` | `1.10× – 1.38×` *(Veteran Poise)* |
-| **Loop 25** | `+238%` *(Lv 300)* | `2.65×` | `2.38×` | `2.48×` | `1.05× – 1.35×` *(Enduring Mastery)* |
+| Loop | Weapon Mastery *(typical)* | Expected Gear Pool | Derived Normal Threat | Income Mult | Luxury Cost Mult | Target Normal Ratio (*Climb → Plateau*) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Loop 1** | `Lv 4` *(1–7)* | `1.15×` | `1.07×` | `1.00×` | `1.00×` | `0.88× – 1.85×` *(Wonder & payoffs)* |
+| **Loop 5** | `Lv 50` | `1.48×` | `2.39×` | `1.67×` | `1.72×` | `0.86× – 1.98×` *(Veteran flow)* |
+| **Loop 10** | `Lv 100` | `1.65×` | `3.02×` | `1.97×` | `2.05×` | `0.86× – 2.08×` *(Tactical poise)* |
+| **Loop 25** | `Lv 300` | `1.82×` | `4.05×` | `2.38×` | `2.48×` | `0.88× – 2.15×` *(Enduring climb)* |
 
-* **Rule of Thumb (*Wax & Wane* Plateau Waves):** Between climbs, completing a gear tier drops **normal patrol mobs** well below you (`1.45×–2.20×`) so you genuinely **feel overpowered and accomplished**—then pushing into a deeper ring, gate, Era, or Loop lifts threat back ahead (`0.78×–0.92×`) so the hunger for new gear always returns. **Elites, Bosses, and *Calder Vail*** (monitored through his **Golden Spectacles**) stay tightly tuned across Loops. See `seed_walker_architect_villain_and_unbound_tier.md`.
+* **Rule of Thumb (*Wax & Wane* + Grinder Freedom):** Completing a gear tier drops normal patrol mobs cleanly below you (`1.45×–2.20×`), while grinding extra levels/gear inside a tier pushes you past `2.25×` freely. Pushing into a deeper ring, gate, or Loop lifts threat back ahead (`0.86×–0.95×`). **Bosses** stay tuned around `0.90×–1.26×` at expected progression. See `seed_walker_ui_micro_specs_and_endless_balance.md`.
 
 ---
 
@@ -118,21 +117,21 @@ To honor the *Minecraft/Terraria* pillar without spoiling the Loop 3+ **Anchor T
 
 ---
 
-## 5. `24 KM` TRAVERSAL PACING & SPEED MATH
+## 5. `12–16 KM` PLAYABLE BASIN TRAVERSAL & SPEED MATH *(Framed by `24 km` Horizon Vistas)*
 
-On foot, crossing `24 km` would take over an hour—so Act I pairs **monumental wide-camera vistas** with **layered speed upgrades** that make exploration brisk and joyous:
+Targeting a **`12–16 km` playable Act I basin** keeps sweeping grand-scale travel alive while giving us dense room to pack encounters, side-road flavor, forage pockets, and *Vex* race markers between towns — framed by distant `24 km` parallax vista silhouettes:
 
-| Traversal Mode | Speed | Geode-Hearth → Gate (`~16 km`) | Unlock Beat |
+| Traversal Mode | Speed | Geode-Hearth → Outer Gate (`~6–8 km`) | Unlock Beat |
 | :--- | :--- | :--- | :--- |
-| **On Foot (Walk / Jog)** | `6 m/s` | ~44 min *(never expected straight)* | Cold Open |
-| **Sprint *(Stamina)*** | `9.5 m/s` | ~28 min | Cold Open *(with food/stamina)* |
+| **On Foot (Walk / Jog)** | `6 m/s` | ~17–22 min *(~7 min to `G-0` at `2.5 km`!)* | Cold Open |
+| **Sprint *(Stamina)*** | `9.5 m/s` | ~10–14 min *(~4.4 min to `G-0` at `2.5 km`!)* | Cold Open *(with food/stamina)* |
 | **Grapple-Line *(Ledges/Gorges)*** | `22 m/s` burst | Cuts ridge loops drastically | Early *Vex* chase / *Trestle* |
-| **Geode-Beetle Mount** *(tame trot)* | `18 m/s` | **~14 min** raw *(~4 min w/ relays)* | *Silt-Cross* / *FC-2* |
-| **Drill-Tank Cruise** *(open basin)* | `24 m/s` | **~10 min** *(ignores rough gravel)* | Mid-Act *Cinder-Shelf* frame |
-| **Silt-Cross Caravan Express** | `35 m/s` / skip | **~1–2 min** *(ride scenic vista or skip!)* | First visit to *Silt-Cross* |
+| **Geode-Beetle Mount** *(tame trot)* | `18 m/s` | **~5–7 min** raw *(~2 min w/ relays)* | *Silt-Cross* / *FC-2* |
+| **Drill-Tank Cruise** *(open basin)* | `24 m/s` | **~4–5 min** *(ignores rough gravel)* | **2-min loaner in Hour 1**; owned mid-Act |
+| **Silt-Cross Caravan Express** | `35 m/s` / skip | **~1 min** *(ride scenic vista or skip!)* | First visit to *Silt-Cross* |
 | **Way-Lantern Pylons** | **Instant** | **0 sec** *(once lit)* | Touch at any hub, camp, or cleared hold |
 
-* **Design Rule:** Every `3–4 km` along main roads contains a **sightline reward** (a warm camp lantern, side-town bridge silhouette, benign creature herd, *Vex* race marker, or hidden lore alcove) so the **wide wilds camera** constantly rewards looking at the horizon—never empty flat walking.
+* **Design Rule:** Every `1–2 km` along main roads contains a **sightline reward or flavor encounter** (a warm camp lantern, roaming caravan, benign herd, hidden alcove, *Vex* marker, or mini-ambush) so the wide wilds camera feels rich and lived-in — never hollow stretching.
 * **Vertical Exploration Rule:** Always keep an inviting high ledge, suspended walkway, or deep shaft visible above/below eye level. **Grapple-Lines**, carved voxel stairs, timber scaffolds, and *P.I.P.* wind-cushion soft landings (limiting lethal fall frustration) encourage climbing every terrace and dropping into every hidden ravine.
 
 ---
@@ -155,15 +154,16 @@ When **HP hits `0`** anywhere in the `24 km` basin or inside a procedural dungeo
 
 ---
 
-## 7. FIRST 30 MINUTES (FTUE BEAT SHEET)
+## 7. FIRST 30–60 MINUTES (FTUE BEAT SHEET — *Physically Verified Distances!*)
 
 | Time | Beat | Location & Camera POV | Core Mechanic Learned |
 | :--- | :--- | :--- | :--- |
 | **`0–4 min`** | **Cold Open — First Block** | Pitch-black cavern *(tight POV)* | Mine **Sun-Ore** → meet **P.I.P.** → first **Hero thought + P.I.P. mind-read** |
-| **`4–9 min`** | **Bridge Reveal & *Geode-Hearth*** | *Grand Entry Bridge* *(wide sweep → tight town)* | **The Watcher** landmark card, meet **Bram** (pickaxe + free patch rule) & **Saffron** (free *Glow-Cap Broth*) |
-| **`9–14 min`** | ***The Amber Flagon* & *Orin's Parlor*** | Instanced hubs *(tight cozy POV)* | **Hearth-Spool** *Draw* lesson, **Let It Cool / Lock In** stove peek, meet **Orin**, **tri-circle door**, & **Vex** |
-| **`14–22 min`** | **Into the `24 km` Wilds** | Inner Road → *FC-1 Glow-Trail* *(smooth pull-back to wide POV!)* | Benign *Lantern-Moths* / *Geode-Beetles*, first **Basalt Stalker** duel (*AQ3D* soft lock + optional *Chrono-Pause*), light **Way-Lantern** |
-| **`22–30 min`** | **First Dungeon Taste (`G-A` Floor 1)** | *The Basalt Maw* staging deck → Floor 1 | Diegetic **winch-bell console**, first *Unidentified* **Diablo 1** drop, *Spool Tension* field rewind, optional extract or push deeper |
+| **`4–9 min`** | **Bridge Reveal & *Geode-Hearth*** | *Grand Entry Bridge* *(wide sweep → tight town)* | **The Watcher** card, meet **Bram** (free 50% patch), **Saffron** (free broth), & **rented room + 2 planters!** |
+| **`9–14 min`** | ***The Amber Flagon* & *Orin's Parlor*** | Instanced hubs *(tight cozy POV)* | **Hearth-Spool** *Draw*, **Let It Cool / Lock In** stove peek, meet **Orin**, **tri-circle door**, & **Vex** |
+| **`14–22 min`** | **Into the Inner Wilds (`0–2.5 km`)** | Inner Road → *FC-1 Glow-Trail* *(smooth pull-back to wide POV!)* | Benign *Lantern-Moths*, first **Basalt Stalker** duel (Block/Parry + optional *Chrono-Pause*), simple **Build Mode** bridge (`10–15` blocks), light **Way-Lantern** |
+| **`22–30 min`** | **First Dungeon Taste (`G-0` Training Vault, `2.5 km` out)** | Compact **Assay Vault** *(physically reachable in ~4.4 min sprint!)* | Diegetic **winch-bell console**, first *Unidentified* drop, *Spool Tension* rewind, *Snag-Jaw* intro & extract *(full `G-A/B/C` gates lie deeper in the `6–8 km` outer ring!)* |
+| **`35–50 min`** | **Loaner *Drill-Tank* Taste *(2 Minutes!)*** | *Cinder-Shelf* trestle haul-run | **Borrow a loaner Drill-Tank** for a thrilling 2-min ore-smash burst before handing it back to Kaelen — hooks the fantasy before Hour 1 ends! |
 
 ---
 

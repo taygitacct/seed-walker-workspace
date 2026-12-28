@@ -21,7 +21,7 @@ The shadows beneath the archway parted.
 
 She was shorter than the brass candle-stands flanking the stair—small enough that the carved obsidian doorframe towered three times her height above the brim of her hat. Yet every marble pillar down the nave seemed to lean slightly away when she stepped onto the glass.
 
-A wide-brimmed black velvet hat shadowed pale porcelain skin and calm, smiling eyes the color of cooling embers. Beneath a high-collared midnight gown laced tight in crimson silk and tarnished gold, her silhouette curved dramatically—full, lush, unmistakable in every bold, stylized line, structured bodice straining gently across a generous bust, narrow waist flaring straight into wide sculpted hips and thick, poised thighs gliding forward beneath a split velvet hem. Dark silk gloves clicked softly as one thumb slid a slender gilt key free from the ring at her wrist.
+A wide-brimmed black velvet hat shadowed pale porcelain skin, sharp poised adult features, and calm, smiling eyes the color of cooling embers. Beneath a high-collared midnight gown laced tight in crimson silk and tarnished gold, her regal silhouette cut straight through the gloom—tailored, immaculate, commanding every inch of the cathedral floor beneath a sweeping velvet hem. Dark silk gloves clicked softly as one thumb slid a slender gilt key free from the ring at her wrist.
 
 She paused beside the floating paperweight.
 
@@ -57,6 +57,6 @@ A crown of burning crimson-gold rings bloomed silently behind her shoulders, dro
 | :--- | :--- | :--- |
 | **Echo Payoff** | **Pass** | Resolves the exact `…E4` deep-space return signal from `SC-52` (*Open Sky*) as the sound of a distant black-glass receiver clicking off—turning *new horizon* wonder into a massive sequel / `Loop 10+` hook. |
 | **Antagonist Hierarchy** | **Pass** | Explicitly frames **Calder Vail** (*The Architect*) and his *Layer 0* museum as a tiny paperweight tethered from above—never contradicting `SC-50`/`SC-51` while escalating cleanly to the real mastermind. |
-| **Visual Silhouette** | **Pass** | Captures the requested aristocratic gothic menace (*wide-brimmed hat, high-collared velvet gown, porcelain composure, crimson/gold poise*) with **short stature** and bold, stylized anime-proportioned curves (*full bust, narrow waist, wide hips, thick thighs*). |
+| **Visual Silhouette** | **Pass** | Captures the aristocratic gothic menace (*wide-brimmed hat, high-collared velvet gown, porcelain composure, crimson/gold poise*) with **compact commanding stature** and sharp, mature adult features. |
 | **Trigger Sync** | **Pass** | Paired with canonical **`Loop 10+`** unlock (10 completed playthroughs — 4 past `Loop 6+` *Unbound*) across `seed_walker_architect_villain_and_unbound_tier.md` and `seed_walker_master_specification_document_a9baa754.md`. |
 | **Final Line Lock** | **Pass** | Ends verbatim on **`The Countess has woken.`** |

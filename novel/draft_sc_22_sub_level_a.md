@@ -70,7 +70,7 @@ Vex’s pulse jumped hard under Gamer’s thumb. Faster than someone who didn’
 
 *Close,* Gamer registered—heat kicking unexpectedly hard through cold ribs.
 
-“Aw geez,” P.I.P. squeaked from directly behind Gamer’s ear, frantic and apologetic. “Sorry, sorry, didn’t mean to peek at your pulse spikes—really bad time for loud thoughts, folks! Maybe pull on three?”
+“Oh, bolts,” P.I.P. squeaked from directly behind Gamer’s ear, frantic and apologetic. “Sorry, sorry, didn’t mean to peek at your pulse spikes—really bad time for loud thoughts, folks! Maybe pull on three?”
 
 “Shut up,” Vex breathed—voice hoarse, zero bite in it—and **pulled**.
 

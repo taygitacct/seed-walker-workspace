@@ -28,7 +28,7 @@ Turns the optional *Vex* treasure-race courses (Act I canyon rail-runs, Act II *
 * **Checkpoint Gate Flash:** Passing each ring triggers a brief brass/steel/ceramic chime, flashes the split delta above the timer for **`1.6s`**, and snaps a subtle screen-edge sheen.
 * **Fair Interrupt Rules:**
   * Pausing (`Esc / Start`) or entering *Chrono-Pause* freezes the race clock cleanly.
-  * **Instant Retry (`Hold R` at/near gate or Pause → `Restart Race`):** Zero charge, zero durability loss, zero auto-save spam.
+  * **Instant Retry (`Hold Menu/Back` or `Backspace` at/near gate, or Pause → `Restart Race`):** Zero charge, zero durability loss, zero auto-save spam. *(Separated from `R`, which is reserved strictly for Era-Shift!)*
   * Falling or hitting a hazard respawns cleanly at the **last passed checkpoint ring** (*race stays active — just costs natural clock seconds*).
 * **Post-Race Horn Card *(3.5s, dismissible immediately with `E / A`)*:**
   * Displays `Final Time` · `Delta vs. Vex` · **`Gold / Silver / Bronze` Coin** (or `Effort Ribbon` for finishing — **zero failure shame!**) · *New PB!* stamp · one rotating banter line from *Vex* (`"Clean cornering… don't get cocky, sleeper."`).
@@ -117,17 +117,31 @@ Every screen must be **100% playable without touching a mouse or keyboard**:
    * `K(loop) = 80 * (1 + 0.52 * ln(1 + (loop - 1) * 0.9))`
    * `DamageReduction = min(0.72, Armor / (Armor + K(loop)))` — **even `10,000` armor caps at `72%` DR**, keeping bosses scary and healing meaningful on Loop 100+.
 
-### B. Combined Endless-Play Ratio Check (`Loop 1 → 1,000`)
-| Loop | Typical Mastery Lv | Enemy Threat Base (`Standard`) | Mastery Mult | External Pool *(Realistic)* | Target Normal Mob Ratio (*Wax & Wane*) | Target Boss Ratio | Feel |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Loop 1** | `Lv 1 → 7` | `1.00×` | `1.08× → 1.40×` | `1.05× → 1.25×` | `0.88× – 1.85×` | `0.90× – 1.18×` | Wonder & crisp payoffs |
-| **Loop 5** | `Lv 50` | `1.79×` | `2.29×` | `1.48×` | `0.85× – 1.98×` | `0.92× – 1.22×` | Earned veteran flow |
-| **Loop 10** | `Lv 100` | `2.15×` | `2.69×` | `1.65×` | `0.86× – 2.08×` | `0.94× – 1.25×` | Poised, tactical |
-| **Loop 25** | `Lv 300` | `2.62×` | `3.37×` | `1.82×` | `0.88× – 2.15×` | `0.95× – 1.25×` | Enduring climb |
-| **Loop 100** | `Lv 1,200` | `3.34×` | `4.26×` | `1.98×` | `0.88× – 2.18×` | `0.95× – 1.26×` | Zero bloat |
-| **Loop 1,000** | `Lv 8,000` | `4.54×` | `5.49×` | `2.10×` | `0.86× – 2.20×` | `0.94× – 1.26×` | **Still plays like Loop 5!** |
+### B. Derived Threat Formula, Endless-Play Ratio Check & Base TTK Targets (`Loop 1 → 1,000`)
+Enemy threat is **derived directly** from expected Hero Power (`ExpectedMasteryMult × ExpectedExternalPool`) divided by the target *Wax & Wane* ratio:
+```text
+ExpectedHeroPower(loop) = computeMasteryScaling(expectedLevel).rawMultiplier × expectedExternalPool
+EnemyThreat(loop, rank, zoneTier, playerTierProgress) = ExpectedHeroPower(loop) ÷ TargetRatio(...)
+```
+* **Why This Matters for Grinders:** Because threat tracks **expected** loop progression rather than punishing the player's current level, normal pacing matches the exact table below — **while a player who grinds heavily inside a tier legitimately reaches `2×–3×+` ("god-tier") power for that level or zone!** Advancing to the next Loop or deeper gate re-introduces crisp tension naturally.
 
-*(Recall: `NormalMobThreat` uses the directional `WaveOffset = -0.26 * tanh(1.5 * (player_tier_progress - target_zone_tier))` **Wax & Wane** wave — positive `+0.24` Climb when entering a higher zone, `0.00` matched, and negative `−0.24` Plateau Payoff right after upgrading, without ever oscillating back up or flattening bosses / *Calder Vail*'s `SpectacleTelemetry` band of `0.88×–1.08×`!)*
+| Loop | Typical Mastery Lv | Expected External Pool | Derived Matched Normal Threat | Target Normal Ratio (*Climb → Plateau*) | Target Boss Ratio (*Climb → Plateau*) | Feel |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Loop 1** | `Lv 4` *(1→7)* | `1.15×` *(1.05→1.25)* | `1.07×` | `0.88× – 1.85×` | `0.90× – 1.18×` | Wonder & crisp payoffs |
+| **Loop 5** | `Lv 50` | `1.48×` | `2.39×` | `0.86× – 1.98×` | `0.92× – 1.22×` | Earned veteran flow |
+| **Loop 10** | `Lv 100` | `1.65×` | `3.02×` | `0.86× – 2.08×` | `0.94× – 1.25×` | Poised, tactical |
+| **Loop 25** | `Lv 300` | `1.82×` | `4.05×` | `0.88× – 2.15×` | `0.95× – 1.25×` | Enduring climb |
+| **Loop 100** | `Lv 1,200` | `1.98×` | `5.51×` | `0.88× – 2.18×` | `0.95× – 1.26×` | Zero bloat |
+| **Loop 1,000** | `Lv 8,000` | `2.10×` | `7.54×` | `0.86× – 2.20×` | `0.94× – 1.26×` | **Still plays like Loop 5!** |
+
+*(Asserted directly in `src/lib/workspaceLogic.test.ts` including the full external gear bonus pool!)*
+
+#### Base Combat Feel & Time-to-Kill (`TTK`) Anchors *(Loop 1 Baseline: Hero `160 HP`, `26 DPS`)*
+| Rank | Base HP | Base Hit Damage | Target TTK *(Matched)* | Unblocked Hits to KO Hero |
+| :--- | :--- | :--- | :--- | :--- |
+| **Normal Mob** | `185` | `14` | **`4 – 7 s`** *(actual ~4.6–5.2s)* | `11–12 hits` |
+| **Elite / Champion** | `520` | `26` | **`14 – 22 s`** *(actual ~16–18s)* | `6–7 hits` |
+| **Dungeon / Gate Boss** | `2,100` | `38` | **`60 – 110 s`** *(actual ~73–78s)* | `4–5 hits` |
 
 ### C. Locked Secondary Stat Ceilings *(Anti-Cheese / Anti-Stunlock)*
 | Stat / Mechanic | Soft Cap | Hard / Asymptotic Ceiling | Why It Matters on Loop 50+ |

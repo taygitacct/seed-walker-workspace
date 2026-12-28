@@ -75,7 +75,7 @@ Enemy camps scale dynamically with **Seed Loop + Displaced Weather**, growing **
 ### Density & Scaling Rules Across Loops
 * **Distance-From-Home Gradient:** Safe ambient critters dominate near *Geode-Hearth* (`0–5 km`); patrols mix across the crossroads (`5–14 km`); **fortified enemy holds cluster tightly inside the final `3.5 km` ring around `G-A`, `G-B`, and `G-C`**.
 * **Dynamic Control (Living World):** Clearing an enemy hold temporarily opens a **safe shortcut brazier / fast-line** to that dungeon gate for the current excursion and raises **Settlement Standing** at the nearest side town.
-* **Loop 2+ Weather Mutation:** During *Misplaced Monsoon*, **Cap-Rot Thicket (EH-4)** expands mist radius; during *Static Tempest* (Loop 3+), **Coolant-Leak Perimeter (EH-7)** spawns extra *Leak-Wraiths* and *Architect-marked* white-framed loot crates.
+* **Loop 2+ Weather Mutation:** During *Misplaced Monsoon*, **Cap-Rot Thicket (EH-4)** expands mist radius; during *Static Tempest* (**Loop 4+**, or `>125%` Beacon Resonance), **Coolant-Leak Perimeter (EH-7)** spawns extra *Leak-Wraiths* and *Architect-marked* white-framed loot crates.
 
 ---
 

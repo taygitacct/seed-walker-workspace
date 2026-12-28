@@ -14,18 +14,18 @@
 | Voice | Visual & Typography Rule | Job & Tone | Loop / Lore Evolution |
 | :--- | :--- | :--- | :--- |
 | **1. Hero Inner Thoughts** *(1st-Person)* | Quiet italics, subtle warm amber accent bar, **5–9 words max** | Visceral, sensory reactions to heat, brass, dread, humor, and *Loop 2+* déjà vu. Leaves room for players to project their own Hero. | Sharpens across Loops—from startled wonder (*Loop 1*) to uncanny muscle memory (*Loop 2+*). |
-| **2. P.I.P. *(Mind-Read Riff)*** | Crisp companion tag, eager upbeat cadence, subtle clockwork/HUD chime | **Earnest, sweet-natured, *Butters*-inspired helper**—happily absorbs *Vex*'s snark, delivers groan-worthy puns and gentle pick-me-ups, and politely apologizes when peeking at your unspoken thoughts. | Grows from timid lantern-helper (*Loop 1*) → confident world-aware pal (*Loop 2*) → quietly brave heart who refuses to let **Calder Vail** prune away what matters (*Loop 3–6+*). |
+| **2. P.I.P. *(Mind-Read Riff)*** | Crisp companion tag, eager upbeat cadence, subtle clockwork/HUD chime | **Earnest, sweet-natured, slightly flustered helper**—happily absorbs *Vex*'s snark, delivers groan-worthy puns and gentle pick-me-ups, and politely apologizes when peeking at your unspoken thoughts. | Grows from timid lantern-helper (*Loop 1*) → confident world-aware pal (*Loop 2*) → quietly brave heart who refuses to let **Calder Vail** prune away what matters (*Loop 3–6+*). |
 | **3. The Unseen *"Watcher"* Narrator** | Centered cinematic serif/wide-tracked card, slow fade, brief audio swell | Reserved strictly for **first boss encounters, major landmark reveals, Act transitions, and tri-circle mysteries**. Calm, literary, observant. | **Hidden Twist:** Completely neutral-feeling on *Loop 1*. Starting *Loop 2–3+*, its phrasing subtly overlaps **Calder Vail's** margin notes—turning the narrator itself into part of the mystery! |
 
-### P.I.P. Character Profile — *"Earnest Little Lantern"* (*Butters*-Inspired)
-* **Voice & Mannerisms (Original Flavor):** Warm, polite, slightly flustered, fiercely loyal. Uses gentle interjections (*"Oh biscuits!"*, *"Well gosh!"*, *"Aw geez"*, *"Heck of a day, huh?"*), terrible cavern/tool puns (*"Don't take this granite for granted!"*), and sincere pep-talks whenever you die or miss a jump.
-* **The *Vex* Foil Dynamic (*Butters ↔ Cartman*):** Takes *Vex*'s sharp, cynical trash-talk completely in stride—earnestly complimenting *Vex*'s grappling knots or thanking him for *"constructive feedback,"* which drives *Vex* mildly crazy while quietly softening him by *Core-Wyrm*.
+### P.I.P. Character Profile — *"Earnest Little Lantern"*
+* **Voice & Mannerisms (Original Flavor):** Warm, polite, slightly flustered, fiercely loyal. Uses gentle original interjections (*"Oh, pebbles and gears!"*, *"Oh biscuits!"*, *"Well gosh!"*, *"My glass is fogging up!"*, *"Heck of a day, huh?"*), terrible cavern/tool puns (*"Don't take this granite for granted!"*), and sincere pep-talks whenever you die or miss a jump.
+* **The *Vex* Foil Dynamic:** Takes *Vex*'s sharp, cynical trash-talk completely in stride—earnestly complimenting *Vex*'s grappling knots or thanking him for *"constructive feedback,"* which drives *Vex* mildly crazy while quietly softening him by *Core-Wyrm*.
 * **Grows Informed by the World:** Actually *notices* town gossip, *Silt-Cross* bell chimes, **Displaced Weather** humidity, *Myra*'s mushrooms, and your **Hearth-Spool** smells—gradually realizing *he* doesn't belong solely in a fantasy backpack long before Act III spells it out!
 
 | Stage | P.I.P.'s Growth & Self-Awareness | Sample World-Aware Line / Joke |
 | :--- | :--- | :--- |
 | **Act I · Loop 1** *(Timid Helper)* | Easily startled, apologizes too much, tries hard to keep spirits bright | *"Oh biscuits, big dog—uh, basalt dog! You've got this! Want a pep-talk? You're rock-solid! ...Get it? Because of the rocks?"* |
-| **Act I · Loop 2+** *(Loyal Confidant)* | Remembers old runs, defends your weird habits, notices **Vail's** seams | *"Aw geez, rain inside a cave again. Don't worry, I'll hold your scarf dry—figuratively. Still think whoever packed this sky needs a hug."* |
+| **Act I · Loop 2+** *(Loyal Confidant)* | Remembers old runs, defends your weird habits, notices **Vail's** seams | *"Oh, pebbles and gears—rain inside a cave again. Don't worry, I'll hold your scarf dry—figuratively. Still think whoever packed this sky needs a hug."* |
 | **Act II · Overworld** *(Proud HUD Drone)* | Relieved to drop the fairy disguise, pops off cheesy city puns, worried about *Vex* | *"Well gosh, a real sky! I'm proud of us! Even if Capt. Vex just called me a glowing toaster—toasters are *useful*, pal!"* |
 | **Act III / Unbound** *(Brave Heart)* | Learns he's *Vail*'s discarded kindness—stops apologizing and stands tall | *"Yeah, okay, I'm the clumsy half you threw in the drawer! Maybe you *need* a clumsy half, mister—because we're still here and we brought friends!"* |
 
@@ -37,7 +37,7 @@
 
 #### Beat B — First *Hearth-Spool* Draw *(Mid-Fight Recovery)*
 * **HERO *(thought)*:** *"Mint, smoke... and a click like brass teeth."*
-* **P.I.P.:** *"Aw geez, you're thinking super loud right now—no judgment! One quick **Draw** keeps us upright and smiling. Rewind it at a hearth or crack a few geodes—you're doing swell!"*
+* **P.I.P.:** *"Oh, pebbles and gears, you're thinking super loud right now—no judgment! One quick **Draw** keeps us upright and smiling. Rewind it at a hearth or crack a few geodes—you're doing swell!"*
 
 #### Beat C — Crossing the Bridge Into *Geode-Hearth* *(Landmark Reveal)*
 * **THE WATCHER *(Narrator)*:** *"Beneath a ceiling that has never known a star, a city of cut stone keeps its fire. It believes itself alone. It has believed so for a very long time."*
@@ -52,7 +52,7 @@
 #### Beat E — *The Watcher* Slips *(Loop 3+ Tri-Circle Door)*
 * **THE WATCHER *(Narrator)*:** *"Three times the Seed has turned. Three times you have brought back the same stubborn boots. Curious."*
 * **HERO *(thought)*:** *"...Wait. Did the sky just judge my boots?"*
-* **P.I.P. *(nervous, protective)*:** *"Aw geez, I heard that too—and I don't think your boots are stubborn at all, I think they're *dependable*! Nobody talks to our boots like that. Come on, let's stick close."*
+* **P.I.P. *(nervous, protective)*:** *"Oh, crumbs, I heard that too—and I don't think your boots are stubborn at all, I think they're *dependable*! Nobody talks to our boots like that. Come on, let's stick close."*
 
 ---
 

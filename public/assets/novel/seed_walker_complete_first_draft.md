@@ -148,7 +148,7 @@ Gamer jumped backward cleanly until their spine thudded hard against damp stone,
 
 Gamer blinked hard at the hovering light, tracking the warm smear of brass wings against black rock. “You… read my mind?”
 
-“Just the loud parts!” P.I.P. squeaked apologetically, wings tucking flush with genuine mortification. “Honest! Pod-tether quirk—I cracked your hatch open, so sometimes feelings leak out sideways. I promise not to read your embarrassing dreams! Oh—aw geez—”
+“Just the loud parts!” P.I.P. squeaked apologetically, wings tucking flush with genuine mortification. “Honest! Pod-tether quirk—I cracked your hatch open, so sometimes feelings leak out sideways. I promise not to read your embarrassing dreams! Oh—pebbles and gears—”
 
 P.I.P.’s warm amber beam snapped abruptly up toward the low jagged stone roof. The light flattened, turning sharp and narrow as it traced a long black hairline fissure overhead.
 
@@ -300,7 +300,7 @@ Gamer picked it up cautiously. Warm brass, light as a pocket watch, engraved wit
 
 *Mint, smoke… and a click like brass teeth.*
 
-“Aw geez, you’re thinking super loud right now—no judgment!” P.I.P. bounced happily beside Gamer’s shoulder, peeking sideways at the simmering hearth kettle. “Oh, and quick tip for later: **‘Let It Cool’** cooks fast when we’re rushing out the door, and **‘Lock In’** right on the bubble beat rolls richer tiers when we’ve got a quiet minute! Best first tavern ever, huh?”
+“Oh, pebbles and gears, you’re thinking super loud right now—no judgment!” P.I.P. bounced happily beside Gamer’s shoulder, peeking sideways at the simmering hearth kettle. “Oh, and quick tip for later: **‘Let It Cool’** cooks fast when we’re rushing out the door, and **‘Lock In’** right on the bubble beat rolls richer tiers when we’ve got a quiet minute! Best first tavern ever, huh?”
 
 “Not bad,” Gamer admitted softly, clipping the brass **Hearth-Spool** cleanly onto their left belt loop and tucking Saffron’s **chipped clay mug** safely inside the outer leather sling of their pack—the faint cyan ring clicking soft once against the buckle.
 
@@ -1360,7 +1360,7 @@ A sharp digital *pop* snapped off Gamer’s chest strap.
 
 **P.I.P.** tumbled out into bright afternoon light. Its brass fairy-lantern shell shivered, cracked into neat blue squares—**and vanished.** Hovering two inches ahead of Gamer’s nose spun a sleek **blue holographic HUD drone** with a flat tinted visor and twin emitter fins.
 
-“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Aw geez, don’t stare at the billboard dragon. He’s working hard!”
+“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Oh, sparks—don’t stare at the billboard dragon. He’s working hard!”
 
 “Did the whole city just… grow on top of a cave?” Gamer asked, blinking against glare off chrome bumpers and mirrored glass two blocks east.
 
@@ -1850,7 +1850,7 @@ Gamer ducked. Glass exploded behind their heel as a row of purple grow-lamps pop
 
 Out of the green steam plunged **The Crowned Rook-Mother**—a towering **Robo-Crow** stitched from billboard copper, razor cyan optical rings, sheet-metal feathers, and braided mycelium sparking behind her wings.
 
-“Aw geez,” P.I.P. darted around Gamer’s visor, blue light bouncing off falling glass. “That’s a *lot* of angry crow! Mind the shards—and smash the copper splice boxes holding her nest together!”
+“Oh, crumbs,” P.I.P. darted around Gamer’s visor, blue light bouncing off falling glass. “That’s a *lot* of angry crow! Mind the shards—and smash the copper splice boxes holding her nest together!”
 
 *First pass.*
 
@@ -2167,7 +2167,7 @@ Vex’s pulse jumped hard under Gamer’s thumb. Faster than someone who didn’
 
 *Close,* Gamer registered—heat kicking unexpectedly hard through cold ribs.
 
-“Aw geez,” P.I.P. squeaked from directly behind Gamer’s ear, frantic and apologetic. “Sorry, sorry, didn’t mean to peek at your pulse spikes—really bad time for loud thoughts, folks! Maybe pull on three?”
+“Oh, bolts,” P.I.P. squeaked from directly behind Gamer’s ear, frantic and apologetic. “Sorry, sorry, didn’t mean to peek at your pulse spikes—really bad time for loud thoughts, folks! Maybe pull on three?”
 
 “Shut up,” Vex breathed—voice hoarse, zero bite in it—and **pulled**.
 
@@ -2295,7 +2295,7 @@ P.I.P. drifted back half a foot. For two whole seconds, the bright grin vanished
 
 P.I.P. blinked once. Twice. A soft, nervous hum buzzed inside its plastic casing.
 
-“I’m really trying not to peek at your pulse right now,” it murmured. “Aw geez—it’s just… maybe don’t bang the rivet against the cube again, okay? Just tonight. Rest your ribs. We’ve got a big race off the pier tomorrow, and Capt. Vex isn’t exactly famous for waiting around.”
+“I’m really trying not to peek at your pulse right now,” it murmured. “Listen—it’s just… maybe don’t bang the rivet against the cube again, okay? Just tonight. Rest your ribs. We’ve got a big race off the pier tomorrow, and Capt. Vex isn’t exactly famous for waiting around.”
 
 Gamer stared at the drone a beat longer—clocking the way P.I.P. refused to look directly down at the brass rivet.
 
@@ -2408,7 +2408,7 @@ Late-afternoon haze hung copper-orange over New Babel’s drowned bay, just like
 
 Behind Gamer, strapped tight inside their waterproof canvas pack, sat the **Mk. II Alloy Cube**, **Saffron’s spore-smudged mug** wrapped in wool, **Toby’s dry button**, and the quiet **brass coat rivet**. On their boots and forearms rode the freshly bolted **Hydro-Core**, humming low around Kade’s **Gyro-Piston**—Bridget’s weld seams still smelling faintly of flux and hot brass.
 
-“Aw geez,” P.I.P. said, drifting sideways against a wet gust and tucking its cyan fins close to its shell. “Weather board said mild chop! Somebody cranked the tub up to full boil, pal. Good thing Bridget sealed those seams twice!”
+“Well, fizz and gravel,” P.I.P. said, drifting sideways against a wet gust and tucking its cyan fins close to its shell. “Weather board said mild chop! Somebody cranked the tub up to full boil, pal. Good thing Bridget sealed those seams twice!”
 
 Gamer rested a hand on the trembling railing, squinting out past the crumbling six-lane overpass pylons. Out where the neon-lit bay dropped black toward the trench, a sunken harbor buoy flashed amber—*D. A. F-sharp. E.*—sounding half-drowned before the next wave swallowed it.
 
@@ -3047,7 +3047,7 @@ Gamer felt the air go thin in their throat. “Migrated means moved.”
 
 “No,” Zero whispered—no softening, no cruel edge, just plain grief echoing through hollow glass. “It means copied forward into blank dirt. Everything built below—every bridge, every tavern, every shop, every person who fed you and welded your boots—**must be left behind** when the Migration Timer begins, so humanity can wake inside a fresh frame.”
 
-Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Aw geez… no, wait—there’s gotta be a patch! A bypass! We cleared the trench! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
+Beside Gamer’s ear, P.I.P.’s fins dipped completely flat. “Wait a tick… no, wait—there’s gotta be a patch! A bypass! We cleared the trench! We pulled the *Strato-Core* out of the ocean! Tell them about the roots!”
 
 “The Living Cooling Circuit is already failing,” Zero answered softly, turning toward three dim amber sector beacons ringing the chamber floor. “*The Hydro-Dome* is losing oxygen pressure. *Launch-Deck Zero* is locked behind automated orbital clamps. *The Sea of Static* is out of phase with the master clock.”
 
@@ -3095,7 +3095,7 @@ A cracked geodesic dome arched huge overhead, patched clumsily with strips of go
 
 Between the floating spheres drifted two **Zero-G Spore-Drifters**—soft luminous mushroom jellies trailing silky ribbons, bouncing lazily off the curved panes like slow lanterns—while an origami-white **Orbital Tern** perched crooked inside a flickering overhead sunlamp.
 
-“Aw geez,” P.I.P. muttered, tilting slowly until it hovered completely upside down over Gamer’s left shoulder. “Gravity barely clocked in up here. Look at my fins—I feel like a minnow in a jar.”
+“Oof, dizzy,” P.I.P. muttered, tilting slowly until it hovered completely upside down over Gamer’s left shoulder. “Gravity barely clocked in up here. Look at my fins—I feel like a minnow in a jar.”
 
 Gamer clipped a magnetic tether off the railing onto their belt before stepping onto the narrow glass bridge. One careless push off the steel rim and you floated ten yards into someone’s fern patch.
 
@@ -3371,7 +3371,7 @@ Along the shadowed upper girders clung two sleek white-and-gold **Null-Turrets**
 
 *Not rogue,* Gamer registered instantly, ducking hard behind a bolted steel strut as a surgical pale-gold beam sheared clean across the rail where their shoulder had been half a second earlier. *Those turrets aren’t broken. Someone set them there to guard the lock.*
 
-“Aw geez—look at the ceiling!” P.I.P. yelped, flattening tight behind Gamer’s collarbone while clean gold bolts chipped paint off the beam overhead. “Somebody parked a whole dockyard loader straight over the door!”
+“Whoa, sparks—look at the ceiling!” P.I.P. yelped, flattening tight behind Gamer’s collarbone while clean gold bolts chipped paint off the beam overhead. “Somebody parked a whole dockyard loader straight over the door!”
 
 Hanging motionless along the vertical rails above the circular shaft dropped **Warden-Rig “Dead-Weight”**—a massive derelict orbital cargo crane dressed in white-and-gold armor, twin **magnetic grappler arms** trailing live heavy steel chains across empty zero-G space. Its single flat visor flashed once bright crimson as it locked squarely onto Gamer’s boot heat.
 
@@ -3515,7 +3515,7 @@ A **broad concentric shockwave** of raw red static blew straight outward off the
 
 Gamer braced both boots straight into the alloy deck, hunched low—and caught the full roar across their shoulders. Bruised left ribs flared razor-bright. Beside Gamer’s ear, **P.I.P.’s right side-fin** took the sharp edge of the shockwave dead-on—sputtering faint amber sparks as the little blue drone tumbled sideways into Gamer’s chest pack before righting itself with an angry buzz!
 
-“Aw geez—*ow!* That rattled one of my fins loose!” P.I.P. shook itself furiously, one blue fin humming faintly off-beat. “Still flying, though! Hit Pylon Two!”
+“Yowch—*ow!* That rattled one of my fins loose!” P.I.P. shook itself furiously, one blue fin humming faintly off-beat. “Still flying, though! Hit Pylon Two!”
 
 Gamer jammed the pickaxe heel straight into the corroded lock collar on **Pylon Two**, yanking the rusted lever cleanly downward past a lunging **Buffer-Hound** that sputtered halfway through the glass—dropping it dead off the platform edge into rippling silver crystal.
 
@@ -3848,7 +3848,7 @@ Gamer’s grip locked around **Bram’s starter pickaxe**. Their thumb brushed t
 
 Beside Gamer’s ear, **P.I.P.** drifted back an inch. Its blue fins trembled; every scrap of humor stripped down to frightened quiet.
 
-“Aw geez… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
+“Wait a tick… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
 
 Echo-Vex’s cracked visor tilted half an inch toward the drone. Pale red flared behind the broken seam.
 
@@ -4381,7 +4381,7 @@ Gamer turned in the drumming downpour, gaze dropping to the **empty needleless c
 
 Vex laughed—short, clipped, spooked beneath the swagger. “*Last time?* We haven’t met, mole-rat! Who’s keeping the stopwatch on you?”
 
-“Aw geez,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
+“Oh, pebbles,” P.I.P. blurted inside its wet lantern cage, flapping soaked brass wings. “Don’t mind us, Vex! Lovely storm, huh? Great for—uh—cleaning boots!”
 
 Vex didn’t smile. Their eyes swept Gamer’s battered **24-slot Subspace Strap**, the cracked visor, the calm certainty across Gamer’s shoulders. They stepped half a pace sideways onto dry cobble, testing the angle as if waiting for Gamer to flinch. Gamer didn’t.
 
@@ -4611,7 +4611,7 @@ Five breathless minutes later, Gamer slammed onto the silver apron outside **Cra
 
 Warm **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim, dripping *plink… plink…* into puddles pooling beside moon-dust boot prints. Outside the curved viewport, *The Sea of Static* cracked with **amber-and-cyan mirror lightning**.
 
-“Aw geez,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
+“Oh, sparks,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
 
 Across **Launch-Deck Zero**, crimson strobe strips flashed over every bulkhead.
 
@@ -5432,7 +5432,7 @@ The shadows beneath the archway parted.
 
 She was shorter than the brass candle-stands flanking the stair—small enough that the carved obsidian doorframe towered three times her height above the brim of her hat. Yet every marble pillar down the nave seemed to lean slightly away when she stepped onto the glass.
 
-A wide-brimmed black velvet hat shadowed pale porcelain skin and calm, smiling eyes the color of cooling embers. Beneath a high-collared midnight gown laced tight in crimson silk and tarnished gold, her silhouette curved dramatically—full, lush, unmistakable in every bold, stylized line, structured bodice straining gently across a generous bust, narrow waist flaring straight into wide sculpted hips and thick, poised thighs gliding forward beneath a split velvet hem. Dark silk gloves clicked softly as one thumb slid a slender gilt key free from the ring at her wrist.
+A wide-brimmed black velvet hat shadowed pale porcelain skin, sharp poised adult features, and calm, smiling eyes the color of cooling embers. Beneath a high-collared midnight gown laced tight in crimson silk and tarnished gold, her regal silhouette cut straight through the gloom—tailored, immaculate, commanding every inch of the cathedral floor beneath a sweeping velvet hem. Dark silk gloves clicked softly as one thumb slid a slender gilt key free from the ring at her wrist.
 
 She paused beside the floating paperweight.
 

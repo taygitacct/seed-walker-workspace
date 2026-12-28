@@ -83,7 +83,7 @@ Every piece of armor, weapon, and eligible accessory can roll **0 to 3 sockets**
 * **Shape-Match Bonus:** Matching a gem shape to its socket awards **+15% Gem Potency**; mismatching still works at **85% potency** (*never frustrating dead gear!*).
 * **Refined Removal (*Town vs. Wilds*):**
   * At **`Bram` → `Bridget` → `UNIT-88`** (Town Socket Bench), **unsocketing is clean and lossless** for a small shard fee.
-  * Swapping a gem **in the wilds** works instantly, *but **shatters the old gem*** (saving the item itself—great emergency mid-dungeon gamble!).
+  * Swapping a gem **in the wilds** works instantly and **returns the old gem cleanly to your Pack** (blocked safely if Pack is full — never silently destroys a gem!).
 * **Gem Merging (3-to-1):** Three matching Act I **Chipped Gems** combine at the bench into **1 Cut Gem → 1 Flawless → 1 Prism-Cut** (*Terraria/Diablo* dopamine loop!).
 * **Runic Pairings (2–3 Socket Combos):** Specific left-to-right gem sequences unlock subtle named **Socket Resonances** (e.g., `Diamond + Hex` = *Bell-Ringer*: perfect interrupts chime loudly and refund extra `Chrono-Charge`).
 
@@ -126,7 +126,7 @@ Each body part targets **one clear gameplay lever** so players tailor *how the c
 
 ## 5. GODOT 4 IMPLEMENTATION NOTES
 * **`EquipmentLoadout` Resource (`.tres`):** Expands from 6 slots to explicit typed fields: `armor` (`hat`, `chest`, `gloves`, `pants`, `boots`, `back`), `weapons` (`main_hand`, `off_hand`), `jewelry` (`ring_l1`, `ring_l2`, `ring_r1`, `ring_r2`, `amulet`, `trinket_1`, `trinket_2`, `charm`), and `implants` (dictionary keyed by the 11 anatomical `BodyPart` enum values).
-* **`SocketContainer` Sub-Resource:** Stores `shape: SocketShape` (`DIAMOND | CIRCLE | HEX | PRISM`) and `gem: GemInstance | null`; handles clean Town unsocket vs. destructive Wilds shatter via a single flag.
+* **`SocketContainer` Sub-Resource:** Stores `shape: SocketShape` (`DIAMOND | CIRCLE | HEX | PRISM`) and `gem: GemInstance | null`; handles lossless Town unsocket and non-destructive Wilds swap-return (blocked safely if Pack full).
 * **Stat Aggregation Order (Prevent Exploits):** `BaseStats → Gear Flats → Socket Gems → Jewelry (with Ring Hand Polarity & Diminishing Returns) → Body Implants (sub-linear curve) → Food Buffs → Resonance Load Modifier`.
 * **Colorblind-Safe Icons:** Distinct geometric silhouettes (`Diamond / Circle / Hex / Tri-Circle`) rendered directly alongside gem colors on HUD tooltips and paper-doll UI.
-* **`meta_save.json` Sync:** Stores all 14+2 equipped slots, installed 11-part `implants`, and unlocked *Riddle/Codex* progress; spare rings, trinkets, loose gems, and uninstalled implants stay in `seed_save.json` / Active Backpack carryover.
+* **`live_save.json` Atomic Sync:** Stores all 14+2 equipped slots, installed 11-part `implants`, **Field Bag (`36–48`)**, **Migration Pack (`12–24`)**, loose gems, and *Riddle/Codex* progress together under one `commit_version` (promoted to `meta_archive.json` only at Seed Migration!).

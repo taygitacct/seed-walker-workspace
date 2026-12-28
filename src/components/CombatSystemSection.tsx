@@ -5,9 +5,14 @@ import {
   WEAPON_FAMILIES,
 } from '../data/combatData';
 import {
+  COMBAT_FEEL_TARGETS,
   computeMasteryScaling,
+  computeWaxWaneThreat,
+  interpolateEndlessAnchor,
   simulateCombatBalance,
+  simulateFullHeroPower,
   type GateDifficulty,
+  type ThreatRankType,
 } from '../lib/combatScaling';
 
 interface CombatSystemSectionProps {
@@ -23,7 +28,7 @@ const PAD_B = 28;
 const PLOT_W = CHART_WIDTH - PAD_L - PAD_R;
 const PLOT_H = CHART_HEIGHT - PAD_T - PAD_B;
 const MAX_X_LEVEL = 300;
-const MAX_Y_MULT = 5.0; // visual cap for clean comparison; linear rockets off the top
+const MAX_Y_MULT = 7.0; // visual cap accommodating Hero Power = Mastery x External Pool
 
 function toX(level: number): number {
   return PAD_L + (Math.min(MAX_X_LEVEL, Math.max(1, level)) / MAX_X_LEVEL) * PLOT_W;
@@ -43,8 +48,10 @@ function buildCurvePath(points: { x: number; y: number }[]): string {
 export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps) {
   const [targetingId, setTargetingId] = useState<'soft-lock' | 'action-aim'>('soft-lock');
   const [masteryLevel, setMasteryLevel] = useState(50);
-  const [seedLoop, setSeedLoop] = useState(12);
+  const [seedLoop, setSeedLoop] = useState(5);
   const [difficulty, setDifficulty] = useState<GateDifficulty>('standard');
+  const [rankType, setRankType] = useState<ThreatRankType>('normal');
+  const [grinderMode, setGrinderMode] = useState(false);
 
   const activeTargeting =
     TARGETING_MODES.find((mode) => mode.id === targetingId) ?? TARGETING_MODES[0];
@@ -54,28 +61,40 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
     [masteryLevel, seedLoop, difficulty]
   );
 
+  const fullPower = useMemo(() => {
+    const anchor = interpolateEndlessAnchor(seedLoop);
+    const externalPool = grinderMode ? Math.min(2.15, anchor.expectedExternalPool + 0.45) : anchor.expectedExternalPool;
+    const effectiveLevel = grinderMode ? Math.max(masteryLevel, anchor.expectedLevel * 3) : masteryLevel;
+    return simulateFullHeroPower(effectiveLevel, seedLoop, externalPool, 1, 1, rankType);
+  }, [masteryLevel, seedLoop, rankType, grinderMode]);
+
+  const feelTarget = COMBAT_FEEL_TARGETS[rankType];
+
   const chartPaths = useMemo(() => {
     const levels: number[] = [];
     for (let lv = 1; lv <= MAX_X_LEVEL; lv += 6) levels.push(lv);
     if (levels[levels.length - 1] !== MAX_X_LEVEL) levels.push(MAX_X_LEVEL);
 
-    const masteryPts = levels.map((lv) => ({
-      x: toX(lv),
-      y: toY(computeMasteryScaling(lv).rawMultiplier),
-    }));
+    const masteryPts = levels.map((lv) => {
+      const equivLoop = 1 + (lv / MAX_X_LEVEL) * 24;
+      const anchor = interpolateEndlessAnchor(equivLoop);
+      return {
+        x: toX(lv),
+        y: toY(computeMasteryScaling(lv).rawMultiplier * anchor.expectedExternalPool),
+      };
+    });
 
     const linearPts = levels.map((lv) => ({
       x: toX(lv),
       y: toY(1 + (lv * 12) / 100),
     }));
 
-    // Map loop 1..40 roughly across mastery axis for side-by-side threat pacing reference
     const threatPts = levels.map((lv) => {
-      const equivLoop = 1 + (lv / MAX_X_LEVEL) * 39;
-      const snapshot = simulateCombatBalance(lv, equivLoop, 2, difficulty);
+      const equivLoop = 1 + (lv / MAX_X_LEVEL) * 24;
+      const threat = computeWaxWaneThreat(equivLoop, 1, 1, rankType);
       return {
         x: toX(lv),
-        y: toY(snapshot.enemy.threatMultiplier),
+        y: toY(threat),
       };
     });
 
@@ -84,16 +103,16 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
       linearPath: buildCurvePath(linearPts),
       threatPath: buildCurvePath(threatPts),
     };
-  }, [difficulty]);
+  }, [rankType]);
 
   const feelColor =
-    balance.feelLabel === 'Demanding'
+    fullPower.feelLabel === 'Demanding'
       ? 'text-amber-800'
-      : balance.feelLabel === 'Balanced'
+      : fullPower.feelLabel === 'Balanced'
       ? 'text-emerald-800'
-      : balance.feelLabel === 'Crisp Veteran'
-      ? 'text-slate-900'
-      : 'text-red-700';
+      : fullPower.feelLabel === 'God-Tier Grinder'
+      ? 'text-indigo-700'
+      : 'text-slate-900';
 
   return (
     <section
@@ -110,7 +129,8 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
           </h2>
           <p className="text-xs text-slate-600 mt-0.5 max-w-2xl">
             Snappy real-time AQ3D core paired with an optional Chrono-Pause tactical beat,
-            dual targeting modes, and unlimited weapon mastery tuned against the Superman effect.
+            dual targeting modes, 7 weapon families (including Ranged), and derived enemy threat
+            that keeps normal progression balanced while rewarding dedicated grinders.
           </p>
         </div>
         <button
@@ -181,14 +201,14 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <div>
             <h3 className="text-sm font-semibold text-slate-900">
-              Anti-Superman Scaling Lab (Unlimited Mastery vs. Loop Threat)
+              Derived Balance &amp; TTK Lab (Hero Power incl. Gear Pool vs. Threat)
             </h3>
             <p className="text-xs text-slate-600 mt-0.5">
-              Slide Mastery Level and Seed Loop to verify how logarithmic scaling rewards endless replays without trivializing dungeons.
+              Enemy threat derives from expected Hero Power (Mastery × Gear Pool) ÷ TargetRatio. Toggle Grinder Mode to verify over-leveling payoff.
             </p>
           </div>
           <span className={`text-xs font-semibold ${feelColor}`}>
-            Feel: {balance.feelLabel} ({balance.effectiveRatio.toFixed(2)}× ratio)
+            Feel: {fullPower.feelLabel} ({fullPower.actualRatio.toFixed(2)}× · ~{fullPower.estimatedTtkSec}s TTK)
           </span>
         </div>
 
@@ -200,7 +220,7 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
                   Weapon Mastery Level (No Cap)
                 </label>
                 <span className="font-mono font-semibold text-slate-900 tabular-nums">
-                  Lv. {balance.mastery.level} · {balance.mastery.prestigeTier}
+                  Lv. {fullPower.level} · {balance.mastery.prestigeTier}
                 </span>
               </div>
               <input
@@ -220,7 +240,7 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
                   Seed Loop Count
                 </label>
                 <span className="font-mono font-semibold text-slate-900 tabular-nums">
-                  Loop {balance.enemy.loop}
+                  Loop {fullPower.loop}
                 </span>
               </div>
               <input
@@ -234,8 +254,45 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
               />
             </div>
 
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="space-y-1">
+                <div className="text-xs font-medium text-slate-700">Enemy Rank</div>
+                <div
+                  role="group"
+                  aria-label="Select enemy rank"
+                  className="inline-flex items-center rounded-md border border-slate-200 bg-slate-100 p-0.5"
+                >
+                  {(['normal', 'elite', 'boss'] as const).map((r) => (
+                    <button
+                      key={r}
+                      type="button"
+                      onClick={() => setRankType(r)}
+                      aria-pressed={rankType === r}
+                      className={`rounded px-2.5 py-1 text-xs font-medium capitalize transition-colors ${
+                        rankType === r
+                          ? 'bg-white text-slate-900'
+                          : 'text-slate-600 hover:text-slate-900'
+                      }`}
+                    >
+                      {r}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <label className="inline-flex items-center gap-2 text-xs font-medium text-slate-700 cursor-pointer pt-4">
+                <input
+                  type="checkbox"
+                  checked={grinderMode}
+                  onChange={(e) => setGrinderMode(e.target.checked)}
+                  className="accent-slate-900 rounded"
+                />
+                3× Grinder Over-Level
+              </label>
+            </div>
+
             <div className="space-y-1.5">
-              <div className="text-xs font-medium text-slate-700">Gate Difficulty</div>
+              <div className="text-xs font-medium text-slate-700">Gate Difficulty (behavior/depth modifier)</div>
               <div
                 role="group"
                 aria-label="Select dungeon gate difficulty"
@@ -268,21 +325,21 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
 
             <div className="grid grid-cols-2 gap-3 border-t border-slate-200 pt-4 text-xs">
               <div>
-                <div className="text-slate-500">Sub-Linear Power</div>
+                <div className="text-slate-500">Full Hero Power</div>
                 <div className="font-mono text-base font-semibold text-slate-900 tabular-nums">
-                  +{balance.mastery.rawBonusPct}%
+                  {fullPower.heroPower.toFixed(2)}×
                 </div>
                 <div className="text-[11px] text-slate-500 tabular-nums">
-                  vs. +{balance.mastery.linearSupermanBonusPct}% linear
+                  Gear pool {fullPower.externalPoolMult.toFixed(2)}× included
                 </div>
               </div>
               <div>
-                <div className="text-slate-500">Enemy Loop Threat</div>
+                <div className="text-slate-500">Derived Enemy Threat</div>
                 <div className="font-mono text-base font-semibold text-slate-900 tabular-nums">
-                  {balance.enemy.threatMultiplier.toFixed(2)}×
+                  {fullPower.enemyThreat.toFixed(2)}×
                 </div>
                 <div className="text-[11px] text-slate-500 leading-snug">
-                  {balance.enemy.behaviorTier}
+                  {feelTarget.baseHp} base HP · {feelTarget.targetTtkMinSec}–{feelTarget.targetTtkMaxSec}s target TTK
                 </div>
               </div>
               <div>
@@ -292,9 +349,9 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
                 </div>
               </div>
               <div>
-                <div className="text-slate-500">Horizontal Perks</div>
+                <div className="text-slate-500">Base Damage / Hit</div>
                 <div className="font-mono text-sm font-semibold text-slate-900 tabular-nums">
-                  {balance.mastery.horizontalPerksUnlocked} active traits
+                  {feelTarget.baseDamagePerHit} dmg ({feelTarget.hitsToKillPlayerApprox})
                 </div>
               </div>
             </div>
@@ -307,7 +364,7 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
               role="img"
               aria-label="Comparison chart of sub-linear mastery scaling versus loop threat and naive linear scaling"
             >
-              {[1, 2, 3, 4, 5].map((tick) => (
+              {[1, 2, 3, 4, 5, 6, 7].map((tick) => (
                 <g key={tick}>
                   <line
                     x1={PAD_L}
@@ -364,8 +421,8 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
                 strokeWidth={2.5}
               />
               <circle
-                cx={toX(balance.mastery.level)}
-                cy={toY(balance.mastery.rawMultiplier)}
+                cx={toX(fullPower.level)}
+                cy={toY(fullPower.heroPower)}
                 r={4.5}
                 fill="#0f172a"
                 stroke="#ffffff"
@@ -375,15 +432,15 @@ export function CombatSystemSection({ onOpenDocument }: CombatSystemSectionProps
             <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[11px] text-slate-600">
               <span className="inline-flex items-center gap-1.5">
                 <span className="inline-block h-0.5 w-4 bg-slate-900" aria-hidden="true" />
-                Seed-Walker Mastery (no cap)
+                Full Hero Power (Mastery × Gear Pool)
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="inline-block h-0.5 w-4 border-t-2 border-dashed border-emerald-700" aria-hidden="true" />
-                Matched Loop Threat (Loops 1–40)
+                Derived Threat ({rankType}, Loops 1–25)
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="inline-block h-0.5 w-4 border-t-2 border-dotted border-red-700" aria-hidden="true" />
-                Naive Linear &ldquo;Superman&rdquo; Growth (clipped at 5×)
+                Naive Linear &ldquo;Superman&rdquo; Growth (clipped at 7×)
               </span>
             </div>
           </div>

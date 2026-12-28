@@ -24,7 +24,7 @@ Gamer ducked. Glass exploded behind their heel as a row of purple grow-lamps pop
 
 Out of the green steam plunged **The Crowned Rook-Mother**—a towering **Robo-Crow** stitched from billboard copper, razor cyan optical rings, sheet-metal feathers, and braided mycelium sparking behind her wings.
 
-“Aw geez,” P.I.P. darted around Gamer’s visor, blue light bouncing off falling glass. “That’s a *lot* of angry crow! Mind the shards—and smash the copper splice boxes holding her nest together!”
+“Oh, crumbs,” P.I.P. darted around Gamer’s visor, blue light bouncing off falling glass. “That’s a *lot* of angry crow! Mind the shards—and smash the copper splice boxes holding her nest together!”
 
 *First pass.*
 

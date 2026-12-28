@@ -8,6 +8,31 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed — Step 0.1 Build Decisions (`BUILD_PROGRESS.md` & Godot `4.7.2`)
+* Created `BUILD_PROGRESS.md` recording the locked decision sheet from `GEMINI_BUILD_GUIDE.md` (recommendations accepted): **Godot `4.7.2` (standard build)**, **GDScript only** for the vertical slice, **`~5 × 5 km`** Act I map *(origin shifting dropped for now)*, **`36`-slot Field Bag** *(`12–24` limit applies only to Migration Pack)*, simple place/remove building in slice, ranged family deferred until after the slice, one preset hero in slice, single-player only, grey-box first + 1 full outfit sprite/voxel test, **`12–15 hrs` Loop 1 / `6–8 hrs` repeats**, and balance targets (`climb 0.85 / matched 1.2 / overpowered 1.8 / boss 1.05`).
+* Synced `AGENTS.md`, `CANON_GLOSSARY.md`, and added a slice-override header to `public/assets/aistudio/seed_walker_godot4_technical_plan.md`. Left `novel/`, `public/assets/novel/`, and `src/` untouched.
+
+### Fixed & Added — Full `Seed-Walker design review.md` Remediation (`61` Workspace Docs)
+* **Derived Balance Math, TTK & Grinder Freedom (`src/lib/combatScaling.ts`, `CombatSystemSection.tsx`):**
+  * Replaced mismatched threat math with `EnemyThreat = ExpectedHeroPower(mastery × expectedExternalPool) ÷ TargetRatio` so the Loop 1–1,000 documented table matches formulas identically **with** the external gear bonus pool included.
+  * Added explicit `COMBAT_FEEL_TARGETS` (`Normal: 185 HP / 14 dmg / 4–7s TTK`, `Elite: 520 HP / 26 dmg / 14–22s TTK`, `Boss: 2,100 HP / 38 dmg / 60–110s TTK`).
+  * Honored full Act I systems + grinder freedom: grinding hard in a tier legitimately reaches `2.25×+` (*God-Tier Grinder*) power for that level or zone.
+* **Single-Page Conflict-Free Controls (`seed_walker_core_qol_and_controls_spec.md`):**
+  * Mapped missing `Block/Parry`, `Heavy Attack`, `Off-Hand`, `Build Mode (Place/Remove/Rotate/Undo)`, `Quick Food/Tonic`, moved `Skills 1–4` to `Hold LT + Face`, moved `Interact` to `A` (bottom button), and separated `Race Restart` (`Backspace / Hold Menu`) from `R` Era-Shift.
+* **Atomic Single-Snapshot Save (`seed_walker_menus_options_and_autosave_plan.md`):**
+  * Replaced split wilds saves with atomic **`live_save.json`** (monotonic `commit_version`) holding the complete live character + Seed state, eliminating the gear-duplication crash window; promotes to `meta_archive.json` only after locking `pre_migration_autosave`.
+* **Four Spec Clashes Resolved Across Specs, Glossary & UI:**
+  * Raw material stack cap = **`999`** (`99` food/consumables, `1` gear); wilds gem swap **returns old gem to pack**; *Static Tempest* unlocks **`Loop 4+`** (or `>125%` Beacon Resonance); Options menu = **`5 tabs`**.
+* **World Size, Hero Render & Pre-M0 Engine Locks (`seed_walker_godot4_technical_plan.md`):**
+  * Locked **3D voxel hero w/ pixel-style shader** (matches `.glb` vehicles, eliminates ~32k sprite frames / 133 MB/set).
+  * Set Act I playable basin to **`12–16 km`** (framed by `24 km` vistas) with **`G-0` Training Vault (`2.5 km` out)** so the minute-22 dungeon beat is reachable on foot.
+  * Pinned **`Godot 4.3.0.stable .NET`**, added **Spike 0** C# ↔ `godot_voxel` interop check with fallback ladder, and added a live `Basalt Stalker` enemy to **M0**.
+* **New Spec (`seed_walker_pre_m0_production_addendum.md`):**
+  * Act I Build Mode (`12` starter blocks), digging protection + chunk-local nav rebaking, **7th Weapon Family (Ranged)**, **Split Bag (`36–48` Field Bag / `12–24` Migration Pack)**, Act I rented room + 2 planters, enemy AI rules + M0–M2 enemy/item/recipe starter tables, solo/voice/localization/creator/run-length locks, all **6 Punch It Up hooks**, and Steam AI-disclosure / Steam Deck `12 px` / blind playtest / demo cutline notes.
+* **Originality & Adult Clarity Cleanup:**
+  * Removed public *Butters / South Park* references and *"aw geez"* phrasing (replaced with original P.I.P. quirks), clarified **The Countess** as a **mature adult** aristocrat, and removed body-part wording across prompts, canon glossary, `conceptArtData.ts`, and synced `/novel/` ↔ `/public/assets/novel/` mirrors.
+* **Tests:** Expanded `src/lib/workspaceLogic.test.ts` to validate the full Loop 1–1,000 balance table (incl. gear bonus pool), TTK bounds, grinder payoff, 7 weapon families, Split Bag constants, zero `Geode-Haven`, zero `Butters` / `aw geez` regressions, and `61` workspace docs.
+
 ### Added & Tuned — UI Micro-Specs & Endless-Play Balance Lock (`60` Workspace Docs)
 * **New Spec (`seed_walker_ui_micro_specs_and_endless_balance.md`):**
   * **Vex Rival Ghost Race Split HUD:** Top-right era-skinned split ribbon, colorblind-safe deltas (`▼/●/▲`), `45%` ghost fading inside `4 m`, pause/retry safety, post-race horn card & PB persistence.

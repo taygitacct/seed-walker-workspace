@@ -48,7 +48,7 @@ Gamer jumped backward cleanly until their spine thudded hard against damp stone,
 
 Gamer blinked hard at the hovering light, tracking the warm smear of brass wings against black rock. “You… read my mind?”
 
-“Just the loud parts!” P.I.P. squeaked apologetically, wings tucking flush with genuine mortification. “Honest! Pod-tether quirk—I cracked your hatch open, so sometimes feelings leak out sideways. I promise not to read your embarrassing dreams! Oh—aw geez—”
+“Just the loud parts!” P.I.P. squeaked apologetically, wings tucking flush with genuine mortification. “Honest! Pod-tether quirk—I cracked your hatch open, so sometimes feelings leak out sideways. I promise not to read your embarrassing dreams! Oh—pebbles and gears—”
 
 P.I.P.’s warm amber beam snapped abruptly up toward the low jagged stone roof. The light flattened, turning sharp and narrow as it traced a long black hairline fissure overhead.
 

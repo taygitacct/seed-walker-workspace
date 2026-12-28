@@ -10,7 +10,7 @@ This document preserves your **original pitch** alongside the **structured game-
 * **Time Frame:** Time travel mechanics tied directly to progression (**more gear!**).
 * **Genres / Vibe:** Reality / Fiction / Sci-Fi / Fantasy blend.
 * **Protagonist (*The Unlisted Seed-Walker*):** An ordinary, non-"Chosen One" sleeper whom a lonely **P.I.P.** accidentally woke up early—blending ***Free Guy* heart** (falling genuinely in love with the towns, quirks, and "background" cast) with ***Ready Player One* curiosity** (obsessed with secrets, vertical routes, rival races, creator clues, and **awesome GEAR!**).
-* **Companion (*P.I.P.*):** Earnest, sweet-natured, slightly nervous AI lantern/drone inspired by *Butters* (*South Park*)—happily brushes off *Vex*'s snark, ready with terrible puns and warm pick-me-ups, apologizes when accidentally reading your mind, and grows from timid helper to brave heart as it learns its true place in the world.
+* **Companion (*P.I.P.*):** Earnest, sweet-natured, slightly nervous AI lantern/drone with original warm quirks—happily brushes off *Vex*'s snark, ready with terrible puns and warm pick-me-ups, apologizes when accidentally reading your mind, and grows from timid helper to brave heart as it learns its true place in the world.
 * **World Structure:** Towns / Cities / Metropolis across **Earth and the Moon**.
 * **Vehicles:** Earlier *Final Fantasy*-style concept where **the player becomes the vehicle** (Earth / Water / Space).
 * **Loop Twist (Endgame Reset):** Once the player reaches the end of a playthrough, the loop begins over in a **new Seed**, allowing them to carry **only their active inventory** (no saved storages).

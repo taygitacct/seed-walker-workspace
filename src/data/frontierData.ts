@@ -59,9 +59,9 @@ export const ACCENT_PACKS: AccentPackName[] = [
 ];
 
 export const GATE_ANCHORS: GateAnchorSpec[] = [
-  { id: 'G-A', name: 'The Basalt Maw', baseAngleDeg: 325, baseRadiusPct: 79 },
-  { id: 'G-B', name: 'The Sunken Weir Arch', baseAngleDeg: 112, baseRadiusPct: 77 },
-  { id: 'G-C', name: 'The Split-Bulkhead Descent', baseAngleDeg: 222, baseRadiusPct: 86 },
+  { id: 'G-A', name: 'The Basalt Maw (6–7 km)', baseAngleDeg: 325, baseRadiusPct: 79 },
+  { id: 'G-B', name: 'The Sunken Weir Arch (6–7 km)', baseAngleDeg: 112, baseRadiusPct: 77 },
+  { id: 'G-C', name: 'The Split-Bulkhead Descent (7–8 km)', baseAngleDeg: 222, baseRadiusPct: 86 },
 ];
 
 export const SIDE_TOWNS: SideTownSpec[] = [

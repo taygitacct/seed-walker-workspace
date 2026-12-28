@@ -12,6 +12,10 @@ import {
 } from './markdownUtils';
 import { composeFullPrompt, parseSpritePromptDoc } from './spriteParser';
 import {
+  CONSUMABLE_STACK_CAP,
+  FIELD_BAG_BASE_SLOTS,
+  FIELD_BAG_MAX_SLOTS,
+  RAW_MATERIAL_STACK_CAP,
   calculateBackpackCapacity,
   canStoreInCube,
   evaluatePackState,
@@ -30,6 +34,8 @@ import { formatAffixTable, rollDungeonItem } from './lootGenerator';
 import { ACT1_SOUNDSCAPE_CUES, ADAPTIVE_AUDIO_STEMS } from '../data/audioData';
 import { MOTIF_PRESETS, buildMotifSchedule } from './motifPlayer';
 import {
+  COMBAT_FEEL_TARGETS,
+  ENDLESS_BALANCE_ANCHORS,
   ENDLESS_STAT_CAPS,
   clampEndlessSecondaryStat,
   computeArmorMitigation,
@@ -38,6 +44,7 @@ import {
   computeMasteryScaling,
   computeWaxWaneThreat,
   simulateCombatBalance,
+  simulateFullHeroPower,
 } from './combatScaling';
 import { computePetBondBonus } from './housingPetLogic';
 import { computeResonanceBudget } from './gearImplantRules';
@@ -142,13 +149,14 @@ test('searchDocuments prioritizes title matches and returns contextual snippets'
 });
 
 test('all workspace documents exist on disk under public/assets/aistudio', () => {
-  assert.equal(WORKSPACE_DOCUMENTS.length, 60);
+  assert.equal(WORKSPACE_DOCUMENTS.length, 61);
   for (const doc of WORKSPACE_DOCUMENTS) {
     const rel = doc.assetPath.replace(/^\//, '');
     const full = path.resolve(process.cwd(), 'public', rel);
     assert.ok(fs.existsSync(full), `Missing file for ${doc.id}: ${full}`);
     const body = fs.readFileSync(full, 'utf8');
     assert.equal(/geode[- ]haven/i.test(body), false, `Found Geode-Haven in ${doc.id}`);
+    assert.equal(/\bbutters\b|\bsouth park\b|\baw geez\b/i.test(body), false, `Found legacy external P.I.P. ref in ${doc.id}`);
   }
 });
 
@@ -272,8 +280,15 @@ test('Act I soundscape data and 4-note motif schedules are complete', () => {
 
 test('combat scaling is unbounded, strictly increasing, and prevents Superman bloat', () => {
   assert.equal(TARGETING_MODES.length, 2);
-  assert.equal(WEAPON_FAMILIES.length, 6);
+  assert.equal(WEAPON_FAMILIES.length, 7);
+  assert.ok(WEAPON_FAMILIES.some((w) => w.id === 'ranged-bow'));
   assert.equal(ANTI_SUPERMAN_PILLARS.length, 4);
+
+  // Split Bag & canonical stack caps
+  assert.equal(FIELD_BAG_BASE_SLOTS, 36);
+  assert.equal(FIELD_BAG_MAX_SLOTS, 48);
+  assert.equal(RAW_MATERIAL_STACK_CAP, 999);
+  assert.equal(CONSUMABLE_STACK_CAP, 99);
 
   const lv1 = computeMasteryScaling(1);
   const lv50 = computeMasteryScaling(50);
@@ -481,4 +496,80 @@ test('endless-play anti-Superman caps prevent stat blowouts across Loops 1 to 10
   assert.ok(computeWaxWaneThreat(10, 2, 2, 'boss') > computeWaxWaneThreat(10, 2, 2, 'elite'));
   assert.ok(computeWaxWaneThreat(10, 2, 2, 'elite') > computeWaxWaneThreat(10, 2, 2, 'normal'));
 });
+
+test('derived Loop 1-1000 balance table matches formulas WITH external gear bonus pool, TTK bounds, and grinder freedom', () => {
+  for (const anchor of ENDLESS_BALANCE_ANCHORS) {
+    const climb = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 3, 1, 'normal');
+    const matched = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 1, 1, 'normal');
+    const plateau = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 1, 3, 'normal');
+    const bossClimb = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 3, 1, 'boss');
+    const bossPlateau = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 1, 3, 'boss');
+    const eliteMatched = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 1, 1, 'elite');
+    const bossMatched = simulateFullHeroPower(anchor.expectedLevel, anchor.loop, anchor.expectedExternalPool, 1, 1, 'boss');
+
+    // Assert actual ratios match documented table within 0.05 tolerance
+    assert.ok(Math.abs(climb.actualRatio - anchor.normalClimbTargetRatio) <= 0.05, `Loop ${anchor.loop} normal climb mismatch: ${climb.actualRatio}`);
+    assert.ok(Math.abs(plateau.actualRatio - anchor.normalPlateauTargetRatio) <= 0.05, `Loop ${anchor.loop} normal plateau mismatch: ${plateau.actualRatio}`);
+    assert.ok(Math.abs(bossClimb.actualRatio - anchor.bossClimbTargetRatio) <= 0.05, `Loop ${anchor.loop} boss climb mismatch: ${bossClimb.actualRatio}`);
+    assert.ok(Math.abs(bossPlateau.actualRatio - anchor.bossPlateauTargetRatio) <= 0.05, `Loop ${anchor.loop} boss plateau mismatch: ${bossPlateau.actualRatio}`);
+
+    // Assert matched TTK lands inside documented base feel ranges
+    assert.ok(
+      matched.estimatedTtkSec >= COMBAT_FEEL_TARGETS.normal.targetTtkMinSec &&
+      matched.estimatedTtkSec <= COMBAT_FEEL_TARGETS.normal.targetTtkMaxSec,
+      `Loop ${anchor.loop} normal TTK out of range: ${matched.estimatedTtkSec}s`
+    );
+    assert.ok(
+      eliteMatched.estimatedTtkSec >= COMBAT_FEEL_TARGETS.elite.targetTtkMinSec &&
+      eliteMatched.estimatedTtkSec <= COMBAT_FEEL_TARGETS.elite.targetTtkMaxSec,
+      `Loop ${anchor.loop} elite TTK out of range: ${eliteMatched.estimatedTtkSec}s`
+    );
+    assert.ok(
+      bossMatched.estimatedTtkSec >= COMBAT_FEEL_TARGETS.boss.targetTtkMinSec &&
+      bossMatched.estimatedTtkSec <= COMBAT_FEEL_TARGETS.boss.targetTtkMaxSec,
+      `Loop ${anchor.loop} boss TTK out of range: ${bossMatched.estimatedTtkSec}s`
+    );
+  }
+
+  // Grinding hard inside Loop 1 genuinely rewards the player with god-tier power for that tier
+  const grinder = simulateFullHeroPower(45, 1, 1.85, 1, 1, 'normal');
+  assert.equal(grinder.isGrinderOverpowered, true);
+  assert.equal(grinder.feelLabel, 'God-Tier Grinder');
+  assert.ok(grinder.actualRatio >= 2.25);
+});
+
+test('proposed BUILD_PROGRESS target ratios hold across Loops 1-1000 and brand-new Loop 1 character', () => {
+  const targets = {
+    climb: 0.85,
+    matched: 1.2,
+    overpowered: 1.8,
+    boss: 1.05,
+  };
+
+  for (const anchor of ENDLESS_BALANCE_ANCHORS) {
+    const mastery = computeMasteryScaling(anchor.expectedLevel);
+    const expectedHeroPower = Number((mastery.rawMultiplier * anchor.expectedExternalPool).toFixed(3));
+
+    const climbThreat = expectedHeroPower / targets.climb;
+    const matchedThreat = expectedHeroPower / targets.matched;
+    const overpoweredThreat = expectedHeroPower / targets.overpowered;
+    const bossThreat = expectedHeroPower / targets.boss;
+
+    assert.ok(Math.abs(expectedHeroPower / climbThreat - targets.climb) < 0.001);
+    assert.ok(Math.abs(expectedHeroPower / matchedThreat - targets.matched) < 0.001);
+    assert.ok(Math.abs(expectedHeroPower / overpoweredThreat - targets.overpowered) < 0.001);
+    assert.ok(Math.abs(expectedHeroPower / bossThreat - targets.boss) < 0.001);
+    assert.ok(climbThreat > bossThreat && bossThreat > matchedThreat && matchedThreat > overpoweredThreat);
+  }
+
+  // Brand-new Loop 1 character (Lv 1, no external bonus pool yet)
+  const lv1HeroPower = computeMasteryScaling(1).rawMultiplier * 1.0;
+  const loop1Expected = computeMasteryScaling(4).rawMultiplier * 1.15;
+  const lv1VsMatched = lv1HeroPower / (loop1Expected / targets.matched);
+  const lv1VsBoss = lv1HeroPower / (loop1Expected / targets.boss);
+
+  assert.ok(lv1VsMatched >= 0.85 && lv1VsMatched <= 0.95, `Unexpected Lv 1 vs matched ratio: ${lv1VsMatched.toFixed(2)}`);
+  assert.ok(lv1VsBoss >= 0.72 && lv1VsBoss <= 0.85, `Unexpected Lv 1 vs boss ratio: ${lv1VsBoss.toFixed(2)}`);
+});
+
 

@@ -14,7 +14,7 @@ Late-afternoon haze hung copper-orange over New Babel’s drowned bay, just like
 
 Behind Gamer, strapped tight inside their waterproof canvas pack, sat the **Mk. II Alloy Cube**, **Saffron’s spore-smudged mug** wrapped in wool, **Toby’s dry button**, and the quiet **brass coat rivet**. On their boots and forearms rode the freshly bolted **Hydro-Core**, humming low around Kade’s **Gyro-Piston**—Bridget’s weld seams still smelling faintly of flux and hot brass.
 
-“Aw geez,” P.I.P. said, drifting sideways against a wet gust and tucking its cyan fins close to its shell. “Weather board said mild chop! Somebody cranked the tub up to full boil, pal. Good thing Bridget sealed those seams twice!”
+“Well, fizz and gravel,” P.I.P. said, drifting sideways against a wet gust and tucking its cyan fins close to its shell. “Weather board said mild chop! Somebody cranked the tub up to full boil, pal. Good thing Bridget sealed those seams twice!”
 
 Gamer rested a hand on the trembling railing, squinting out past the crumbling six-lane overpass pylons. Out where the neon-lit bay dropped black toward the trench, a sunken harbor buoy flashed amber—*D. A. F-sharp. E.*—sounding half-drowned before the next wave swallowed it.
 

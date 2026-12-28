@@ -181,8 +181,8 @@ Locked during completion of the companion novel (`/novel/seed_walker_complete_fi
   * **Unlock Rule:** Clearing *The White Atrium* (`SC-51` / *Open Sky* ending) on **`loop_count >= 10`** (`meta_save.json`) appends an unskippable first-time post-credits cut after the final **`…E4`** starfield chime and sets `countess_awakened = true` (replayable thereafter from the *Echo Archive*).
 * **Canon Role:** The sovereign power quietly running **Calder Vail (*The Architect*)** the entire time. Vail's *Layer 0* museum hangs inside her vaulted hall as a tiny glass paperweight—a tether rising out of his own ceiling. The faint **`…E4`** signal returning to the *Seed Engine* in `SC-52` is the sound of her distant black-glass receiver clicking off.
 * **Visual Silhouette & Design Brief:**
-  * Gothic aristocratic lethality inspired by *Lady Dimitrescu* (porcelain skin, ember-calm smiling eyes, wide-brimmed black velvet hat, high-collared midnight gown laced in crimson silk and tarnished gold, dark silk gloves, gilt key ring).
-  * **Short in stature** (smaller than the hall's brass candle-stands, towering purely through presence and dread rather than height).
-  * **Exaggerated anime-stylized curves**—pronounced full bust, narrow cinched waist, wide sculpted hips, and thick poised thighs moving beneath a split velvet hem.
+  * **Adult Age Lock:** Explicitly a **mature adult woman** with poised, timeless aristocratic features radiating calm gothic dread.
+  * Gothic aristocratic lethality (porcelain skin, ember-calm smiling eyes, wide-brimmed black velvet hat, high-collared midnight gown laced in crimson silk and tarnished gold, dark silk gloves, gilt key ring).
+  * **Compact stature** (smaller than the hall's brass candle-stands, towering purely through presence, tailored silhouette, and authority rather than height).
 * **Stinger Sequence & Final Beat:** Stepping from the shadowed arch to turn Vail's *Layer 0* sphere in her gloved palm, her overwhelming white-gold and crimson radiance ignites the hall, cracks the gallery clockface, and makes **time itself shudder** backward and freeze—closing on the exact final line: **`The Countess has woken.`**
 

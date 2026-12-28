@@ -601,7 +601,7 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     imagePath: '/src/assets/images/countess_key_art_1798409978716.jpg',
     alt: 'Painterly gothic anime key art of The Countess standing poised beneath a dark obsidian vaulted archway, wearing a wide-brimmed black velvet hat, high-collared midnight-velvet gown laced in crimson silk and antique gold, silk gloves holding gilt keys, backlit by stark white-gold and arterial crimson light',
     summary:
-      'True sovereign power quietly running Calder Vail the entire time. Fuses classic gothic aristocratic poise with short petite stature and bold curvy anime-stylized proportions, holding antique gilt keys beneath a wide-brimmed velvet hat.',
+      'True sovereign power quietly running Calder Vail the entire time. Fuses classic gothic aristocratic poise with mature adult features, compact commanding stature, and antique gilt keys beneath a wide-brimmed velvet hat.',
     wardrobeNote:
       'Breaks Seed-Walker’s cozy amber/cyan rule completely—midnight velvet, crimson silk lacing, tarnished gold, and blinding white-gold rim light.',
     reviewPrompt:
@@ -683,7 +683,7 @@ export const ACT1_CONCEPT_ART: ConceptArtItem[] = [
     summary:
       'Climax keyframe for the final page of the novel and Loop 10+ game stinger: her radiance blows open the dark cathedral, ripples the slate like water, splits the gallery clockface backward in time, and freezes floating dust into glowing halos.',
     wardrobeNote:
-      'Low-angle framing amplifies her overwhelming aura while preserving her petite stature and bold silhouette.',
+      'Low-angle framing amplifies her overwhelming authority while preserving her compact, commanding adult silhouette.',
     reviewPrompt:
       'Final beat cuts straight from this overexposed crimson-gold bloom to obsidian title card: “The Countess has woken.”',
     sourceDocId: 'countess-prompts',

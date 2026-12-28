@@ -36,7 +36,7 @@ Gamer’s grip locked around **Bram’s starter pickaxe**. Their thumb brushed t
 
 Beside Gamer’s ear, **P.I.P.** drifted back an inch. Its blue fins trembled; every scrap of humor stripped down to frightened quiet.
 
-“Aw geez… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
+“Wait a tick… Vex?” P.I.P. whispered over the link. “No—that’s *not* the Vex from this cycle. Look at the timestamp. Shredded to zero. Remember when we said we’d share a honey-bun next time? *They stayed behind all by themselves.*”
 
 Echo-Vex’s cracked visor tilted half an inch toward the drone. Pale red flared behind the broken seam.
 

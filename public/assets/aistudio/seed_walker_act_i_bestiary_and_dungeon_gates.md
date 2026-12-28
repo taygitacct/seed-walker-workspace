@@ -62,7 +62,7 @@ Only the **exterior entrance threshold** is authored here—serving as a monumen
 Interacting with each gate's foreground console (winch bell, rune dial, or pressure terminal) opens a lightweight **Descent Setup** overlay before generating the dungeon instance:
 1. **Difficulty Tier:** *Survey* (relaxed gather/explore, lower Magic odds) · *Delve* (standard Loop 1 balance) · *Abyssal* (harder elites, stronger Cursed/Unique odds) · *Apex* (Loop 2+ unlock, double affixes & boss surges).
 2. **Depth Choice:** *Shallow (2 Floors)* · *Standard (3–4 Floors)* · *Deep Dive (5+ Floors w/ Vault Boss)*.
-3. **Weather / Drift Modifier (Loop 2+):** *Calm Baseline*, *Humid Drift*, *Misplaced Monsoon* (boosts water/spore affixes), *Gale Squall*, or *Static Tempest* (Loop 3+, high Cursed/Unique weight).
+3. **Weather / Drift Modifier (Loop 2+):** *Calm Baseline*, *Humid Drift*, *Misplaced Monsoon* (boosts water/spore affixes), *Gale Squall*, or *Static Tempest* (**Loop 4+**, or `>125%` Beacon Resonance; high Cursed/Unique weight).
 4. **Era-Shift State (when gear unlocked):** Toggle *Past (Fantasy)*, *Present (Reality-Fiction)*, or *Future (Sci-Fi)* before descent using Chrono-Charge.
 5. **Fresh Seed Roll:** Generates a brand-new dungeon layout on the spot every entry—replayable endlessly within the same run.
 

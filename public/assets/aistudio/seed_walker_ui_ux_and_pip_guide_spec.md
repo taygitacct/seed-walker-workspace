@@ -133,7 +133,7 @@ Because *Seed-Walker*'s Act III **Seed Migration** wipes bases/chests while keep
 * **Act I (*Underworld*):** Warm amber Sun-Crystal ray + floating fairy-motes + soft brass chime.
 * **Act II (*Overworld*):** Sleek cyan-amber holo-chevron + subtle distance tick + telemetry ping.
 * **Act III (*Moon*):** Crisp silver-white orbital vector + zero-G starlight line + celesta click.
-* **Loop 6+ (*Unbound*) / Loop 4+ Interference:** Rotating **tri-circle prism arrowhead**; briefly jitters with crimson/gold static during *Static Tempest* or *Calder Vail* meddling (*"Aw geez, my needle's got the hiccups!"*).
+* **Loop 6+ (*Unbound*) / Loop 4+ Interference:** Rotating **tri-circle prism arrowhead**; briefly jitters with crimson/gold static during *Static Tempest* or *Calder Vail* meddling (*"Oh, sparks—my needle's got the hiccups!"*).
 
 ### E. Map-Agnostic Integration Contract (`GuideTargetResolver`)
 Ready to wire cleanly once real `24 km` maps and procedural dungeons are authored—returns `{ world_pos, elevation_delta, label, category, confidence }`:

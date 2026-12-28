@@ -28,14 +28,14 @@ Reviewing the *Seed Migration* sequence surfaced three foundational systems that
   1. **`Continue (Seed #XXX · Act I/II/III)`** — One-click resume into exact last safe checkpoint.
   2. **`New Seed / Load Slot`** — Supports **`3` independent Profile Slots** (or starting a fresh Seed run without overwriting another profile!).
   3. **`Seed Archive` *(Unlocks After Loop 1)*** — Warm keepsake shelf viewing completed Seeds' **Lived-Warmth Summaries**, favorite equipped loadouts, *Dream Snapshots*, and unlocked endings/stingers (*incl. `Loop 10+` replay!*).
-  4. **`Options`** — Full 4-tab settings panel (detailed below).
+  4. **`Options`** — Full **5-tab** settings panel (detailed below).
   5. **`Credits / Quit`** — Clean exit with automatic save-flush confirmation if leaving mid-session.
 
 ### B. In-Game Pause Menu (`Esc` / `Start`)
 * `Resume` · `Quick-Save & Rest Info` *(shows last auto-save timestamp: "Auto-saved 1m ago")* · `Options` · `Return to Nearest Hearth` *(unstuck / emergency rescue button without losing gear!)* · `Save & Title Screen` · `Save & Quit`.
 * **First-Time Migration Override:** Pausing inside the **Act III Migration Console** highlights **`Safe Packing Mode`** directly at the top so players never hunt through sub-menus under pressure.
 
-### C. Unified **Options Menu** (`4` Clean Tabs — Same *Diegetic Field-Pack* Look)
+### C. Unified **Options Menu** (`5` Clean Tabs — Same *Diegetic Field-Pack* Look · `12 px` Recommended / `9 px` Min at `1280×800`)
 
 | Tab | Key Settings & Defaults | Linked Game Doc |
 | :--- | :--- | :--- |
@@ -49,35 +49,38 @@ Reviewing the *Seed Migration* sequence surfaced three foundational systems that
 
 ## 3. AUTO-SAVE, CHECKPOINT & BACKUP ARCHITECTURE
 
-### A. Split File Design *(Protects Meta-Progress Even If a Seed Wipes or Corrupts!)*
+### A. Atomic Single-Snapshot Save Design *(Eliminates Wilds Gear Duplication!)*
 Per Profile Slot (`user://saves/slot_0X/`):
-1. **`meta_save.json`** — Permanent across all Seeds and Loops: **Loop Count**, **16 Equipped Carryover Gear**, **11 Body Implants**, **Highest Vehicle Core**, **Learned Recipes & Culinary Mastery**, **Unlimited Weapon Mastery XP**, **Transmog Wardrobe Archive**, **Codex / Rumor Discoveries**, **Seed Archive Keepsakes**, **`Anchor Terrace` Core + Anchored Heirlooms (Loop 3+)**, **`PetMenagerie` Bond XP**, and **`countess_awakened`** flag.
-2. **`seed_save.json`** — Current active Seed world state: `seed_id`, `24 km` modified voxel chunk deltas, **Active Backpack (`12–24`)**, open **Data-Cubes**, local chests & bases, town standing, loose `Sun-Marks`, `Unseen-Sun` clock phase, active **Displaced Weather**, cleared holds/gates, **Vendor `Buyback` buffer (last `20` sold items)**, **NPC Warmth / Gossip deck**, and current position/checkpoint.
-3. **`pre_migration_autosave/`** *(Locked Recovery Snapshot!)* — Frozen copy of **both `meta_save.json` + `seed_save.json`** captured the exact second *Echo-Vex* is defeated / before the **Seed Migration** warning opens. **Read-only until the player explicitly launches the next Seed AND saves at least once inside it** — guaranteeing nobody ever loses an heirloom item to a misclick or panic!
+1. **`live_save.json`** *(Single Atomic Commit — Monotonic `commit_version`)* — Holds **the ENTIRE live character and current Seed state together** so a crash between auto-saves can **never** duplicate a swapped chest piece or erase a newly equipped item:
+   * **Character State:** `16` Equipped Gear · `11` Body Implants · Unlimited Weapon Mastery XP · Culinary Mastery · Learned Recipes · Active Buffs · Current `HP / MP / ST / CHR`.
+   * **Split Inventory:** **Field Bag (`36–48` slots)** for exploration/crafting + curated **Migration Pack (`12–24` slots)** + non-nesting **Data-Cubes (`Mk. I–IV`)**.
+   * **Active Seed World:** `seed_id`, **`12–16 km`** modified voxel chunk deltas, local chests & bases, town standing, loose currency, `Unseen-Sun` clock phase, active **Displaced Weather**, cleared holds/gates, **Vendor `Buyback` buffer (last `20` sold items)**, **NPC Warmth / Gossip deck**, and current position/checkpoint.
+2. **`meta_archive.json`** *(Promoted ONLY at Seed Migration!)* — Permanent cross-loop record updated atomically *after* locking `pre_migration_autosave`: **Loop Count**, **Carryover Snapshot**, **Highest Vehicle Core**, **Transmog Wardrobe Archive**, **Codex / Rumor Discoveries**, **Seed Archive Keepsakes**, **`Anchor Terrace` Core + Anchored Heirlooms (Loop 3+)**, **`PetMenagerie` Bond XP**, **Time-Echo Ruin Blueprint** (your previous loop's base!), and **`countess_awakened`** flag.
+3. **`pre_migration_autosave/`** *(Locked Recovery Snapshot!)* — Frozen byte-copy of **`live_save.json` + `meta_archive.json`** captured the exact second *Echo-Vex* is defeated / before the **Seed Migration** warning opens. **Read-only until the player explicitly launches the next Seed AND saves at least once inside it** — guaranteeing nobody ever loses an heirloom item to a misclick or panic!
 4. **`backups/` (Rolling 3-Copy Ring)** — Atomic temp-file write (`.tmp` → checksum → rename) keeping the last 3 clean snapshots per profile so a sudden power cut can never brick a file.
-5. **`settings.json`** *(Global, Outside Slots)* — All Options menu preferences (including `Safe Packing Mode` and `P.I.P. Dwell`), synced cleanly across profiles and friendly to **Steam Cloud**.
+5. **`settings.json`** *(Global, Outside Slots)* — All 5-tab Options menu preferences (including `Safe Packing Mode` and `P.I.P. Dwell`), synced cleanly across profiles and friendly to **Steam Cloud**.
 
 ### B. Exact Auto-Save Trigger Matrix *(Quiet Corner Emblem — Zero Gameplay Interruption)*
 | Event Trigger | What Saves | Sanity Check / Anti-Spam Rule | Quiet UI Feedback |
 | :--- | :--- | :--- | :--- |
-| **Periodic Wilds Interval** *(every **`10 min`** in the wilds)* | `seed_save.json` | Resets whenever any other auto-save fires; skips if idle/paused, mid-attack lethal hit, or `dirty_state == false` | Small amber brass gear pulse (`1.2s`) |
-| **Entering a Town or Safe Zone** *(incl. camps & instanced hubs)* | `seed_save` + `meta_save` | **Skip if saved within last `45–60s`** (prevents door-hopping spam!) | Silent micro-pulse |
-| **Entering a Dungeon** *(passing gate threshold)* | `seed_save` + `meta_save` | Runs once per entry; skipped if re-saving within `30s` of gate setup save | Subtle bottom-right save stamp |
-| **Reaching a Mini-Boss** *(pre-room threshold)* | `seed_save` + `meta_save` | Fires once per mini-boss room (`saved_encounter_id` flag); only when not already in lethal hazard | Silent micro-pulse |
-| **After Buying or Selling at a Shop** *(any vendor/trader)* | `seed_save` + `meta_save` | **Debounced / batched** (`1.5s` idle after last click or on closing shop UI) so bulk trades make **1** write, never spam! | Micro-pulse beside corner |
-| **Reaching a Dungeon Boss** *(pre-arena threshold)* | `seed_save` + `meta_save` | Fires once per boss door (`saved_encounter_id`); restores safely outside arena fog/lock | Subtle bottom-right save stamp |
-| **Before Engaging a World Boss** *(outer warning ring)* | `seed_save` + `meta_save` | Fires **before aggro/pull** (never mid-slam); cooldown `2 min` per boss ring to prevent edge-dance spam | Quiet brass/steel pulse |
-| **Exiting a Dungeon** *(back to exterior wilds)* | `seed_save` + `meta_save` | Coalesces with nearby Town Entry if teleporting straight to a Hearth | Subtle bottom-right save stamp |
-| **Lighting a Way-Lantern / Resting / Forge / Implant / Appraisal / Rare Drop** | `seed_save` + `meta_save` | Batched on action completion (`2s` debounce); resets the `10 min` wilds timer | Soft lantern shimmer / micro-pulse |
-| **First-Time Defeat of *Echo-Vex* / Migration Console** | **Writes LOCKED `pre_migration_autosave`!** | Always bypasses cooldown — unconditional safety snapshot | Prominent emerald **`✓ AUTO-SAVED`** badge |
-| **Quit to Title / Exit Game** | Clean flush of active files | Instant confirmation prompt if mid-boss | Clean flush check |
+| **Periodic Wilds Interval** *(every **`10 min`** in the wilds)* | **`live_save.json`** *(FULL character + world — zero split drift!)* | Resets whenever any other auto-save fires; skips if idle/paused, mid-attack lethal hit, or `dirty_state == false` | Small amber brass gear pulse (`1.2s`) |
+| **Entering a Town or Safe Zone** *(incl. camps & instanced hubs)* | `live_save.json` | **Skip if saved within last `45–60s`** (prevents door-hopping spam!) | Silent micro-pulse |
+| **Entering a Dungeon** *(passing gate threshold)* | `live_save.json` | Runs once per entry; skipped if re-saving within `30s` of gate setup save | Subtle bottom-right save stamp |
+| **Reaching a Mini-Boss** *(pre-room threshold)* | `live_save.json` | Fires once per mini-boss room (`saved_encounter_id` flag); only when not already in lethal hazard | Silent micro-pulse |
+| **After Buying or Selling at a Shop** *(any vendor/trader)* | `live_save.json` | **Debounced / batched** (`1.5s` idle after last click or on closing shop UI) so bulk trades make **1** write, never spam! | Micro-pulse beside corner |
+| **Reaching a Dungeon Boss** *(pre-arena threshold)* | `live_save.json` | Fires once per boss door (`saved_encounter_id`); restores safely outside arena fog/lock | Subtle bottom-right save stamp |
+| **Before Engaging a World Boss** *(outer warning ring)* | `live_save.json` | Fires **before aggro/pull** (never mid-slam); cooldown `2 min` per boss ring to prevent edge-dance spam | Quiet brass/steel pulse |
+| **Exiting a Dungeon** *(back to exterior wilds)* | `live_save.json` | Coalesces with nearby Town Entry if teleporting straight to a Hearth | Subtle bottom-right save stamp |
+| **Lighting a Way-Lantern / Resting / Forge / Implant / Appraisal / Rare Drop** | `live_save.json` | Batched on action completion (`2s` debounce); resets the `10 min` wilds timer | Soft lantern shimmer / micro-pulse |
+| **First-Time Defeat of *Echo-Vex* / Migration Console** | **Writes LOCKED `pre_migration_autosave` + promotes `meta_archive.json`!** | Always bypasses cooldown — unconditional safety snapshot | Prominent emerald **`✓ AUTO-SAVED`** badge |
+| **Quit to Title / Exit Game** | Clean flush of active `live_save.json` | Instant confirmation prompt if mid-boss | Clean flush check |
 
 ### B2. Core Auto-Save Sanity Checks *(Anti-Spam & Anti-Corruption Guardrails)*
 1. **Shared `10 min` Timer Reset:** Every logical checkpoint auto-save resets the `10 min` wilds timer so you don't get hit with a periodic save seconds after exiting a dungeon or town.
 2. **Global Cooldown & Door-Hop Debounce:** Standard triggers enforce a **`45–60s` minimum spacing** (and per-encounter once-only flags for mini-boss / dungeon boss / world boss pull zones) so stepping back and forth across a town line or boss ring never spam-writes.
 3. **Shop Transaction Coalescing:** Buying 12 potions or clearing junk only fires **one clean auto-save** (`1.5s` idle debounce or immediately on vendor close), preserving both the new balance and the **Buyback tab** buffer.
 4. **Hazard & State Safety Gate:** Saves never overwrite the latest healthy slot while `HP <= 0`, mid-fall over a void, inside an active death rescue, or mid-corrupted chunk load.
-5. **Dirty-State & Atomic Write:** Skips redundant writes when nothing changed since the last snapshot; writes to `.tmp` → verifies checksum → swaps atomically into the rolling `3`-copy backup ring.
+5. **Dirty-State & Atomic Single-File Write:** Skips redundant writes when nothing changed since the last snapshot; increments `commit_version`, writes `live_save.json.tmp` → verifies checksum → swaps atomically into the rolling `3`-copy backup ring.
 
 ### B3. Shop & Vendor `Buyback` Tab *(Accident Protection)*
 * Every vendor across all Acts (*Pick & Cloak Outfitters*, *Lux & Scrap Emporium*, *The Archive Exchange*, plus side-town & camp traders) includes a dedicated **`Buyback`** tab right beside `Buy` and `Sell`.

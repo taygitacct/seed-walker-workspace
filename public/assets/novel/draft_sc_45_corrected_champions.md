@@ -20,7 +20,7 @@ Five breathless minutes later, Gamer slammed onto the silver apron outside **Cra
 
 Warm **tropical condensation** beaded thick down matte-white bulkheads and brushed-gold trim, dripping *plink… plink…* into puddles pooling beside moon-dust boot prints. Outside the curved viewport, *The Sea of Static* cracked with **amber-and-cyan mirror lightning**.
 
-“Aw geez,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
+“Oh, sparks,” P.I.P. gasped, visor fogging briefly in wet lunar air. “He’s sealing the deck before your weather cracks the whole dome! Red security doors everywhere!”
 
 Across **Launch-Deck Zero**, crimson strobe strips flashed over every bulkhead.
 

@@ -73,6 +73,13 @@ export const WEAPON_FAMILIES: WeaponFamilySpec[] = [
     vehicleEcho: 'Airship / Starfighter plasma volleys',
   },
   {
+    id: 'ranged-bow',
+    family: 'Bow / Bolt-Launcher / Thrown',
+    role: 'Manual or soft-locked arrows, bolts & boomerangs at mid-to-long range',
+    masteryPerks: 'Weak-point crits, piercing volleys, ricochet bolts & ammo-free basic shots',
+    vehicleEcho: 'Airship / Starfighter wing-mounted rail-darts',
+  },
+  {
     id: 'offhand-lantern',
     family: 'Shield / Era-Lantern (Off-Hand)',
     role: 'Parry timing & Past/Present/Future combat swaps',
@@ -88,12 +95,12 @@ export interface AntiSupermanPillar {
 
 export const ANTI_SUPERMAN_PILLARS: AntiSupermanPillar[] = [
   {
-    title: 'Unlimited, Sub-Linear Curve',
-    rule: 'Every Mastery rank keeps rising forever via logarithmic returns—never hitting a dead cap, never blowing out into +3000% damage.',
+    title: 'Derived Threat Formula',
+    rule: 'Enemy threat derives from ExpectedHeroPower (mastery × expected gear pool) ÷ TargetRatio—so normal progression matches the documented Loop 1–1,000 table.',
   },
   {
-    title: 'Loop-Matched Threats',
-    rule: 'Enemies scale cleanly with Loop count, Dungeon Depth, and Gate Difficulty so early biomes stay lively instead of turning into paper.',
+    title: 'Grinder Freedom Per Tier',
+    rule: 'Because threat tracks expected loop progression rather than punishing you for leveling, grinding hard genuinely lets you feel “god-tier” inside a tier or boss.',
   },
   {
     title: 'Behavioral Escalation',
@@ -101,6 +108,7 @@ export const ANTI_SUPERMAN_PILLARS: AntiSupermanPillar[] = [
   },
   {
     title: 'Horizontal Style Ownership',
-    rule: 'High ranks unlock cancel windows, extra Chrono-Pause queue slots, refunds, and subtle tri-circle sprite trail flair.',
+    rule: 'High ranks unlock cancel windows, extra Chrono-Pause queue slots, refunds, and subtle tri-circle sprite/voxel trail flair.',
   },
 ];
+

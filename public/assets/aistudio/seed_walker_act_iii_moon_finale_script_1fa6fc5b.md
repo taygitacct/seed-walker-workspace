@@ -74,7 +74,7 @@ Don’t touch the console, rookie.
 
 **P.I.P.**  
 *(voice trembling, soft)*  
-Aw geez... Vex? Wait—that's *not* the Vex from this cycle. Their timestamp is completely broken. Remember when we said we'd share a bun next time? Oh gosh, they stayed behind all by themselves...
+Wait a tick... Vex? No—that's *not* the Vex from this cycle. Their timestamp is completely broken. Remember when we said we'd share a bun next time? Oh gosh, they stayed behind all by themselves...
 
 **ECHO-VEX**  
 I beat you up here once. Three Seeds ago. I couldn't let go of my base. My gear. My trophies. So I stayed behind when the wipe hit... and now I'm all that's left of a world nobody remembers.

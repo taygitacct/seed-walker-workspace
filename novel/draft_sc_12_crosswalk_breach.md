@@ -42,7 +42,7 @@ A sharp digital *pop* snapped off Gamer’s chest strap.
 
 **P.I.P.** tumbled out into bright afternoon light. Its brass fairy-lantern shell shivered, cracked into neat blue squares—**and vanished.** Hovering two inches ahead of Gamer’s nose spun a sleek **blue holographic HUD drone** with a flat tinted visor and twin emitter fins.
 
-“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Aw geez, don’t stare at the billboard dragon. He’s working hard!”
+“Well gosh—a *real sky*!” P.I.P. sang, turning a barrel-roll through concrete dust. “Do you have *any* idea how itchy that fairy disguise was? Kept getting soot in the wing hinges. Welcome to **New Babel**, pal—centuries of history and fiction, mashed into one skyline! Oh, sparks—don’t stare at the billboard dragon. He’s working hard!”
 
 “Did the whole city just… grow on top of a cave?” Gamer asked, blinking against glare off chrome bumpers and mirrored glass two blocks east.
 

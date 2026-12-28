@@ -56,7 +56,7 @@ A **broad concentric shockwave** of raw red static blew straight outward off the
 
 Gamer braced both boots straight into the alloy deck, hunched low—and caught the full roar across their shoulders. Bruised left ribs flared razor-bright. Beside Gamer’s ear, **P.I.P.’s right side-fin** took the sharp edge of the shockwave dead-on—sputtering faint amber sparks as the little blue drone tumbled sideways into Gamer’s chest pack before righting itself with an angry buzz!
 
-“Aw geez—*ow!* That rattled one of my fins loose!” P.I.P. shook itself furiously, one blue fin humming faintly off-beat. “Still flying, though! Hit Pylon Two!”
+“Yowch—*ow!* That rattled one of my fins loose!” P.I.P. shook itself furiously, one blue fin humming faintly off-beat. “Still flying, though! Hit Pylon Two!”
 
 Gamer jammed the pickaxe heel straight into the corroded lock collar on **Pylon Two**, yanking the rusted lever cleanly downward past a lunging **Buffer-Hound** that sputtered halfway through the glass—dropping it dead off the platform edge into rippling silver crystal.
 

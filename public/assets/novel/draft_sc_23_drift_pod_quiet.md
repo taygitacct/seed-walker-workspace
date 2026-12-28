@@ -68,7 +68,7 @@ P.I.P. drifted back half a foot. For two whole seconds, the bright grin vanished
 
 P.I.P. blinked once. Twice. A soft, nervous hum buzzed inside its plastic casing.
 
-“I’m really trying not to peek at your pulse right now,” it murmured. “Aw geez—it’s just… maybe don’t bang the rivet against the cube again, okay? Just tonight. Rest your ribs. We’ve got a big race off the pier tomorrow, and Capt. Vex isn’t exactly famous for waiting around.”
+“I’m really trying not to peek at your pulse right now,” it murmured. “Listen—it’s just… maybe don’t bang the rivet against the cube again, okay? Just tonight. Rest your ribs. We’ve got a big race off the pier tomorrow, and Capt. Vex isn’t exactly famous for waiting around.”
 
 Gamer stared at the drone a beat longer—clocking the way P.I.P. refused to look directly down at the brass rivet.
 

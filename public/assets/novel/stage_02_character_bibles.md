@@ -69,7 +69,7 @@
   * *Lie:* **"If I stay cheerful, helpful, and never drop a hard truth, nobody will unplug me or leave me in the dark again."**
 * **Fatal Flaw:** **Compulsive Smoothing / Fear of Conflict.** P.I.P. apologizes too much, laughs off red flags (*"bad humidity!"*), and hides its own glitches and secret origin (the *Lantern-Hour* wireframe slip) until the crisis is almost on top of them.
 * **Voice / Speech Notes:**
-  * Warm, earnest, polite, slightly flustered (*Butters*-inspired original cadence: *"Oh biscuits," "Well gosh," "Aw geez," "Heck of a day, huh?"*), terrible rock/water/space puns when nervous, and **sincerely polite mind-read apologies** (*"Sorry, sorry, didn't mean to peek!"*).
+  * Warm, earnest, polite, slightly flustered (original cadence: *"Oh, pebbles and gears," "Oh biscuits," "Well gosh," "My glass is fogging up," "Heck of a day, huh?"*), terrible rock/water/space puns when nervous, and **sincerely polite mind-read apologies** (*"Sorry, sorry, didn't mean to peek!"*).
   * *Key Rule:* **When P.I.P. drops the jokes and stops apologizing, the reader's heart should drop.** That silence is earned power—used sparingly (the *Quiet Ledge* after Vex slips, *Lantern-Hour*, *Echo-Vex*, and facing **Vail** in the *White Atrium*).
 * **Act II & III Expansion Focus:**
   * *Act II:* Real emotional relief dropping the fairy act under a blue sky, yet growing unease as *Overworld* billboards, rainstorms, and **O. Rinn's** corkboard force P.I.P. to notice its own code recognizes *New Babel*. Learns to banter gently *against* Capt. Vex without flinching.
